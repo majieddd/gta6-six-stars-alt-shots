@@ -1,0 +1,21 @@
+A large alligator swims up to a man wading through a swamp at night and drags him under: 6 seconds of unedited third-person gameplay captured straight off the console from a photorealistic modern open-world action video game. The shot continues exactly from the start frame and ends exactly on the end frame. One continuous shot, no cut.
+
+SUBJECTS (identity must be preserved): the man in a dark grey t-shirt and dark trousers with short hair and a pistol in his right hand, seen from behind as he wades knee-deep. The alligator ahead of him in the water: dark olive-grey armoured hide, ridges along its back and tail, broad rounded snout, about four metres long, at real size next to him, exactly as in the start and end frames. It is an alligator, not a crocodile, not a dinosaur, not a lizard. There is only one of it.
+
+SETTING (must be preserved): dark still swamp water, tall reeds on the left, mangroves ahead, a dim night sky. Nothing appears or disappears and nobody else enters the frame.
+
+HOW THEY MOVE (VIDEO GAME CHARACTERS, NOT FILMED ACTORS): the man uses the game's own canned wading walk at full game speed, a little stiff, with no slow easing. The alligator moves in fast, powerful bursts.
+
+CAMERA: the game's own third-person follow camera, behind the man at shoulder height, bobbing and correcting slightly as he wades. No cuts, no zoom, no orbit, no rack focus.
+
+ACTION WITH TIMING:
+0 to 1.5 seconds: he keeps wading forward; the alligator swims straight at him, a V-shaped wake behind its head.
+1.5 to 2.5 seconds: it lunges out of the water and its jaws close around his waist; he is knocked off his feet.
+2.5 to 4.5 seconds: it rolls and pulls him down in a burst of churning water and spray.
+4.5 to 6 seconds: only his shoulders and one arm show in the churning water, the alligator's snout locked on him, ripples spreading, exactly as in the end frame.
+
+LOOK: real-time game rendering at 30 frames per second, every frame hard and distinct, no motion blur, everything in focus, slightly soft console capture. A red low-health vignette darkens the edges of the screen for the whole shot. Not a film, not a trailer, not a cutscene: no depth of field, no lens flare, no film grain, no colour grade.
+
+AUDIO: swamp night sounds, a heavy splash and thrashing water when it strikes. Nobody speaks. No subtitles and no background music.
+
+HUD: the on-screen game interface from the start frame stays fixed on the screen for the whole shot and keeps its exact shape: red health bar and teal stamina bar top left; red compass strip at the top with S, W and N and a round marker at its centre; three white wanted stars and three faint ones top right with three small red icons under them, "12 0" and a pistol icon; pink rounded minimap bottom left; a small aiming cross at the centre.

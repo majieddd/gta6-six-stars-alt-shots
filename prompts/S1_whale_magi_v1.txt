@@ -1,0 +1,20 @@
+A huge humpback whale rises from the deep under a swimming man and swallows him whole: 5 seconds of unedited third-person gameplay captured straight off the console from a photorealistic modern open-world action video game. The shot continues exactly from the start frame and ends exactly on the end frame. One continuous shot, no cut.
+
+SUBJECTS (identity must be preserved): the swimmer in maroon board shorts with a dark backpack with orange straps, arms spread, seen from above and behind as he swims down. Below him the humpback whale: grey-blue skin, knobbly head, pale throat grooves, very long pectoral fins, many times his size. It is a whale, not a shark and not a sea monster. There is only one whale.
+
+SETTING (must be preserved): deep open water, dark blue, light fading with depth, drifting particles and a few rising bubbles. Nothing appears or disappears and nobody else enters the frame.
+
+HOW THEY MOVE (VIDEO GAME CHARACTERS, NOT FILMED ACTORS): the swimmer uses the game's own canned swim stroke at full game speed, a little stiff, no easing. The whale moves with slow, heavy power.
+
+CAMERA: the game's own third-person follow camera, just above and behind the swimmer, drifting and correcting slightly the way it does in the start frame. No cuts, no zoom, no orbit, no rack focus.
+
+ACTION WITH TIMING:
+0 to 1.5 seconds: the whale rises straight up beneath him, its head growing larger under his body.
+1.5 to 3 seconds: its lower jaw drops open into a dark cavern far bigger than he is and the whale surges up around him. He is engulfed from below, legs last, and the huge jaws close over him.
+3 to 5 seconds: the whale's closed dark bulk fills the frame and slides past the camera, its fin and tail edge sweeping across, exactly as in the end frame. The swimmer is gone.
+
+LOOK: real-time game rendering at 30 frames per second, every frame hard and distinct, no motion blur, everything in focus, slightly soft console capture. A red low-health vignette darkens all four edges of the screen for the whole shot. Not a film, not a trailer, not a cutscene: no depth of field, no lens flare, no film grain, no colour grade.
+
+AUDIO: muffled underwater game sound, a deep rush of water as the jaws close. Nobody speaks. No subtitles and no background music.
+
+HUD: the on-screen game interface from the start frame stays fixed on the screen for the whole shot and keeps its exact shape: red health bar and teal breath bar top left; red compass strip at the top with W and E, a green waypoint pin, "2.56 mi" under it, a green house icon and red cross markers; six wanted stars top right with two small red icons; pink rounded minimap bottom left; "DIVE" and "SURFACE" button prompts bottom right.

@@ -1,0 +1,14 @@
+Edit the first image, a third-person gameplay frame from a photorealistic modern open-world action video game, and keep everything exactly as it is: the dark still swamp water, the reeds, the mangroves and the night sky, the light, the camera position and framing, the red low-health vignette around the edges, and every element of the on-screen interface.
+
+The change: the alligator has taken the man. This is the last frame of the moment it drags him under.
+
+WHAT EACH IMAGE IS FOR: Image 1 is the frame to edit. Images 2 and 3 show the game's own alligator in daylight: take from them only the alligator's shape, head, hide and size. Ignore the people, the brown water, the daylight and the interface in them.
+
+THE CHANGE:
+1. The man is no longer standing. Where he stood, a burst of churning white and dark water and spray rises about to the height his waist was.
+2. In the middle of the churning water the alligator's broad rounded snout and one eye break the surface, its jaws closed around the man's dark grey t-shirt at his waist; only his shoulders and one arm show above the water, the rest of him is under. His pistol is gone.
+3. The alligator's ridged dark olive-grey back and the end of its tail show just under the surface behind it, about four metres long in all, at real scale for its distance from the camera.
+4. Rings of ripples spread outward across the still water from the spot.
+5. Everything is lit by the same dim night light and red vignette as the rest of the frame: no bright highlights, no daylight colours, no blood.
+
+HUD: keep every element of the interface in image 1 exactly as it is, letter for letter and pixel for pixel: the red health bar and teal stamina bar top left, the red compass strip at the top with S, W and N and the round marker at its centre, the three white stars and three faint stars top right with the three small red icons under them, "12 0" and the pistol icon, the pink rounded minimap bottom left with its arrow, and the small aiming cross at the centre. Do not add, remove or change any text or icon. Do not add a bar under the minimap.

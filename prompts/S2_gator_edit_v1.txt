@@ -1,0 +1,16 @@
+Edit this gameplay video with one change only: a large alligator swims up to the wading man and eats him.
+
+The video is 8 seconds of unedited third-person gameplay from a photorealistic modern open-world action video game, at night in a swamp. The game's follow camera is behind the man as he wades knee-deep through dark still water toward mangroves and tall reeds, a pistol in his right hand. A red low-health vignette darkens the edges of the screen.
+
+Timing of the change:
+0 to 2 seconds: exactly as in the video. He wades forward through the dark water.
+2 to 3.5 seconds: the alligator's head and the ridged armour of its back break the surface a few metres ahead of him, slightly to the left, and it swims straight at him fast, a V-shaped wake spreading behind it.
+3.5 to 4.5 seconds: it lunges out of the water, its jaws clamp around his waist and he is knocked off his feet.
+4.5 to 6.5 seconds: it rolls and drags him under in a burst of churning dark water and spray. His pistol drops.
+6.5 to 8 seconds: only churned, rippling water remains where he stood. The camera keeps following that spot the way it does in the video.
+
+The alligator is the game's own alligator, as in the reference images: dark olive-grey armoured hide with rows of ridges along its back and tail, a broad rounded snout, about four metres long, at real size next to the man. Take from the reference images only the alligator's shape, hide and size; ignore the people, the light, the brown water and the interface in them. There is only one alligator. Nobody else appears.
+
+Everything else stays exactly as it is in the video, frame for frame: the camera movement with every bob and small correction, the night light, the mangroves, reeds and water, the red low-health vignette, and the on-screen game interface (red health bar and teal stamina bar top left; red compass strip at the top with S, W and N and a round marker at its centre; three white wanted stars top right with three faint ones beside them, three small red icons under them, "12 0" ammo and a pistol icon; pink rounded minimap bottom left; a small aiming cross at the centre). The HUD stays fixed on the screen and keeps its exact shape and text. Before he is taken the man is the same man as in the video: dark grey t-shirt, dark trousers, short hair.
+
+Do not smooth, slow down, stabilise, reframe, sharpen or regrade the video. No subtitles, no music. Keep the original game sound, with a heavy splash and thrashing water when it strikes.
