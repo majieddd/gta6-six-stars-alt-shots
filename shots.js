@@ -354,6 +354,105 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/S3_r2_v1.txt"
     }
    ]
+  },
+  {
+   "id": "S4",
+   "comment": null,
+   "origin": "Request, 2026-12-05",
+   "cite": "Request in chat, 2026-12-05, with two screenshots as references",
+   "title": "The helicopter is blown up in slow motion",
+   "note": "\"use these screenshots and use them as refrence to make a slow motion helicopter getting blown up, the scene needs to look like GTA 6 graphics and at night time I also attached a screen shot use it as refrence for the environment.\"",
+   "timeline": "Not in the V1 cut as far as the 2 s scan shows: the environment screenshot matches none of the cut's frames. Where it goes is the editor's call.",
+   "plan": "A start frame made from the two screenshots: the same night sky, lit smoke cloud, orange street lamp and treetops, the helicopter closer with its searchlight on, no people and no HUD. From it, one take on each of Kling 4.0, MAGI-2 and Seedance 2.5 with the same prompt, 5 s: a rocket rises from the lower left and hits it, a slow-motion fireball, parts and the rotor fly off, and the burning wreck starts to fall.",
+   "flags": [
+    "The screenshots themselves are not on this page: they are gameplay captures. The start frame was made from them by an image model, and its prompt is shown with it.",
+    "One screenshot has a white ring drawn round the top of the helicopter. The prompt aims the rocket there, under the main rotor; the takes hit the nose or the body instead.",
+    "No HUD: the start frame was made without it, as a slow-motion replay shot. It can be added in the edit."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S4_rockethitslowmotion_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Rocket hit, slow motion",
+     "status": "pick",
+     "file": "clips/S4_rockethitslowmotion_kling40_1_1080p.mp4",
+     "poster": "posters/S4_rockethitslowmotion_kling40_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 6616667,
+     "route": "Kling 4.0 from the start frame alone, 5 s at 24 fps, played frame for frame at 29.97 (121 frames, 4.0 s): no repeated frames, so the slow motion runs 25 percent faster than generated",
+     "review": "The only take where the helicopter is destroyed. A rocket rises from the lower left at about 0.3 s and hits at 0.6 s, a white flash fills the sky at 0.8 s, then a fireball swells and turns to black smoke while burning panels and pieces of the rotor fly outward in slow motion, and from about 3.2 s the burning wreck falls nose down out of the bottom of the frame. Keeps the start frame's game look, stars, smoke cloud and street lamp throughout. Weak points: the rocket hits the nose, not the top under the rotor; its smoke trail carries on past the helicopter toward the top right; the searchlight stays on until the fall. Its own sound: explosion and rumble, no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S4_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the two supplied screenshots (they stay off this page): the night scene of one, the helicopter of the other brought closer, the man and the HUD taken out.",
+       "platePrompt": "Make a new 16:9 frame from the first image, a night-time gameplay frame from a photorealistic modern open-world action video game, rendered in that same real-time game engine look. Keep its world exactly: the deep blue night sky full of small stars, the big cloud of smoke on the right lit bright white from behind, the orange sodium street lamp at the lower right with its star-shaped lens flare and its tall pole, the dark treetops along the bottom edge, the colours and the light.\n\nWHAT EACH IMAGE IS FOR: Image 1 is the scene and its look. Image 2 shows the same police helicopter closer: take from it only the helicopter's shape, dark body, green tail boom, red and white lights and the white searchlight under its nose. Ignore the white ring drawn on image 2.\n\nTHE CHANGES:\n1. The camera is on the ground looking up at the helicopter, closer than in image 1: the helicopter is in the upper middle of the frame, a little left of centre, about a third of the frame wide, seen from below and slightly from the side, hovering, its main rotor a soft blur.\n2. Its searchlight is on: a bright white beam goes from under its nose down toward the lower left of the frame, with a faint haze in the beam.\n3. The smoke cloud and the street lamp stay on the right side, lower than the helicopter, so the helicopter is against dark starry sky.\n4. Remove the man in the lower left corner and the wooden post beside him. No people in the frame.\n5. No on-screen interface at all: no compass, no stars or icons at the top, no numbers, no weapon icon, no text. Nothing in the frame but the scene.\n\nIt must look like a frame from the game, not live action and not a drawing: the same sharp real-time rendering, night colours and slight bloom as image 1.",
+       "platePromptFile": "prompts/S4_heli_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A helicopter is blown up in the night sky, in dramatic slow motion. Gameplay from a photorealistic modern open-world action video game at night, the same real-time game engine look as the start frame: sharp rendering, deep blue starry sky, slight bloom on lights. No people, no on-screen interface, no text.\n\nSetting, as in the start frame: the camera is on the ground looking up. A dark green helicopter hovers in the upper middle of the frame with red and white lights and a bright white searchlight beam slanting from its nose down to the lower left. A big smoke cloud lit white from behind and an orange street lamp with a star-shaped flare are on the right; dark treetops along the bottom.\n\nEverything moves in slow motion, about a quarter of real speed.\n\nTiming:\n- 0 to 1 s: the helicopter hovers, its rotor turning slowly, the searchlight beam steady.\n- At about 1 s: a rocket with a bright flame and a thin grey smoke trail rises fast from the lower left corner and strikes the top of the helicopter's body, just under the main rotor, where the white light is.\n- 1 to 2 s: a blinding white and yellow flash at the impact, then a huge ball of orange fire and black smoke swells slowly out of the body in every direction, lighting the smoke cloud and the treetops orange.\n- 2 to 4 s: in slow motion, burning panels, glass and bright sparks fly outward and tumble; the main rotor blades snap off and spin away; the tail boom breaks; the searchlight beam flickers and goes out.\n- 4 to 5 s: the burning wreck tips nose down and begins to fall, trailing fire and thick black smoke, still slow; embers drift across the frame.\n\nCamera: steady, a very slow push in toward the explosion, the helicopter kept in frame the whole time.\n\nSound: a deep slowed-down boom with a long low rumble, metal tearing, debris whistling, the rotor winding down. No speech, no music.",
+     "promptFile": "prompts/S4_heli_blowup_v1.txt"
+    },
+    {
+     "key": "S4_rockethitslowmotion_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Rocket hit, slow motion",
+     "status": "alt",
+     "file": "clips/S4_rockethitslowmotion_magi2_1_1080p.mp4",
+     "poster": "posters/S4_rockethitslowmotion_magi2_1_1080p.jpg",
+     "seconds": 4.3,
+     "res": "1920x1080",
+     "bytes": 6980350,
+     "route": "MAGI-2 from the start frame alone, 5.2 s at 25 fps, played frame for frame at 29.97 (130 frames, 4.3 s): no repeated frames, so the slow motion runs 20 percent faster than generated",
+     "review": "A big, bright fireball after a flash at about 0.9 s, and by the end the cabin tumbles down at the lower left under a column of fire and smoke. Weak points: the helicopter turns mostly white and comes out of the fireball whole, so the blast reads as beside it rather than through it until the rotor flies off at about 3 s; the treetops glow bright gold, like autumn leaves. Its own sound, no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S4_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the two supplied screenshots (they stay off this page): the night scene of one, the helicopter of the other brought closer, the man and the HUD taken out.",
+       "platePrompt": "Make a new 16:9 frame from the first image, a night-time gameplay frame from a photorealistic modern open-world action video game, rendered in that same real-time game engine look. Keep its world exactly: the deep blue night sky full of small stars, the big cloud of smoke on the right lit bright white from behind, the orange sodium street lamp at the lower right with its star-shaped lens flare and its tall pole, the dark treetops along the bottom edge, the colours and the light.\n\nWHAT EACH IMAGE IS FOR: Image 1 is the scene and its look. Image 2 shows the same police helicopter closer: take from it only the helicopter's shape, dark body, green tail boom, red and white lights and the white searchlight under its nose. Ignore the white ring drawn on image 2.\n\nTHE CHANGES:\n1. The camera is on the ground looking up at the helicopter, closer than in image 1: the helicopter is in the upper middle of the frame, a little left of centre, about a third of the frame wide, seen from below and slightly from the side, hovering, its main rotor a soft blur.\n2. Its searchlight is on: a bright white beam goes from under its nose down toward the lower left of the frame, with a faint haze in the beam.\n3. The smoke cloud and the street lamp stay on the right side, lower than the helicopter, so the helicopter is against dark starry sky.\n4. Remove the man in the lower left corner and the wooden post beside him. No people in the frame.\n5. No on-screen interface at all: no compass, no stars or icons at the top, no numbers, no weapon icon, no text. Nothing in the frame but the scene.\n\nIt must look like a frame from the game, not live action and not a drawing: the same sharp real-time rendering, night colours and slight bloom as image 1.",
+       "platePromptFile": "prompts/S4_heli_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A helicopter is blown up in the night sky, in dramatic slow motion. Gameplay from a photorealistic modern open-world action video game at night, the same real-time game engine look as the start frame: sharp rendering, deep blue starry sky, slight bloom on lights. No people, no on-screen interface, no text.\n\nSetting, as in the start frame: the camera is on the ground looking up. A dark green helicopter hovers in the upper middle of the frame with red and white lights and a bright white searchlight beam slanting from its nose down to the lower left. A big smoke cloud lit white from behind and an orange street lamp with a star-shaped flare are on the right; dark treetops along the bottom.\n\nEverything moves in slow motion, about a quarter of real speed.\n\nTiming:\n- 0 to 1 s: the helicopter hovers, its rotor turning slowly, the searchlight beam steady.\n- At about 1 s: a rocket with a bright flame and a thin grey smoke trail rises fast from the lower left corner and strikes the top of the helicopter's body, just under the main rotor, where the white light is.\n- 1 to 2 s: a blinding white and yellow flash at the impact, then a huge ball of orange fire and black smoke swells slowly out of the body in every direction, lighting the smoke cloud and the treetops orange.\n- 2 to 4 s: in slow motion, burning panels, glass and bright sparks fly outward and tumble; the main rotor blades snap off and spin away; the tail boom breaks; the searchlight beam flickers and goes out.\n- 4 to 5 s: the burning wreck tips nose down and begins to fall, trailing fire and thick black smoke, still slow; embers drift across the frame.\n\nCamera: steady, a very slow push in toward the explosion, the helicopter kept in frame the whole time.\n\nSound: a deep slowed-down boom with a long low rumble, metal tearing, debris whistling, the rotor winding down. No speech, no music.",
+     "promptFile": "prompts/S4_heli_blowup_v1.txt"
+    },
+    {
+     "key": "S4_rockethitslowmotion_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "Rocket hit, slow motion",
+     "status": "alt",
+     "file": "clips/S4_rockethitslowmotion_seedance25_1_1080p.mp4",
+     "poster": "posters/S4_rockethitslowmotion_seedance25_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 6383918,
+     "route": "Seedance 2.5 from the start frame alone, made at 720p, 24 fps, scaled to 1080 and played frame for frame at 29.97 (121 frames, 4.0 s): no repeated frames, so the slow motion runs 25 percent faster than generated",
+     "review": "The rocket and its thick smoke trail read best: it climbs from the lower left and the hit at about 0.9 s is a round yellow fireball. Weak points: the helicopter survives. It stays whole with a small fire on its roof and keeps hovering, searchlight on, while panels fly off around it; no fall. A green haze round the first flash; made at 720p, softer than the others. Its own sound: explosions, no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "35 credits (5 s at 720p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S4_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the two supplied screenshots (they stay off this page): the night scene of one, the helicopter of the other brought closer, the man and the HUD taken out.",
+       "platePrompt": "Make a new 16:9 frame from the first image, a night-time gameplay frame from a photorealistic modern open-world action video game, rendered in that same real-time game engine look. Keep its world exactly: the deep blue night sky full of small stars, the big cloud of smoke on the right lit bright white from behind, the orange sodium street lamp at the lower right with its star-shaped lens flare and its tall pole, the dark treetops along the bottom edge, the colours and the light.\n\nWHAT EACH IMAGE IS FOR: Image 1 is the scene and its look. Image 2 shows the same police helicopter closer: take from it only the helicopter's shape, dark body, green tail boom, red and white lights and the white searchlight under its nose. Ignore the white ring drawn on image 2.\n\nTHE CHANGES:\n1. The camera is on the ground looking up at the helicopter, closer than in image 1: the helicopter is in the upper middle of the frame, a little left of centre, about a third of the frame wide, seen from below and slightly from the side, hovering, its main rotor a soft blur.\n2. Its searchlight is on: a bright white beam goes from under its nose down toward the lower left of the frame, with a faint haze in the beam.\n3. The smoke cloud and the street lamp stay on the right side, lower than the helicopter, so the helicopter is against dark starry sky.\n4. Remove the man in the lower left corner and the wooden post beside him. No people in the frame.\n5. No on-screen interface at all: no compass, no stars or icons at the top, no numbers, no weapon icon, no text. Nothing in the frame but the scene.\n\nIt must look like a frame from the game, not live action and not a drawing: the same sharp real-time rendering, night colours and slight bloom as image 1.",
+       "platePromptFile": "prompts/S4_heli_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A helicopter is blown up in the night sky, in dramatic slow motion. Gameplay from a photorealistic modern open-world action video game at night, the same real-time game engine look as the start frame: sharp rendering, deep blue starry sky, slight bloom on lights. No people, no on-screen interface, no text.\n\nSetting, as in the start frame: the camera is on the ground looking up. A dark green helicopter hovers in the upper middle of the frame with red and white lights and a bright white searchlight beam slanting from its nose down to the lower left. A big smoke cloud lit white from behind and an orange street lamp with a star-shaped flare are on the right; dark treetops along the bottom.\n\nEverything moves in slow motion, about a quarter of real speed.\n\nTiming:\n- 0 to 1 s: the helicopter hovers, its rotor turning slowly, the searchlight beam steady.\n- At about 1 s: a rocket with a bright flame and a thin grey smoke trail rises fast from the lower left corner and strikes the top of the helicopter's body, just under the main rotor, where the white light is.\n- 1 to 2 s: a blinding white and yellow flash at the impact, then a huge ball of orange fire and black smoke swells slowly out of the body in every direction, lighting the smoke cloud and the treetops orange.\n- 2 to 4 s: in slow motion, burning panels, glass and bright sparks fly outward and tumble; the main rotor blades snap off and spin away; the tail boom breaks; the searchlight beam flickers and goes out.\n- 4 to 5 s: the burning wreck tips nose down and begins to fall, trailing fire and thick black smoke, still slow; embers drift across the frame.\n\nCamera: steady, a very slow push in toward the explosion, the helicopter kept in frame the whole time.\n\nSound: a deep slowed-down boom with a long low rumble, metal tearing, debris whistling, the rotor winding down. No speech, no music.",
+     "promptFile": "prompts/S4_heli_blowup_v1.txt"
+    }
+   ]
   }
  ]
 };

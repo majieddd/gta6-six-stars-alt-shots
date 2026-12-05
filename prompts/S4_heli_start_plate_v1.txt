@@ -1,0 +1,12 @@
+Make a new 16:9 frame from the first image, a night-time gameplay frame from a photorealistic modern open-world action video game, rendered in that same real-time game engine look. Keep its world exactly: the deep blue night sky full of small stars, the big cloud of smoke on the right lit bright white from behind, the orange sodium street lamp at the lower right with its star-shaped lens flare and its tall pole, the dark treetops along the bottom edge, the colours and the light.
+
+WHAT EACH IMAGE IS FOR: Image 1 is the scene and its look. Image 2 shows the same police helicopter closer: take from it only the helicopter's shape, dark body, green tail boom, red and white lights and the white searchlight under its nose. Ignore the white ring drawn on image 2.
+
+THE CHANGES:
+1. The camera is on the ground looking up at the helicopter, closer than in image 1: the helicopter is in the upper middle of the frame, a little left of centre, about a third of the frame wide, seen from below and slightly from the side, hovering, its main rotor a soft blur.
+2. Its searchlight is on: a bright white beam goes from under its nose down toward the lower left of the frame, with a faint haze in the beam.
+3. The smoke cloud and the street lamp stay on the right side, lower than the helicopter, so the helicopter is against dark starry sky.
+4. Remove the man in the lower left corner and the wooden post beside him. No people in the frame.
+5. No on-screen interface at all: no compass, no stars or icons at the top, no numbers, no weapon icon, no text. Nothing in the frame but the scene.
+
+It must look like a frame from the game, not live action and not a drawing: the same sharp real-time rendering, night colours and slight bloom as image 1.
