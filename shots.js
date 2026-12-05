@@ -254,19 +254,19 @@ window.ALT_SHOTS = {
    "refs": [],
    "takes": [
     {
-     "key": "S3_slowmotionr2press_magi2_1_1080p",
+     "key": "S3_micremovedupscaledto4k_magi2_1_1080p",
      "model": "MAGI-2",
      "take": "1",
-     "variant": "Slow-motion R2 press",
+     "variant": "Mic removed, upscaled to 4K",
      "status": "pick",
-     "file": "clips/S3_slowmotionr2press_magi2_1_1080p.mp4",
-     "poster": "posters/S3_slowmotionr2press_magi2_1_1080p.jpg",
-     "seconds": 4.3,
+     "file": "clips/S3_micremovedupscaledto4k_magi2_1_1080p.mp4",
+     "poster": "posters/S3_micremovedupscaledto4k_magi2_1_1080p.jpg",
+     "seconds": 4.0,
      "res": "1920x1080",
-     "bytes": 4455400,
-     "route": "MAGI-2 from the start frame alone, 5.2 s at 25 fps, played frame for frame at 29.97 (130 frames, 4.3 s): no repeated frames, so the slow motion runs 20 percent faster than generated",
-     "review": "The only take where the press reads. The camera pushes in and drifts down as asked, bringing the trigger into view at the bottom left, and at about 2.3 s his right hand closes tight around the R2 trigger, knuckles tightening, and holds it to the end. Weak points: the softest picture of the three (it looks upscaled); the press is a whole-hand clench rather than one finger, and the trigger is small in the corner; no visible kick of the controller. Its own sound, no speech (checked by transcript). AI-generated insert, not real footage.",
-     "cost": "12.5 credits (5 s at 1080p)",
+     "bytes": 3260873,
+     "route": "The MAGI-2 take 1 clip, edited by Kling 4.0 (Edit video, 5 s at 24 fps, this prompt) to take the microphone out, then upscaled to 3840x2160 by FLUX.3 Upscale (Precise). Played frame for frame at 29.97 (121 frames, 4.0 s): no repeated frames. This page plays a 1080p copy; the 4K master is S3_r2_AIinsert_nomic_4K_121f.mp4 in the AIShots final/r5 folder.",
+     "review": "The chosen take, MAGI-2 take 1, with the microphone taken out and the picture upscaled. The boom arm, the pink-lit device at the top and the cable hanging in front of him are gone in every frame, and the rest holds: same framing and slow push-in, the hands, gold bracelets and shirt, and his right hand closing on R2 at about 2.2 s (checked frame by frame against the MAGI-2 take). The edit also came back sharper than MAGI-2's own picture. Weak point: where the cable hung, a faint thin dark line still runs down the shirt in places, easy to read as a seam. The 4K upscale is cleaner, not more detailed: Precise keeps the picture as it is. Sound: MAGI-2's dramatic music, no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "55.28 credits on top of the MAGI-2 take: 22.5 for the Kling 4.0 edit (5 s) and 32.78 for the 4K upscale",
      "fps": "29.97",
      "assets": [
       {
@@ -275,8 +275,8 @@ window.ALT_SHOTS = {
        "note": "The supplied screenshot, cropped to its image area (it had a black band below) and resized to 1920x1080. Nothing redrawn."
       }
      ],
-     "prompt": "A young man sitting in a white chair squeezes the right trigger (R2) of his white game controller in dramatic slow motion: five seconds of real footage from the front-facing camera of a gaming streamer's setup, filmed at a very high frame rate and played back slowed down. The shot continues exactly from the start frame. One continuous shot, no cut.\n\nSUBJECTS (must be preserved exactly as in the start frame). Only his hands, forearms and the front of his shirt are in frame: a short-sleeved shirt with a bright blue and navy palm-leaf print, a thin gold bracelet on his left wrist (on the right of the picture). Both hands hold a white game controller with two black thumbsticks in his lap, his thumbs resting on the thumbsticks. His right hand is on the left of the picture. His face never comes into frame. The controller keeps its exact shape and its white and black colours; no buttons, lights or logos are added to it.\n\nSETTING (must be preserved). A black microphone boom arm comes in from the top left, with a small black device lit by a pink light ring at the top of the frame and its black cable hanging straight down in front of him. Behind his hands: the white seat of his chair and bright green artificial grass. Nothing appears or disappears and nobody else enters the frame.\n\nTHE TRIGGER. The controller's top edge, where the triggers are, faces the camera and lies along the bottom of the picture. R2 is the black-edged trigger at the bottom left of the controller in the picture, under the index finger of his right hand (the hand on the left of the picture). It is pressed by that one finger. Nothing else is pressed.\n\nACTION WITH TIMING.\n0 to 1 second: everything is still, held in slow motion; his right index finger lifts a little off the trigger, ready.\n1 to 3 seconds: his right index finger presses the R2 trigger slowly and hard, all the way down. The trigger visibly travels down under the finger; the knuckles of his right hand tighten and the tendons show.\n3 to 4 seconds: the trigger reaches the bottom; the whole controller gives one small jolt in his hands, like the kick of a gunshot in the game.\n4 to 5 seconds: he holds the trigger down; his hands settle and stay still.\nHis thumbs stay on the thumbsticks and his left hand stays where it is for the whole shot.\n\nCAMERA. The same camera as the start frame, in front of him and slightly above his hands. It pushes in very slowly and smoothly toward his right hand and the trigger, drifting down a little so that his right index finger on the R2 trigger is fully in view at the bottom left, about fifteen percent closer by the end. No cuts, no orbit, no shake, no tilt away from the hands.\n\nLOOK. Real camera footage, not animation and not a video game: true high-frame-rate slow motion at about a quarter of real speed, every movement smooth and heavy. The light stays as in the start frame: bright, even indoor light. The hands and the controller stay sharp; only the grass and chair behind them may soften. No text, no captions, no graphics, no lens flare, no colour change.\n\nAUDIO. A deep, slowed-down click of the trigger and a low rumble when it reaches the bottom. No music. Nobody speaks.",
-     "promptFile": "prompts/S3_r2_v1.txt"
+     "prompt": "Edit this video with one change only: remove the microphone. That means three things, gone from every frame: the black microphone boom arm that comes in from the top left, the small black device with the pink light ring at the top of the frame, and the black cable that hangs down from it in front of him. Where they were, show what is behind them, continuing naturally: his short-sleeved shirt with the bright blue and navy palm-leaf print, his forearm and hand, and the white seat of his chair.\n\nChange nothing else. His hands and fingers, the white game controller and its black thumbsticks and triggers, the gold bracelets on his left wrist, the shirt, the grass and chair behind him, the light, the camera's slow push-in and drift down, the timing, and the moment his right hand closes tight around the trigger at the bottom left all stay exactly as they are in the video, frame for frame. Keep the slow motion. No new objects, no text, no colour change.",
+     "promptFile": "prompts/S3_r2_nomic_edit_v1.txt"
     },
     {
      "key": "S3_slowmotionr2press_kling40_1_1080p",
@@ -292,6 +292,31 @@ window.ALT_SHOTS = {
      "route": "Kling 4.0 from the start frame alone, 5 s at 24 fps, played frame for frame at 29.97 (121 frames, 4.0 s): no repeated frames, so the slow motion runs 25 percent faster than generated",
      "review": "The sharpest and most real-looking: the controller gets its true buttons and texture, the shirt and gold bracelets hold, and the slow push-in down toward the trigger is smooth. Weak point: the finger never visibly presses R2. His right hand stays wrapped round the grip, and the only clear movement is his right thumb lifting off the stick at about 3 s. Sound: no speech, but the transcript tags a vocal sound. AI-generated insert, not real footage.",
      "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S3_start.jpg",
+       "role": "Start frame",
+       "note": "The supplied screenshot, cropped to its image area (it had a black band below) and resized to 1920x1080. Nothing redrawn."
+      }
+     ],
+     "prompt": "A young man sitting in a white chair squeezes the right trigger (R2) of his white game controller in dramatic slow motion: five seconds of real footage from the front-facing camera of a gaming streamer's setup, filmed at a very high frame rate and played back slowed down. The shot continues exactly from the start frame. One continuous shot, no cut.\n\nSUBJECTS (must be preserved exactly as in the start frame). Only his hands, forearms and the front of his shirt are in frame: a short-sleeved shirt with a bright blue and navy palm-leaf print, a thin gold bracelet on his left wrist (on the right of the picture). Both hands hold a white game controller with two black thumbsticks in his lap, his thumbs resting on the thumbsticks. His right hand is on the left of the picture. His face never comes into frame. The controller keeps its exact shape and its white and black colours; no buttons, lights or logos are added to it.\n\nSETTING (must be preserved). A black microphone boom arm comes in from the top left, with a small black device lit by a pink light ring at the top of the frame and its black cable hanging straight down in front of him. Behind his hands: the white seat of his chair and bright green artificial grass. Nothing appears or disappears and nobody else enters the frame.\n\nTHE TRIGGER. The controller's top edge, where the triggers are, faces the camera and lies along the bottom of the picture. R2 is the black-edged trigger at the bottom left of the controller in the picture, under the index finger of his right hand (the hand on the left of the picture). It is pressed by that one finger. Nothing else is pressed.\n\nACTION WITH TIMING.\n0 to 1 second: everything is still, held in slow motion; his right index finger lifts a little off the trigger, ready.\n1 to 3 seconds: his right index finger presses the R2 trigger slowly and hard, all the way down. The trigger visibly travels down under the finger; the knuckles of his right hand tighten and the tendons show.\n3 to 4 seconds: the trigger reaches the bottom; the whole controller gives one small jolt in his hands, like the kick of a gunshot in the game.\n4 to 5 seconds: he holds the trigger down; his hands settle and stay still.\nHis thumbs stay on the thumbsticks and his left hand stays where it is for the whole shot.\n\nCAMERA. The same camera as the start frame, in front of him and slightly above his hands. It pushes in very slowly and smoothly toward his right hand and the trigger, drifting down a little so that his right index finger on the R2 trigger is fully in view at the bottom left, about fifteen percent closer by the end. No cuts, no orbit, no shake, no tilt away from the hands.\n\nLOOK. Real camera footage, not animation and not a video game: true high-frame-rate slow motion at about a quarter of real speed, every movement smooth and heavy. The light stays as in the start frame: bright, even indoor light. The hands and the controller stay sharp; only the grass and chair behind them may soften. No text, no captions, no graphics, no lens flare, no colour change.\n\nAUDIO. A deep, slowed-down click of the trigger and a low rumble when it reaches the bottom. No music. Nobody speaks.",
+     "promptFile": "prompts/S3_r2_v1.txt"
+    },
+    {
+     "key": "S3_slowmotionr2press_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Slow-motion R2 press",
+     "status": "alt",
+     "file": "clips/S3_slowmotionr2press_magi2_1_1080p.mp4",
+     "poster": "posters/S3_slowmotionr2press_magi2_1_1080p.jpg",
+     "seconds": 4.3,
+     "res": "1920x1080",
+     "bytes": 4455400,
+     "route": "MAGI-2 from the start frame alone, 5.2 s at 25 fps, played frame for frame at 29.97 (130 frames, 4.3 s): no repeated frames, so the slow motion runs 20 percent faster than generated",
+     "review": "The only take where the press reads. The camera pushes in and drifts down as asked, bringing the trigger into view at the bottom left, and at about 2.3 s his right hand closes tight around the R2 trigger, knuckles tightening, and holds it to the end. Weak points: the softest picture of the three (it looks upscaled); the press is a whole-hand clench rather than one finger, and the trigger is small in the corner; no visible kick of the controller. Its own sound, no speech (checked by transcript). AI-generated insert, not real footage. Picked on 2026-12-05; the version to use is the one with the microphone removed and upscaled to 4K, in its own group on this shot.",
+     "cost": "12.5 credits (5 s at 1080p)",
      "fps": "29.97",
      "assets": [
       {
