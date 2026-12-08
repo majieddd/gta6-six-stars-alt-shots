@@ -650,6 +650,98 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/S6_aerial_shootdown_v1.txt"
     }
    ]
+  },
+  {
+   "id": "S7",
+   "comment": null,
+   "origin": "Request, 2026-12-08",
+   "cite": "Request in chat, 2026-12-08, with a facecam screenshot as the reference",
+   "title": "Alan says the intro line to camera",
+   "note": "\"use this screenshot as reference and make Alan say this intro \"Today we're surviving six stars in GTA 6\" no zoom in no upscaling just make him say that line nothing extra\"",
+   "timeline": "The video's opening line, on the facecam: Alan in the red palm-print shirt, seated behind his mic with a controller, Alex at the left edge.",
+   "plan": "His screenshot as the start frame, only resized to 1920x1080. From it, one take on each of MAGI-2, Kling 4.0 and Seedance 2.5 with the same prompt, 4 s: a locked-off camera, no zoom or pan, he says the line from about 0.5 s, then smiles into the camera. Nothing else.",
+   "flags": [
+    "The voice in these clips is the model's own, not Alan's. Versions with Alan's real voice, built from his own mic recording of the same line, were made for the edit and stay off this page.",
+    "No zoom and no upscale, as asked: each take is shown at the model's own framing. Seedance was made at 720p and scaled to 1080 for this page only, so it is softer."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S7_introlinetocamera_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Intro line to camera",
+     "status": "pick",
+     "file": "clips/S7_introlinetocamera_magi2_1_1080p.mp4",
+     "poster": "posters/S7_introlinetocamera_magi2_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 3473702,
+     "route": "MAGI-2 from the start frame alone, 4.24 s at 25 fps, conformed to 29.97 at real speed from the start (120 frames, 4.0 s)",
+     "review": "The closest likeness: face, curls, shirt, mic and room hold to the start frame, and the camera does not move. He says the line from 0.3 s to 3.4 s with one small hand gesture, then a closed-mouth smile into the camera to the end. Mouth shapes follow the words. Weak points: the voice is the model's, not Alan's (a version with his real voice is kept for the edit); the hand gesture is a little more than asked. Its own sound: the line, word for word (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "10 credits (4 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S7_start.jpg",
+       "role": "Start frame",
+       "note": "The supplied screenshot, used as is: only resized to 1920x1080. No image model was used."
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame: a young man with curly dark hair in a red palm-print shirt sits in a white gaming chair behind a black microphone on a boom arm, a white game controller in his hands, earphones in, looking straight into the camera. Behind him a bright room with a row of pastel bunk beds and a painted city skyline mural. A man in a blue shirt sits at the left edge, half out of frame.\n\nThe camera is locked off: no zoom, no pan, no cuts. The framing, light and focus stay exactly as in the start frame for the whole shot. He keeps exactly the face, hair and build he has in the start frame.\n\nAt exactly 0.5 seconds he says to the camera, clearly, upbeat, like the opening of a video, word for word: \"Today we're surviving six stars in GTA six.\" He finishes by 3.3 seconds, speaking in sync with the words, with small natural head and hand movements. Then he holds a confident smile, still looking into the camera, until the end.\n\nNothing else happens. Nobody else speaks, the man on the left stays still. No text, no captions, no music. Sound: only his voice in the room.",
+     "promptFile": "prompts/S7_alan_intro_v1.txt"
+    },
+    {
+     "key": "S7_introlinetocamera_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Intro line to camera",
+     "status": "alt",
+     "file": "clips/S7_introlinetocamera_kling40_1_1080p.mp4",
+     "poster": "posters/S7_introlinetocamera_kling40_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 3247235,
+     "route": "Kling 4.0 from the start frame alone, 4.04 s at 24 fps, conformed to 29.97 at real speed from the start (120 frames, 4.0 s)",
+     "review": "Sharp and steady, with the line from the first frame to 3.4 s and a broad smile after. Weak points: he talks from frame one, with no beat before the line; the wide toothy grin reads less like Alan than MAGI-2's face; the mic's light changes from cyan to pink partway through. Its own sound: the line, word for word, in the model's voice (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "15 credits (4 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S7_start.jpg",
+       "role": "Start frame",
+       "note": "The supplied screenshot, used as is: only resized to 1920x1080. No image model was used."
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame: a young man with curly dark hair in a red palm-print shirt sits in a white gaming chair behind a black microphone on a boom arm, a white game controller in his hands, earphones in, looking straight into the camera. Behind him a bright room with a row of pastel bunk beds and a painted city skyline mural. A man in a blue shirt sits at the left edge, half out of frame.\n\nThe camera is locked off: no zoom, no pan, no cuts. The framing, light and focus stay exactly as in the start frame for the whole shot. He keeps exactly the face, hair and build he has in the start frame.\n\nAt exactly 0.5 seconds he says to the camera, clearly, upbeat, like the opening of a video, word for word: \"Today we're surviving six stars in GTA six.\" He finishes by 3.3 seconds, speaking in sync with the words, with small natural head and hand movements. Then he holds a confident smile, still looking into the camera, until the end.\n\nNothing else happens. Nobody else speaks, the man on the left stays still. No text, no captions, no music. Sound: only his voice in the room.",
+     "promptFile": "prompts/S7_alan_intro_v1.txt"
+    },
+    {
+     "key": "S7_introlinetocamera_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "Intro line to camera",
+     "status": "alt",
+     "file": "clips/S7_introlinetocamera_seedance25_1_1080p.mp4",
+     "poster": "posters/S7_introlinetocamera_seedance25_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 3913527,
+     "route": "Seedance 2.5 from the start frame alone, made at 720p, 24 fps, scaled to 1080 and conformed to 29.97 at real speed from the start (120 frames, 4.0 s)",
+     "review": "The most animated read: the line from 0.3 s to 3.6 s with open-hand gestures, like a presenter, then a smile. Weak points: made at 720p, softer than the other two; the gestures are more than asked; the face drifts a little from the start frame. Its own sound: the line, word for word, in the model's voice (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "28 credits (4 s at 720p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S7_start.jpg",
+       "role": "Start frame",
+       "note": "The supplied screenshot, used as is: only resized to 1920x1080. No image model was used."
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame: a young man with curly dark hair in a red palm-print shirt sits in a white gaming chair behind a black microphone on a boom arm, a white game controller in his hands, earphones in, looking straight into the camera. Behind him a bright room with a row of pastel bunk beds and a painted city skyline mural. A man in a blue shirt sits at the left edge, half out of frame.\n\nThe camera is locked off: no zoom, no pan, no cuts. The framing, light and focus stay exactly as in the start frame for the whole shot. He keeps exactly the face, hair and build he has in the start frame.\n\nAt exactly 0.5 seconds he says to the camera, clearly, upbeat, like the opening of a video, word for word: \"Today we're surviving six stars in GTA six.\" He finishes by 3.3 seconds, speaking in sync with the words, with small natural head and hand movements. Then he holds a confident smile, still looking into the camera, until the end.\n\nNothing else happens. Nobody else speaks, the man on the left stays still. No text, no captions, no music. Sound: only his voice in the room.",
+     "promptFile": "prompts/S7_alan_intro_v1.txt"
+    }
+   ]
   }
  ]
 };
