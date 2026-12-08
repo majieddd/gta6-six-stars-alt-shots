@@ -742,6 +742,104 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/S7_alan_intro_v1.txt"
     }
    ]
+  },
+  {
+   "id": "S8",
+   "comment": null,
+   "origin": "Request, 2026-12-08",
+   "cite": "Request in chat, 2026-12-08, for the same scene as S6",
+   "title": "A close-up of the tank's cannon firing, in slow motion",
+   "note": "\"I also want another shot in this scene. A close up slow motion shot of the tank canon firing.\"",
+   "timeline": "The same moment as S6: in the V1 cut at about 3:58, seen from behind the tank. In Alex's run capture the tank fires at about 20:20.6 and the shell's trail reaches the helicopter a moment later. The game camera stays behind the tank, so the gun itself is never seen up close.",
+   "plan": "A start frame made from the S6 reference and a frame of the capture: the camera close beside the turret of the desert-tan tank, its long gun raised toward the helicopter, small in the sky, with the hangar behind. From it, one take on each of MAGI-2, Kling 4.0 and Seedance 2.5 with the same prompt, 5 s at about quarter speed: a beat of stillness, then the muzzle flash, the recoil, a ring of smoke and the shell leaving.",
+   "flags": [
+    "The reference frame and the capture frame are not on this page: they are gameplay captures. The start frame was made from them by an image model, and its prompt is shown with it.",
+    "Slow motion as made by each model, conformed frame for frame (no repeated frames). No HUD: a replay or cutscene angle."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S8_closeupthecannonfiresslowmotion_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Close-up: the cannon fires, slow motion",
+     "status": "pick",
+     "file": "clips/S8_closeupthecannonfiresslowmotion_kling40_1_1080p.mp4",
+     "poster": "posters/S8_closeupthecannonfiresslowmotion_kling40_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 4598334,
+     "route": "Kling 4.0 from the start frame alone, 5 s at 24 fps, conformed frame for frame to 29.97 (no repeated frames; 120 frames, 4.0 s)",
+     "review": "Follows the brief most closely: a still beat, then at 0.8 s a blinding flash at the muzzle and a cone of fire toward the sky, the frame jolts and dust blows off the hull, and from 1.8 s thick white smoke rolls out of the muzzle and keeps billowing to the end, with the helicopter still small in the sky behind. Weak points: the flash tints the whole tank orange for a few frames; the barrel's recoil is slight. Its own sound: the cannon; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S8_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the S6 gameplay frame and a frame of the run capture a moment before the shot (both stay off this page): the camera moved in close beside the turret; the tank's colour, the helicopter, the hangar, sky and sun follow the frames.",
+       "platePrompt": "Make a new 16:9 frame of the same moment as image 1: a cinematic close-up in the same photorealistic next-generation open-world action video game, rendered in its real-time game engine. Not live action, not a drawing. Image 2 is the same tank from behind a moment earlier and shows its colour and the setting more clearly.\n\nCAMERA: close to the tank, low beside the front of its turret, looking along the side of its main gun toward the muzzle. Shallow depth of field.\n\nSUBJECT: the long main gun barrel of the same desert-tan battle tank, big and sharp, running from the lower left of the frame up to the upper right, raised at about 30 degrees and aimed at the sky. The muzzle end is clearly visible right of centre with its dark open bore. The front edge of the tan turret fills the lower left corner, with scuffs, dust and dirt on the paint. Thin grey smoke drifts from the turret, as in the images. It has not fired yet.\n\nBACKGROUND, soft and out of focus: the same bright blue sky with thin wispy white clouds, the dark military helicopter small and high in the sky where the gun points, and at the bottom right the tops of the same long beige hangars.\n\nLIGHT, matching the images: the same high sun and warm midday light, hard highlights along the top of the barrel and short hard shadows.\n\nNo on-screen interface, no compass, no stars, no minimap, no targeting box, no text. No people visible.",
+       "platePromptFile": "prompts/S8_cannon_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A close-up of a battle tank's main gun firing, in dramatic slow motion. Gameplay from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard highlights. No people visible, no on-screen interface, no text.\n\nAs in the start frame: the camera is close beside the front of the desert-tan tank's turret. The long gun barrel runs from the lower left up to the upper right, aimed at the sky, its muzzle right of centre. The dark military helicopter is small and soft in the sky behind, the beige hangar soft at the bottom right. Thin grey smoke drifts from the turret.\n\nEverything moves in slow motion, about a quarter of real speed, like high-speed camera footage.\n\nTiming:\n- 0 to 1 s: stillness. The barrel holds steady, aimed up; the turret smoke drifts slowly.\n- At about 1 s: the gun fires. A blinding orange-white flash bursts from the muzzle, and a cone of fire and glowing gas blasts out of it toward the sky.\n- 1 to 2.5 s: the barrel recoils back toward the turret and the whole tank jolts. A thick ring of grey smoke and a ripple of hot air spread slowly outward from the muzzle; dust, grit and flakes of paint shake off the barrel and the turret into the air.\n- 2.5 to 5 s: a dense cloud of grey-white smoke rolls slowly out of the muzzle and curls up into the sky, lit orange from inside at first, then fading; the barrel settles back into place; sparks and embers drift down past the camera. The helicopter stays small in the background.\n\nCamera: steady and close, with a short shake when the gun fires, then still. No zoom.\n\nSound: a deep, slowed-down cannon boom with a long low rumble and a metallic ring, grit pattering on the hull. No speech, no music.",
+     "promptFile": "prompts/S8_cannon_fire_v1.txt"
+    },
+    {
+     "key": "S8_closeupthecannonfiresslowmotion_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Close-up: the cannon fires, slow motion",
+     "status": "alt",
+     "file": "clips/S8_closeupthecannonfiresslowmotion_magi2_1_1080p.mp4",
+     "poster": "posters/S8_closeupthecannonfiresslowmotion_magi2_1_1080p.jpg",
+     "seconds": 3.5,
+     "res": "1920x1080",
+     "bytes": 4442955,
+     "route": "MAGI-2 from the start frame alone, 5.2 s at 25 fps, the first 4.2 s conformed frame for frame to 29.97 (no repeated frames; 105 frames, 3.5 s)",
+     "review": "The biggest blast: at 0.4 s a white flash fills the right half of the frame, a long jet of flame streams from the muzzle to 1.7 s, then an orange fireball rolls out of it and turns to dark grey smoke, with sparks and grit flying. Weak points: it fires almost at once, with no beat before; the fireball reads more like an explosion at the muzzle than a gun's smoke; after 4.2 s the smoke vanishes and the shot drifts back to the start frame, so it is cut there (3.5 s). Its own sound: the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S8_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the S6 gameplay frame and a frame of the run capture a moment before the shot (both stay off this page): the camera moved in close beside the turret; the tank's colour, the helicopter, the hangar, sky and sun follow the frames.",
+       "platePrompt": "Make a new 16:9 frame of the same moment as image 1: a cinematic close-up in the same photorealistic next-generation open-world action video game, rendered in its real-time game engine. Not live action, not a drawing. Image 2 is the same tank from behind a moment earlier and shows its colour and the setting more clearly.\n\nCAMERA: close to the tank, low beside the front of its turret, looking along the side of its main gun toward the muzzle. Shallow depth of field.\n\nSUBJECT: the long main gun barrel of the same desert-tan battle tank, big and sharp, running from the lower left of the frame up to the upper right, raised at about 30 degrees and aimed at the sky. The muzzle end is clearly visible right of centre with its dark open bore. The front edge of the tan turret fills the lower left corner, with scuffs, dust and dirt on the paint. Thin grey smoke drifts from the turret, as in the images. It has not fired yet.\n\nBACKGROUND, soft and out of focus: the same bright blue sky with thin wispy white clouds, the dark military helicopter small and high in the sky where the gun points, and at the bottom right the tops of the same long beige hangars.\n\nLIGHT, matching the images: the same high sun and warm midday light, hard highlights along the top of the barrel and short hard shadows.\n\nNo on-screen interface, no compass, no stars, no minimap, no targeting box, no text. No people visible.",
+       "platePromptFile": "prompts/S8_cannon_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A close-up of a battle tank's main gun firing, in dramatic slow motion. Gameplay from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard highlights. No people visible, no on-screen interface, no text.\n\nAs in the start frame: the camera is close beside the front of the desert-tan tank's turret. The long gun barrel runs from the lower left up to the upper right, aimed at the sky, its muzzle right of centre. The dark military helicopter is small and soft in the sky behind, the beige hangar soft at the bottom right. Thin grey smoke drifts from the turret.\n\nEverything moves in slow motion, about a quarter of real speed, like high-speed camera footage.\n\nTiming:\n- 0 to 1 s: stillness. The barrel holds steady, aimed up; the turret smoke drifts slowly.\n- At about 1 s: the gun fires. A blinding orange-white flash bursts from the muzzle, and a cone of fire and glowing gas blasts out of it toward the sky.\n- 1 to 2.5 s: the barrel recoils back toward the turret and the whole tank jolts. A thick ring of grey smoke and a ripple of hot air spread slowly outward from the muzzle; dust, grit and flakes of paint shake off the barrel and the turret into the air.\n- 2.5 to 5 s: a dense cloud of grey-white smoke rolls slowly out of the muzzle and curls up into the sky, lit orange from inside at first, then fading; the barrel settles back into place; sparks and embers drift down past the camera. The helicopter stays small in the background.\n\nCamera: steady and close, with a short shake when the gun fires, then still. No zoom.\n\nSound: a deep, slowed-down cannon boom with a long low rumble and a metallic ring, grit pattering on the hull. No speech, no music.",
+     "promptFile": "prompts/S8_cannon_fire_v1.txt"
+    },
+    {
+     "key": "S8_closeupthecannonfiresslowmotion_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "Close-up: the cannon fires, slow motion",
+     "status": "alt",
+     "file": "clips/S8_closeupthecannonfiresslowmotion_seedance25_1_1080p.mp4",
+     "poster": "posters/S8_closeupthecannonfiresslowmotion_seedance25_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 6084749,
+     "route": "Seedance 2.5 from the start frame alone, made at 720p, 24 fps, scaled to 1080 and conformed frame for frame to 29.97 (no repeated frames; 120 frames, 4.0 s)",
+     "review": "A huge flash at 0.4 s that whites out the right of the frame, then a flame jet with the muzzle glowing red-hot to about 2 s, sparks drifting down past the camera. Weak points: it fires almost at once; the smoke spreads across the sky as haze and clears by 2.5 s, so the second half is a still barrel; the helicopter is lost in the smoke for a while; made at 720p, softer. Its own sound: the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "35 credits (5 s at 720p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S8_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the S6 gameplay frame and a frame of the run capture a moment before the shot (both stay off this page): the camera moved in close beside the turret; the tank's colour, the helicopter, the hangar, sky and sun follow the frames.",
+       "platePrompt": "Make a new 16:9 frame of the same moment as image 1: a cinematic close-up in the same photorealistic next-generation open-world action video game, rendered in its real-time game engine. Not live action, not a drawing. Image 2 is the same tank from behind a moment earlier and shows its colour and the setting more clearly.\n\nCAMERA: close to the tank, low beside the front of its turret, looking along the side of its main gun toward the muzzle. Shallow depth of field.\n\nSUBJECT: the long main gun barrel of the same desert-tan battle tank, big and sharp, running from the lower left of the frame up to the upper right, raised at about 30 degrees and aimed at the sky. The muzzle end is clearly visible right of centre with its dark open bore. The front edge of the tan turret fills the lower left corner, with scuffs, dust and dirt on the paint. Thin grey smoke drifts from the turret, as in the images. It has not fired yet.\n\nBACKGROUND, soft and out of focus: the same bright blue sky with thin wispy white clouds, the dark military helicopter small and high in the sky where the gun points, and at the bottom right the tops of the same long beige hangars.\n\nLIGHT, matching the images: the same high sun and warm midday light, hard highlights along the top of the barrel and short hard shadows.\n\nNo on-screen interface, no compass, no stars, no minimap, no targeting box, no text. No people visible.",
+       "platePromptFile": "prompts/S8_cannon_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A close-up of a battle tank's main gun firing, in dramatic slow motion. Gameplay from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard highlights. No people visible, no on-screen interface, no text.\n\nAs in the start frame: the camera is close beside the front of the desert-tan tank's turret. The long gun barrel runs from the lower left up to the upper right, aimed at the sky, its muzzle right of centre. The dark military helicopter is small and soft in the sky behind, the beige hangar soft at the bottom right. Thin grey smoke drifts from the turret.\n\nEverything moves in slow motion, about a quarter of real speed, like high-speed camera footage.\n\nTiming:\n- 0 to 1 s: stillness. The barrel holds steady, aimed up; the turret smoke drifts slowly.\n- At about 1 s: the gun fires. A blinding orange-white flash bursts from the muzzle, and a cone of fire and glowing gas blasts out of it toward the sky.\n- 1 to 2.5 s: the barrel recoils back toward the turret and the whole tank jolts. A thick ring of grey smoke and a ripple of hot air spread slowly outward from the muzzle; dust, grit and flakes of paint shake off the barrel and the turret into the air.\n- 2.5 to 5 s: a dense cloud of grey-white smoke rolls slowly out of the muzzle and curls up into the sky, lit orange from inside at first, then fading; the barrel settles back into place; sparks and embers drift down past the camera. The helicopter stays small in the background.\n\nCamera: steady and close, with a short shake when the gun fires, then still. No zoom.\n\nSound: a deep, slowed-down cannon boom with a long low rumble and a metallic ring, grit pattering on the hull. No speech, no music.",
+     "promptFile": "prompts/S8_cannon_fire_v1.txt"
+    }
+   ]
   }
  ]
 };

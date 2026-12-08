@@ -1,0 +1,15 @@
+A close-up of a battle tank's main gun firing, in dramatic slow motion. Gameplay from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard highlights. No people visible, no on-screen interface, no text.
+
+As in the start frame: the camera is close beside the front of the desert-tan tank's turret. The long gun barrel runs from the lower left up to the upper right, aimed at the sky, its muzzle right of centre. The dark military helicopter is small and soft in the sky behind, the beige hangar soft at the bottom right. Thin grey smoke drifts from the turret.
+
+Everything moves in slow motion, about a quarter of real speed, like high-speed camera footage.
+
+Timing:
+- 0 to 1 s: stillness. The barrel holds steady, aimed up; the turret smoke drifts slowly.
+- At about 1 s: the gun fires. A blinding orange-white flash bursts from the muzzle, and a cone of fire and glowing gas blasts out of it toward the sky.
+- 1 to 2.5 s: the barrel recoils back toward the turret and the whole tank jolts. A thick ring of grey smoke and a ripple of hot air spread slowly outward from the muzzle; dust, grit and flakes of paint shake off the barrel and the turret into the air.
+- 2.5 to 5 s: a dense cloud of grey-white smoke rolls slowly out of the muzzle and curls up into the sky, lit orange from inside at first, then fading; the barrel settles back into place; sparks and embers drift down past the camera. The helicopter stays small in the background.
+
+Camera: steady and close, with a short shake when the gun fires, then still. No zoom.
+
+Sound: a deep, slowed-down cannon boom with a long low rumble and a metallic ring, grit pattering on the hull. No speech, no music.
