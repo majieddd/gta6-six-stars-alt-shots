@@ -1,5 +1,5 @@
 window.ALT_SHOTS = {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "shots": [
   {
    "id": "S1",
@@ -451,6 +451,105 @@ window.ALT_SHOTS = {
      ],
      "prompt": "A helicopter is blown up in the night sky, in dramatic slow motion. Gameplay from a photorealistic modern open-world action video game at night, the same real-time game engine look as the start frame: sharp rendering, deep blue starry sky, slight bloom on lights. No people, no on-screen interface, no text.\n\nSetting, as in the start frame: the camera is on the ground looking up. A dark green helicopter hovers in the upper middle of the frame with red and white lights and a bright white searchlight beam slanting from its nose down to the lower left. A big smoke cloud lit white from behind and an orange street lamp with a star-shaped flare are on the right; dark treetops along the bottom.\n\nEverything moves in slow motion, about a quarter of real speed.\n\nTiming:\n- 0 to 1 s: the helicopter hovers, its rotor turning slowly, the searchlight beam steady.\n- At about 1 s: a rocket with a bright flame and a thin grey smoke trail rises fast from the lower left corner and strikes the top of the helicopter's body, just under the main rotor, where the white light is.\n- 1 to 2 s: a blinding white and yellow flash at the impact, then a huge ball of orange fire and black smoke swells slowly out of the body in every direction, lighting the smoke cloud and the treetops orange.\n- 2 to 4 s: in slow motion, burning panels, glass and bright sparks fly outward and tumble; the main rotor blades snap off and spin away; the tail boom breaks; the searchlight beam flickers and goes out.\n- 4 to 5 s: the burning wreck tips nose down and begins to fall, trailing fire and thick black smoke, still slow; embers drift across the frame.\n\nCamera: steady, a very slow push in toward the explosion, the helicopter kept in frame the whole time.\n\nSound: a deep slowed-down boom with a long low rumble, metal tearing, debris whistling, the rotor winding down. No speech, no music.",
      "promptFile": "prompts/S4_heli_blowup_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "comment": null,
+   "origin": "Request, 2026-12-08",
+   "cite": "Request in chat, 2026-12-08, with a gameplay frame as the reference",
+   "title": "Inside the helicopter: a quiet moment, then the tank's hit",
+   "note": "\"use this frame as reference I want you to make me a cinematic video game shot of the crew pit inside the helicopter and it get's blown up at the end, so like a moment of silence before the chaos \"explosion\". match the lighting, the position of the heli and the tank, the sun, the shadows. the sky. I want the female crew member to be hold the microphone in her hand.\"",
+   "timeline": "Not in the V1 cut as far as the 2 s scan shows: the reference frame matches none of the cut's frames. Where it goes is the editor's call.",
+   "plan": "A start frame made from the reference: the helicopter's cockpit seen from between the two front seats, a woman crew member in the left seat holding a handheld radio microphone at her lips, the pilot on the right, and through the windscreen the same runway, tank 72, hangars, sky and midday sun. From it, one take on each of Kling 4.0, MAGI-2 and Seedance 2.5 with the same prompt, 8 s: five seconds of quiet, the tank fires, the shell hits and the cockpit is blown apart.",
+   "flags": [
+    "\"Crew pit\" is read as the cockpit, with two crew in the front seats.",
+    "The reference frame is not on this page: it is a gameplay capture. The start frame was made from it by an image model, and its prompt is shown with it.",
+    "Real speed, not slow motion: none was asked for. No HUD: a cutscene shot."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S5_quietthenthehit_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Quiet, then the hit",
+     "status": "pick",
+     "file": "clips/S5_quietthenthehit_magi2_1_1080p.mp4",
+     "poster": "posters/S5_quietthenthehit_magi2_1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 12552706,
+     "route": "MAGI-2 from the start frame alone, 8.1 s at 25 fps, conformed to 29.97 at real speed (240 frames, 8.0 s)",
+     "review": "Holds the brief best. Five seconds of real stillness: she keeps the microphone at her lips and breathes, the pilot's hands stay on the controls, and the helicopter stays where the start frame put it, with the tank smoking on the runway and the hangars on the right. At about 5 s a flash on the runway, at 5.3 s the windscreen glows white and cracks, then it shatters and fire and black smoke roll in, the crew lit orange, until the frame whites out at 7.5 s. Weak points: the tank is small and far, so the shot that hits them reads as a flash rather than a gun firing; the turret never visibly turns. Its own sound: breathing, then the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "20 credits (8 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S5_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the supplied gameplay frame (it stays off this page): the cockpit and its crew are new; the runway, tank 72, hangars, trucks, sky and sun outside follow the frame.",
+       "platePrompt": "Make a new 16:9 frame: a cinematic shot from inside the cockpit of the dark military helicopter in image 1, in the same photorealistic modern open-world action video game, rendered in its real-time game engine like an in-game cutscene. Not live action, not a drawing.\n\nCAMERA: inside the cockpit, behind and between the two front seats, at head height, looking forward and down through the big curved windscreen and the lower chin windows.\n\nCREW: two crew in olive-green flight suits, dark helmets with the visors up, and headsets.\n1. Left seat: a woman, seen from behind and from her right side, her face in profile. She holds a black handheld radio microphone on a coiled black cord in her right hand, raised close to her mouth, about to speak. Calm, focused, still.\n2. Right seat: the pilot, seen from behind, both hands on the controls.\n\nCOCKPIT: dark grey instrument panels with a few glowing screens and switches, worn metal and fabric, the frame of the windscreen around the view. Bright daylight comes in through the glass and lights their helmets and shoulders.\n\nOUTSIDE, matching image 1: the helicopter hovers above the same wide pale concrete runway with yellow lines, on the same clear sunny day. Below and ahead, a little left of centre, on the runway: the same desert-tan battle tank with \"72\" painted on its turret, grey smoke rising from it, its long gun turned up toward the helicopter. Along the runway on the other side: the same long beige hangars and white pickup trucks, small at this height. Flat land to the horizon.\n\nLIGHT, matching image 1: the same bright blue sky with thin wispy white clouds, the same high sun and warm midday light, the same short hard shadows on the runway.\n\nNo on-screen interface, no compass, no stars, no minimap, no text except the 72 on the tank.",
+       "platePromptFile": "prompts/S5_cockpit_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A cinematic in-game cutscene shot from a photorealistic modern open-world action video game, the same real-time game engine look as the start frame: inside a military helicopter's cockpit on a bright sunny day, a moment of quiet before it is hit and blown apart. No on-screen interface, no text.\n\nAs in the start frame: the camera is behind and between the two front seats. In the left seat a woman in an olive flight suit and dark helmet holds a black handheld radio microphone on a coiled cord close to her mouth. The pilot in the right seat holds the controls. Through the windscreen: a wide concrete runway with yellow lines, a desert-tan tank with \"72\" on its turret and grey smoke rising from it, beige hangars and white pickup trucks on the right, blue sky with thin clouds, high midday sun.\n\nTiming:\n- 0 to 5 s: stillness. The helicopter hovers, swaying very gently. Sunlight and the soft shadow of the turning rotor sweep slowly across the cockpit. The woman holds the microphone near her lips, takes a breath and waits; she does not speak. The pilot's hands stay steady. Below, the tank's turret turns slowly and its long gun lifts until it points straight at the helicopter.\n- At about 5 s: a bright muzzle flash and a burst of smoke at the end of the tank's gun.\n- 5.5 to 8 s: the shell hits the front of the helicopter. A blinding white flash fills the windscreen, the glass shatters inward, and a ball of orange fire and black smoke bursts into the cockpit; glass, sparks and debris fly toward the camera, the whole cockpit lurches and tilts, and the frame whites out in fire and smoke.\n\nCamera: a very slow push in between the seats during the quiet, then a violent shake at the impact.\n\nSound: near silence at first, only the muffled steady thump of the rotor, faint radio static and her slow breath; then a huge deep explosion, shattering glass and tearing metal. No speech, no music.",
+     "promptFile": "prompts/S5_cockpit_blast_v1.txt"
+    },
+    {
+     "key": "S5_quietthenthehit_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Quiet, then the hit",
+     "status": "alt",
+     "file": "clips/S5_quietthenthehit_kling40_1_1080p.mp4",
+     "poster": "posters/S5_quietthenthehit_kling40_1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 13802315,
+     "route": "Kling 4.0 from the start frame alone, 8 s at 24 fps, conformed to 29.97 at real speed (240 frames, 8.0 s)",
+     "review": "Sharp and calm in the first six seconds, the mic at her lips, but the helicopter slowly turns so the view swings left off the hangars. The tank fires at about 6.5 s and the fireball blooms at the tank, then at 7 s the windscreen bursts in a spray that looks like water and a tank-shaped piece tumbles into the glass: the hit does not read. Its own sound: a sigh, then the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "30 credits (8 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S5_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the supplied gameplay frame (it stays off this page): the cockpit and its crew are new; the runway, tank 72, hangars, trucks, sky and sun outside follow the frame.",
+       "platePrompt": "Make a new 16:9 frame: a cinematic shot from inside the cockpit of the dark military helicopter in image 1, in the same photorealistic modern open-world action video game, rendered in its real-time game engine like an in-game cutscene. Not live action, not a drawing.\n\nCAMERA: inside the cockpit, behind and between the two front seats, at head height, looking forward and down through the big curved windscreen and the lower chin windows.\n\nCREW: two crew in olive-green flight suits, dark helmets with the visors up, and headsets.\n1. Left seat: a woman, seen from behind and from her right side, her face in profile. She holds a black handheld radio microphone on a coiled black cord in her right hand, raised close to her mouth, about to speak. Calm, focused, still.\n2. Right seat: the pilot, seen from behind, both hands on the controls.\n\nCOCKPIT: dark grey instrument panels with a few glowing screens and switches, worn metal and fabric, the frame of the windscreen around the view. Bright daylight comes in through the glass and lights their helmets and shoulders.\n\nOUTSIDE, matching image 1: the helicopter hovers above the same wide pale concrete runway with yellow lines, on the same clear sunny day. Below and ahead, a little left of centre, on the runway: the same desert-tan battle tank with \"72\" painted on its turret, grey smoke rising from it, its long gun turned up toward the helicopter. Along the runway on the other side: the same long beige hangars and white pickup trucks, small at this height. Flat land to the horizon.\n\nLIGHT, matching image 1: the same bright blue sky with thin wispy white clouds, the same high sun and warm midday light, the same short hard shadows on the runway.\n\nNo on-screen interface, no compass, no stars, no minimap, no text except the 72 on the tank.",
+       "platePromptFile": "prompts/S5_cockpit_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A cinematic in-game cutscene shot from a photorealistic modern open-world action video game, the same real-time game engine look as the start frame: inside a military helicopter's cockpit on a bright sunny day, a moment of quiet before it is hit and blown apart. No on-screen interface, no text.\n\nAs in the start frame: the camera is behind and between the two front seats. In the left seat a woman in an olive flight suit and dark helmet holds a black handheld radio microphone on a coiled cord close to her mouth. The pilot in the right seat holds the controls. Through the windscreen: a wide concrete runway with yellow lines, a desert-tan tank with \"72\" on its turret and grey smoke rising from it, beige hangars and white pickup trucks on the right, blue sky with thin clouds, high midday sun.\n\nTiming:\n- 0 to 5 s: stillness. The helicopter hovers, swaying very gently. Sunlight and the soft shadow of the turning rotor sweep slowly across the cockpit. The woman holds the microphone near her lips, takes a breath and waits; she does not speak. The pilot's hands stay steady. Below, the tank's turret turns slowly and its long gun lifts until it points straight at the helicopter.\n- At about 5 s: a bright muzzle flash and a burst of smoke at the end of the tank's gun.\n- 5.5 to 8 s: the shell hits the front of the helicopter. A blinding white flash fills the windscreen, the glass shatters inward, and a ball of orange fire and black smoke bursts into the cockpit; glass, sparks and debris fly toward the camera, the whole cockpit lurches and tilts, and the frame whites out in fire and smoke.\n\nCamera: a very slow push in between the seats during the quiet, then a violent shake at the impact.\n\nSound: near silence at first, only the muffled steady thump of the rotor, faint radio static and her slow breath; then a huge deep explosion, shattering glass and tearing metal. No speech, no music.",
+     "promptFile": "prompts/S5_cockpit_blast_v1.txt"
+    },
+    {
+     "key": "S5_quietthenthehit_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "Quiet, then the hit",
+     "status": "alt",
+     "file": "clips/S5_quietthenthehit_seedance25_1_1080p.mp4",
+     "poster": "posters/S5_quietthenthehit_seedance25_1_1080p.jpg",
+     "seconds": 8.0,
+     "res": "1920x1080",
+     "bytes": 14589311,
+     "route": "Seedance 2.5 from the start frame alone, made at 720p, 24 fps, scaled to 1080 and conformed to 29.97 at real speed (240 frames, 8.0 s)",
+     "review": "The clearest cause and effect: the helicopter drifts forward down the runway until tank 72 faces it head on with its gun up, the tank fires at about 5.5 s, the glass cracks white, fire pours in and engulfs the cockpit, and it ends dark with embers at 7.5 s. Weak points: the helicopter moves, so the hangars fall behind and the position no longer matches the reference frame; made at 720p, softer than MAGI-2. Its own sound: breathing, then the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "56 credits (8 s at 720p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S5_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the supplied gameplay frame (it stays off this page): the cockpit and its crew are new; the runway, tank 72, hangars, trucks, sky and sun outside follow the frame.",
+       "platePrompt": "Make a new 16:9 frame: a cinematic shot from inside the cockpit of the dark military helicopter in image 1, in the same photorealistic modern open-world action video game, rendered in its real-time game engine like an in-game cutscene. Not live action, not a drawing.\n\nCAMERA: inside the cockpit, behind and between the two front seats, at head height, looking forward and down through the big curved windscreen and the lower chin windows.\n\nCREW: two crew in olive-green flight suits, dark helmets with the visors up, and headsets.\n1. Left seat: a woman, seen from behind and from her right side, her face in profile. She holds a black handheld radio microphone on a coiled black cord in her right hand, raised close to her mouth, about to speak. Calm, focused, still.\n2. Right seat: the pilot, seen from behind, both hands on the controls.\n\nCOCKPIT: dark grey instrument panels with a few glowing screens and switches, worn metal and fabric, the frame of the windscreen around the view. Bright daylight comes in through the glass and lights their helmets and shoulders.\n\nOUTSIDE, matching image 1: the helicopter hovers above the same wide pale concrete runway with yellow lines, on the same clear sunny day. Below and ahead, a little left of centre, on the runway: the same desert-tan battle tank with \"72\" painted on its turret, grey smoke rising from it, its long gun turned up toward the helicopter. Along the runway on the other side: the same long beige hangars and white pickup trucks, small at this height. Flat land to the horizon.\n\nLIGHT, matching image 1: the same bright blue sky with thin wispy white clouds, the same high sun and warm midday light, the same short hard shadows on the runway.\n\nNo on-screen interface, no compass, no stars, no minimap, no text except the 72 on the tank.",
+       "platePromptFile": "prompts/S5_cockpit_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A cinematic in-game cutscene shot from a photorealistic modern open-world action video game, the same real-time game engine look as the start frame: inside a military helicopter's cockpit on a bright sunny day, a moment of quiet before it is hit and blown apart. No on-screen interface, no text.\n\nAs in the start frame: the camera is behind and between the two front seats. In the left seat a woman in an olive flight suit and dark helmet holds a black handheld radio microphone on a coiled cord close to her mouth. The pilot in the right seat holds the controls. Through the windscreen: a wide concrete runway with yellow lines, a desert-tan tank with \"72\" on its turret and grey smoke rising from it, beige hangars and white pickup trucks on the right, blue sky with thin clouds, high midday sun.\n\nTiming:\n- 0 to 5 s: stillness. The helicopter hovers, swaying very gently. Sunlight and the soft shadow of the turning rotor sweep slowly across the cockpit. The woman holds the microphone near her lips, takes a breath and waits; she does not speak. The pilot's hands stay steady. Below, the tank's turret turns slowly and its long gun lifts until it points straight at the helicopter.\n- At about 5 s: a bright muzzle flash and a burst of smoke at the end of the tank's gun.\n- 5.5 to 8 s: the shell hits the front of the helicopter. A blinding white flash fills the windscreen, the glass shatters inward, and a ball of orange fire and black smoke bursts into the cockpit; glass, sparks and debris fly toward the camera, the whole cockpit lurches and tilts, and the frame whites out in fire and smoke.\n\nCamera: a very slow push in between the seats during the quiet, then a violent shake at the impact.\n\nSound: near silence at first, only the muffled steady thump of the rotor, faint radio static and her slow breath; then a huge deep explosion, shattering glass and tearing metal. No speech, no music.",
+     "promptFile": "prompts/S5_cockpit_blast_v1.txt"
     }
    ]
   }

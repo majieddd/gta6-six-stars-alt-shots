@@ -1,0 +1,12 @@
+A cinematic in-game cutscene shot from a photorealistic modern open-world action video game, the same real-time game engine look as the start frame: inside a military helicopter's cockpit on a bright sunny day, a moment of quiet before it is hit and blown apart. No on-screen interface, no text.
+
+As in the start frame: the camera is behind and between the two front seats. In the left seat a woman in an olive flight suit and dark helmet holds a black handheld radio microphone on a coiled cord close to her mouth. The pilot in the right seat holds the controls. Through the windscreen: a wide concrete runway with yellow lines, a desert-tan tank with "72" on its turret and grey smoke rising from it, beige hangars and white pickup trucks on the right, blue sky with thin clouds, high midday sun.
+
+Timing:
+- 0 to 5 s: stillness. The helicopter hovers, swaying very gently. Sunlight and the soft shadow of the turning rotor sweep slowly across the cockpit. The woman holds the microphone near her lips, takes a breath and waits; she does not speak. The pilot's hands stay steady. Below, the tank's turret turns slowly and its long gun lifts until it points straight at the helicopter.
+- At about 5 s: a bright muzzle flash and a burst of smoke at the end of the tank's gun.
+- 5.5 to 8 s: the shell hits the front of the helicopter. A blinding white flash fills the windscreen, the glass shatters inward, and a ball of orange fire and black smoke bursts into the cockpit; glass, sparks and debris fly toward the camera, the whole cockpit lurches and tilts, and the frame whites out in fire and smoke.
+
+Camera: a very slow push in between the seats during the quiet, then a violent shake at the impact.
+
+Sound: near silence at first, only the muffled steady thump of the rotor, faint radio static and her slow breath; then a huge deep explosion, shattering glass and tearing metal. No speech, no music.
