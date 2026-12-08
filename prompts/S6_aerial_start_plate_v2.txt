@@ -1,0 +1,13 @@
+Make a new 16:9 frame of the same moment as image 1, seen from a different angle: a cinematic aerial shot in the same photorealistic next-generation open-world action video game, rendered in its real-time game engine. Not live action, not a drawing. Image 2 is the same moment a second earlier and shows the helicopter and the tank more clearly.
+
+CAMERA: high up in the air, about forty metres above the runway, just behind and above the dark military helicopter from the images, looking down past it at the runway at about 40 degrees.
+
+FOREGROUND: the helicopter, big and close, filling the left half of the frame, seen from behind in three-quarter view: dark grey body, its many-bladed main rotor a soft motion blur, tail boom and tail rotor toward the camera. It hovers high above the runway, nose tilted down toward the tank far below it.
+
+FAR BELOW, on the runway, right of centre, small because it is far down on the ground: the same desert-tan battle tank with "72" painted on its turret, its long gun raised and aimed straight up at the helicopter, grey smoke rising from its turret, scuffs and dust on its hull. It has not fired yet.
+
+SETTING, matching the images: the same wide pale concrete runway with yellow lines; along its right side the same long beige hangars with dark window bands, a smaller beige building, and white pickup trucks parked in front; flat land and low buildings out to the horizon, which runs across the top fifth of the frame.
+
+LIGHT, matching the images: the same bright blue sky with thin wispy white clouds, the same high sun and warm midday light, the same short hard shadows. The helicopter's shadow falls on the runway near the tank.
+
+No on-screen interface, no compass, no stars, no minimap, no targeting box, no text except the 72 on the tank. No people visible.

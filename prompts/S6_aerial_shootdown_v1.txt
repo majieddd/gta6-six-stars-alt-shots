@@ -1,0 +1,16 @@
+A cinematic aerial shot from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard short shadows. A battle tank on the ground shoots down a helicopter. No people visible, no on-screen interface, no text except the 72 on the tank.
+
+As in the start frame: the camera is high in the air just behind the dark grey military helicopter, which hovers big in the left half of the frame, its main rotor spinning. Far below, right of centre on the pale concrete runway with yellow lines, the desert-tan tank with "72" on its turret aims its long gun up at the helicopter, grey smoke rising from it. The beige hangars and white pickup trucks line the right side.
+
+Real speed, not slow motion.
+
+Timing:
+- 0 to 1 s: the helicopter hovers, rotor spinning, a slight sway. The tank's gun is locked on it.
+- At about 1 s: the tank fires its cannon: a bright muzzle flash, a ring of smoke and dust bursts out around the tank on the runway, the tank rocks back on its tracks.
+- 1 to 1.5 s: a glowing shell streaks straight up from the gun toward the helicopter, leaving a thin trail.
+- At about 1.5 s: the shell hits the helicopter's belly. A blinding flash, then a huge ball of orange fire and black smoke bursts out of the body.
+- 1.5 to 5 s: the helicopter is blown apart: rotor blades snap and fly off, burning panels, glass and sparks spray outward, the tail breaks away, and the burning wreck drops toward the runway trailing fire and thick black smoke.
+
+Camera: a very subtle, slow pan to the right with a slight drift, adding gentle movement; it stays high in the air and keeps the helicopter and the tank in frame the whole time.
+
+Sound: the helicopter's rotor thumping, the tank cannon's deep boom, then a huge explosion, metal tearing and debris. No speech, no music.

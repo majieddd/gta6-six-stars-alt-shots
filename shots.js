@@ -552,6 +552,104 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/S5_cockpit_blast_v1.txt"
     }
    ]
+  },
+  {
+   "id": "S6",
+   "comment": null,
+   "origin": "Request, 2026-12-08",
+   "cite": "Request in chat, 2026-12-08, with a gameplay frame as the reference",
+   "title": "A new angle on the tank shooting down the helicopter, from the air",
+   "note": "\"Specifically, the section where the character is driving through the military base with a tank and shoots down a helicopter. Please keep everything as visually close to the reference image as possible. The video should be in the style of a next gen open world video game like GTA VI. I want a different angle of when the tank shoots down the helicopter. The camera should be up in the air with the helicopter in the foreground and the tank in the ground firing its canon. there is a very subtle camera pan to add movement to the shot. the shot hits the helicopter and it explodes. the shot should be about 4 seconds long.\"",
+   "timeline": "In the V1 cut at about 3:58, where the cut shows the same moment from behind the tank. In Alex's run capture the helicopter comes into view at 20:20, is hit at about 20:22 and falls by 20:24.",
+   "plan": "A start frame made from the reference: the camera high in the air behind the helicopter, which hovers big in the foreground, with tank 72 far below on the runway aiming its gun up, and the same runway, hangars, pickups, sky and midday sun. From it, one take on each of Kling 4.0, MAGI-2 and Seedance 2.5 with the same prompt, 5 s, cut to 4 s: the tank fires, the shell hits the helicopter, it explodes and falls, with a subtle pan.",
+   "flags": [
+    "The reference frame is not on this page: it is a gameplay capture. The start frame was made from it, with one more frame of the same moment, by an image model, and its prompt is shown with it.",
+    "Made at 5 s and cut to the 4 s asked for; real speed, not slow motion. No HUD: the camera is off the player's view, so it plays as a replay or cutscene angle."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S6_fromtheairthetanksshot_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "From the air: the tank's shot",
+     "status": "pick",
+     "file": "clips/S6_fromtheairthetanksshot_magi2_1_1080p.mp4",
+     "poster": "posters/S6_fromtheairthetanksshot_magi2_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 5870459,
+     "route": "MAGI-2 from the start frame alone, 5.2 s at 25 fps, cut from 0.5 s and conformed to 29.97 at real speed (120 frames, 4.0 s)",
+     "review": "The clearest cause and effect. The helicopter hovers big in the foreground with tank 72 below; at 0.5 s the tank fires with a bright muzzle blast and a ring of dust on the runway, a glowing shell streaks from its gun up to the helicopter's belly and hits at 1.5 s: a white flash, a huge orange fireball, debris flying, and the burning wreck tips nose down and drops under a tall column of black smoke to the end. Gentle drift as the camera move. Weak points: the shell takes most of a second to climb; the end is the falling wreck, not its landing. Its own sound: the cannon and the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S6_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the supplied gameplay frame and one more frame of the same moment (both stay off this page): the camera moved up behind the helicopter; the tank, runway, hangars, pickups, sky and sun follow the frames. Second try: the first had the helicopter almost at the tank's height.",
+       "platePrompt": "Make a new 16:9 frame of the same moment as image 1, seen from a different angle: a cinematic aerial shot in the same photorealistic next-generation open-world action video game, rendered in its real-time game engine. Not live action, not a drawing. Image 2 is the same moment a second earlier and shows the helicopter and the tank more clearly.\n\nCAMERA: high up in the air, about forty metres above the runway, just behind and above the dark military helicopter from the images, looking down past it at the runway at about 40 degrees.\n\nFOREGROUND: the helicopter, big and close, filling the left half of the frame, seen from behind in three-quarter view: dark grey body, its many-bladed main rotor a soft motion blur, tail boom and tail rotor toward the camera. It hovers high above the runway, nose tilted down toward the tank far below it.\n\nFAR BELOW, on the runway, right of centre, small because it is far down on the ground: the same desert-tan battle tank with \"72\" painted on its turret, its long gun raised and aimed straight up at the helicopter, grey smoke rising from its turret, scuffs and dust on its hull. It has not fired yet.\n\nSETTING, matching the images: the same wide pale concrete runway with yellow lines; along its right side the same long beige hangars with dark window bands, a smaller beige building, and white pickup trucks parked in front; flat land and low buildings out to the horizon, which runs across the top fifth of the frame.\n\nLIGHT, matching the images: the same bright blue sky with thin wispy white clouds, the same high sun and warm midday light, the same short hard shadows. The helicopter's shadow falls on the runway near the tank.\n\nNo on-screen interface, no compass, no stars, no minimap, no targeting box, no text except the 72 on the tank. No people visible.",
+       "platePromptFile": "prompts/S6_aerial_start_plate_v2.txt"
+      }
+     ],
+     "prompt": "A cinematic aerial shot from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard short shadows. A battle tank on the ground shoots down a helicopter. No people visible, no on-screen interface, no text except the 72 on the tank.\n\nAs in the start frame: the camera is high in the air just behind the dark grey military helicopter, which hovers big in the left half of the frame, its main rotor spinning. Far below, right of centre on the pale concrete runway with yellow lines, the desert-tan tank with \"72\" on its turret aims its long gun up at the helicopter, grey smoke rising from it. The beige hangars and white pickup trucks line the right side.\n\nReal speed, not slow motion.\n\nTiming:\n- 0 to 1 s: the helicopter hovers, rotor spinning, a slight sway. The tank's gun is locked on it.\n- At about 1 s: the tank fires its cannon: a bright muzzle flash, a ring of smoke and dust bursts out around the tank on the runway, the tank rocks back on its tracks.\n- 1 to 1.5 s: a glowing shell streaks straight up from the gun toward the helicopter, leaving a thin trail.\n- At about 1.5 s: the shell hits the helicopter's belly. A blinding flash, then a huge ball of orange fire and black smoke bursts out of the body.\n- 1.5 to 5 s: the helicopter is blown apart: rotor blades snap and fly off, burning panels, glass and sparks spray outward, the tail breaks away, and the burning wreck drops toward the runway trailing fire and thick black smoke.\n\nCamera: a very subtle, slow pan to the right with a slight drift, adding gentle movement; it stays high in the air and keeps the helicopter and the tank in frame the whole time.\n\nSound: the helicopter's rotor thumping, the tank cannon's deep boom, then a huge explosion, metal tearing and debris. No speech, no music.",
+     "promptFile": "prompts/S6_aerial_shootdown_v1.txt"
+    },
+    {
+     "key": "S6_fromtheairthetanksshot_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "From the air: the tank's shot",
+     "status": "alt",
+     "file": "clips/S6_fromtheairthetanksshot_kling40_1_1080p.mp4",
+     "poster": "posters/S6_fromtheairthetanksshot_kling40_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 5791064,
+     "route": "Kling 4.0 from the start frame alone, 5 s at 24 fps, cut from 0.25 s and conformed to 29.97 at real speed (120 frames, 4.0 s)",
+     "review": "The most violent break-up: after the hit at 2 s the rotor blades snap off and spin away, the tail breaks, and the burning helicopter spins down out of frame as the camera tilts after it, leaving the smoke trail over the tank. Weak point: the tank fires at 0.25 s but its shell climbs straight up past the helicopter into the sky and drops back onto it, so the hit seems to come from above. Its own sound: the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S6_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the supplied gameplay frame and one more frame of the same moment (both stay off this page): the camera moved up behind the helicopter; the tank, runway, hangars, pickups, sky and sun follow the frames. Second try: the first had the helicopter almost at the tank's height.",
+       "platePrompt": "Make a new 16:9 frame of the same moment as image 1, seen from a different angle: a cinematic aerial shot in the same photorealistic next-generation open-world action video game, rendered in its real-time game engine. Not live action, not a drawing. Image 2 is the same moment a second earlier and shows the helicopter and the tank more clearly.\n\nCAMERA: high up in the air, about forty metres above the runway, just behind and above the dark military helicopter from the images, looking down past it at the runway at about 40 degrees.\n\nFOREGROUND: the helicopter, big and close, filling the left half of the frame, seen from behind in three-quarter view: dark grey body, its many-bladed main rotor a soft motion blur, tail boom and tail rotor toward the camera. It hovers high above the runway, nose tilted down toward the tank far below it.\n\nFAR BELOW, on the runway, right of centre, small because it is far down on the ground: the same desert-tan battle tank with \"72\" painted on its turret, its long gun raised and aimed straight up at the helicopter, grey smoke rising from its turret, scuffs and dust on its hull. It has not fired yet.\n\nSETTING, matching the images: the same wide pale concrete runway with yellow lines; along its right side the same long beige hangars with dark window bands, a smaller beige building, and white pickup trucks parked in front; flat land and low buildings out to the horizon, which runs across the top fifth of the frame.\n\nLIGHT, matching the images: the same bright blue sky with thin wispy white clouds, the same high sun and warm midday light, the same short hard shadows. The helicopter's shadow falls on the runway near the tank.\n\nNo on-screen interface, no compass, no stars, no minimap, no targeting box, no text except the 72 on the tank. No people visible.",
+       "platePromptFile": "prompts/S6_aerial_start_plate_v2.txt"
+      }
+     ],
+     "prompt": "A cinematic aerial shot from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard short shadows. A battle tank on the ground shoots down a helicopter. No people visible, no on-screen interface, no text except the 72 on the tank.\n\nAs in the start frame: the camera is high in the air just behind the dark grey military helicopter, which hovers big in the left half of the frame, its main rotor spinning. Far below, right of centre on the pale concrete runway with yellow lines, the desert-tan tank with \"72\" on its turret aims its long gun up at the helicopter, grey smoke rising from it. The beige hangars and white pickup trucks line the right side.\n\nReal speed, not slow motion.\n\nTiming:\n- 0 to 1 s: the helicopter hovers, rotor spinning, a slight sway. The tank's gun is locked on it.\n- At about 1 s: the tank fires its cannon: a bright muzzle flash, a ring of smoke and dust bursts out around the tank on the runway, the tank rocks back on its tracks.\n- 1 to 1.5 s: a glowing shell streaks straight up from the gun toward the helicopter, leaving a thin trail.\n- At about 1.5 s: the shell hits the helicopter's belly. A blinding flash, then a huge ball of orange fire and black smoke bursts out of the body.\n- 1.5 to 5 s: the helicopter is blown apart: rotor blades snap and fly off, burning panels, glass and sparks spray outward, the tail breaks away, and the burning wreck drops toward the runway trailing fire and thick black smoke.\n\nCamera: a very subtle, slow pan to the right with a slight drift, adding gentle movement; it stays high in the air and keeps the helicopter and the tank in frame the whole time.\n\nSound: the helicopter's rotor thumping, the tank cannon's deep boom, then a huge explosion, metal tearing and debris. No speech, no music.",
+     "promptFile": "prompts/S6_aerial_shootdown_v1.txt"
+    },
+    {
+     "key": "S6_fromtheairthetanksshot_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "From the air: the tank's shot",
+     "status": "alt",
+     "file": "clips/S6_fromtheairthetanksshot_seedance25_1_1080p.mp4",
+     "poster": "posters/S6_fromtheairthetanksshot_seedance25_1_1080p.jpg",
+     "seconds": 4.0,
+     "res": "1920x1080",
+     "bytes": 6285679,
+     "route": "Seedance 2.5 from the start frame alone, made at 720p, 24 fps, cut from 0.75 s, scaled to 1080 and conformed to 29.97 at real speed (120 frames, 4.0 s)",
+     "review": "A clean, steady frame with the tank firing a bright flash at 0.25 s, then a fine explosion: a big white-orange fireball at 2.75 s, panels flying, and the wreck falls burning toward the runway. Weak points: nothing visibly travels from the tank to the helicopter; the hit comes 2.5 s after the tank fires, from a streak falling out of the sky; made at 720p, softer than MAGI-2. Its own sound: gunfire and the blast; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "35 credits (5 s at 720p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S6_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the supplied gameplay frame and one more frame of the same moment (both stay off this page): the camera moved up behind the helicopter; the tank, runway, hangars, pickups, sky and sun follow the frames. Second try: the first had the helicopter almost at the tank's height.",
+       "platePrompt": "Make a new 16:9 frame of the same moment as image 1, seen from a different angle: a cinematic aerial shot in the same photorealistic next-generation open-world action video game, rendered in its real-time game engine. Not live action, not a drawing. Image 2 is the same moment a second earlier and shows the helicopter and the tank more clearly.\n\nCAMERA: high up in the air, about forty metres above the runway, just behind and above the dark military helicopter from the images, looking down past it at the runway at about 40 degrees.\n\nFOREGROUND: the helicopter, big and close, filling the left half of the frame, seen from behind in three-quarter view: dark grey body, its many-bladed main rotor a soft motion blur, tail boom and tail rotor toward the camera. It hovers high above the runway, nose tilted down toward the tank far below it.\n\nFAR BELOW, on the runway, right of centre, small because it is far down on the ground: the same desert-tan battle tank with \"72\" painted on its turret, its long gun raised and aimed straight up at the helicopter, grey smoke rising from its turret, scuffs and dust on its hull. It has not fired yet.\n\nSETTING, matching the images: the same wide pale concrete runway with yellow lines; along its right side the same long beige hangars with dark window bands, a smaller beige building, and white pickup trucks parked in front; flat land and low buildings out to the horizon, which runs across the top fifth of the frame.\n\nLIGHT, matching the images: the same bright blue sky with thin wispy white clouds, the same high sun and warm midday light, the same short hard shadows. The helicopter's shadow falls on the runway near the tank.\n\nNo on-screen interface, no compass, no stars, no minimap, no targeting box, no text except the 72 on the tank. No people visible.",
+       "platePromptFile": "prompts/S6_aerial_start_plate_v2.txt"
+      }
+     ],
+     "prompt": "A cinematic aerial shot from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard short shadows. A battle tank on the ground shoots down a helicopter. No people visible, no on-screen interface, no text except the 72 on the tank.\n\nAs in the start frame: the camera is high in the air just behind the dark grey military helicopter, which hovers big in the left half of the frame, its main rotor spinning. Far below, right of centre on the pale concrete runway with yellow lines, the desert-tan tank with \"72\" on its turret aims its long gun up at the helicopter, grey smoke rising from it. The beige hangars and white pickup trucks line the right side.\n\nReal speed, not slow motion.\n\nTiming:\n- 0 to 1 s: the helicopter hovers, rotor spinning, a slight sway. The tank's gun is locked on it.\n- At about 1 s: the tank fires its cannon: a bright muzzle flash, a ring of smoke and dust bursts out around the tank on the runway, the tank rocks back on its tracks.\n- 1 to 1.5 s: a glowing shell streaks straight up from the gun toward the helicopter, leaving a thin trail.\n- At about 1.5 s: the shell hits the helicopter's belly. A blinding flash, then a huge ball of orange fire and black smoke bursts out of the body.\n- 1.5 to 5 s: the helicopter is blown apart: rotor blades snap and fly off, burning panels, glass and sparks spray outward, the tail breaks away, and the burning wreck drops toward the runway trailing fire and thick black smoke.\n\nCamera: a very subtle, slow pan to the right with a slight drift, adding gentle movement; it stays high in the air and keeps the helicopter and the tank in frame the whole time.\n\nSound: the helicopter's rotor thumping, the tank cannon's deep boom, then a huge explosion, metal tearing and debris. No speech, no music.",
+     "promptFile": "prompts/S6_aerial_shootdown_v1.txt"
+    }
+   ]
   }
  ]
 };
