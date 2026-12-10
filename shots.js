@@ -1,5 +1,5 @@
 window.ALT_SHOTS = {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "shots": [
   {
    "id": "S1",
@@ -1034,6 +1034,105 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 5 second close-up, no cuts.\n\nVOICE: the attached audio is his voice. He speaks exactly the words in the attached audio, in his own voice, lip-synced, at the same moments as the audio: a weak \"Uh,\" at 0.2 s, then \"subscribe for more videos!\" from 1.1 to 3.0 s.\n\nSUBJECT: the same young man with curly dark brown hair, a small earring and a gold satin shirt with a gold paisley collar, lying flat on his back on an artificial green grass floor, pinned under a big heavy black duffel bag stuffed with stacks of hundred-dollar bills that lies across his body. Loose stacks of cash lie on the grass around him. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nCAMERA: a handheld close-up from a camera operator standing over him, looking down at his face and the bag. Natural handheld movement the whole time: small drifts, sways and a slight bob, as if the operator is breathing and adjusting. It stays close on him. No zoom, no cuts.\n\nACTION:\n0 to 0.6 s: he lies under the bag, dazed, and lets out a weak \"Uh,\".\n1.1 to 3.0 s: he turns his eyes up to the camera with a weak, pained grin and says, a little out of breath: \"subscribe for more videos!\"\n3.0 to 5 s: his head drops back onto the grass and he stays pinned under the bag, still grinning weakly. He does not get up and the bag does not move off him.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: his voice from the attached audio and the quiet sounds of the room. Nobody else speaks. No subtitles, no text, no background music.",
      "promptFile": "prompts/S10_pinned_seedance_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "comment": null,
+   "origin": "Request, 2026-12-10",
+   "cite": "Request in chat, 2026-12-10, with a gameplay screenshot",
+   "title": "Jason hits an adrenaline shot to his arm, a slow-motion cutscene",
+   "note": "\"use this screenshot as reference, i want you to make me like a cinematic slow motion high quality shot of Jason hitting and adrenalin shot to his arm. use the screen shot as reference for Jasons outfit, the environment and the graphics. I want this shot to look like a cutscene out of GTA. i NEED IT TO BE 2 seconds and 7 frames\"",
+   "timeline": "A new moment: the screenshot (Jason from behind, shirtless with a sling harness, a rifle on his back and red-orange shorts, on a sunny suburban street with a white pickup, palms, power lines, a white wall and a chain-link fence) is not in the V1 cut's 2 s scan. Where it goes in the edit is the editor's call. Length asked for: 2 s 7 frames, 67 frames at 29.97.",
+   "plan": "A start frame made from the screenshot: the same man, outfit, street and game graphics, seen from the front in a low, close cutscene angle, holding an adrenaline auto-injector pen with an orange tip. From it, one take on each of MAGI-2, Kling 4.0 and Seedance 2.5 with the same prompt, 5 s at about a third of real speed: he lifts the pen, presses it to his upper arm, it clicks, a jolt of energy runs through him and he looks up, ready. Each take is cut to the 67 frames around the hit.",
+   "flags": [
+    "The screenshot is not on this page: it is a gameplay capture. The start frame was made from it by an image model, and its prompt is shown with it.",
+    "The first prompt (v1, needle-like wording: slams, veins, sweat) was refused by MAGI-2 as NSFW, credits refunded. All three takes use the softer v2 prompt: a medical adrenaline pen (like an EpiPen) pressed to his arm.",
+    "Slow motion as made by each model, conformed frame for frame (no repeated frames) to 67 frames. No HUD: a cutscene angle."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S11_slowmotioncutscenetheadrenalineshot_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Slow-motion cutscene: the adrenaline shot",
+     "status": "pick",
+     "file": "clips/S11_slowmotioncutscenetheadrenalineshot_kling40_1_1080p.mp4",
+     "poster": "posters/S11_slowmotioncutscenetheadrenalineshot_kling40_1_1080p.jpg",
+     "seconds": 2.2,
+     "res": "1920x1080",
+     "bytes": 3624715,
+     "route": "Kling 4.0 from the start frame alone, 5 s at 24 fps; source 0.9 to 3.7 s conformed frame for frame to 29.97 (no repeated frames; 67 frames, 2 s 7 frames)",
+     "review": "The clearest hit: from the first frame the orange tip of the pen is pressed into the outside of his upper left arm, he shifts his grip and pushes it in, then from 1.0 s his head tips back, mouth open, as the rush hits, and at 1.9 s he flings the pen away, the orange pen spinning off past the camera as the clip ends. The street, truck, wall, bloom and his harness and rifle hold steady. Weak points: no wind-up, the pen is already on the arm when the clip starts; the toss is cut mid-swing (the source goes on to him facing the camera, fists up, if a longer cut is wanted). Its own sound: whoosh and effects; no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S11_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the gameplay screenshot (which stays off this page): the same man, outfit, street and game look, turned to face a low, close cutscene camera, with the adrenaline pen in his right hand. No HUD.",
+       "platePrompt": "Make a new 16:9 frame: a cinematic cutscene shot from the same photorealistic next-generation open-world crime action video game as image 1, rendered in its real-time game engine with the same graphics: the same soft bloom, warm hazy sunlight, glowing highlights and slightly washed-out tropical colour. Not live action, not a drawing.\n\nThe same man as in image 1, now seen from the front. CAMERA: a low, close three-quarter angle from his front left, framing him from the waist up, his face and his upper left arm big in the frame, shallow depth of field like a film cutscene.\n\nSUBJECT, matching image 1 exactly: a fit, tanned man in his thirties, shirtless, short dark messy hair, dark stubble beard, wearing the same baggy red-orange shorts and the same black tactical sling harness across his bare chest and shoulders, with the same black assault rifle slung on his back, its stock showing behind his shoulder. He is tense and sweating, jaw clenched, breathing hard, looking down at his left arm. In his right fist he grips a chunky adrenaline auto-injector pen with a bright orange tip, raised and about to be slammed into the side of his upper left arm. It has not touched his arm yet.\n\nSETTING, the same place as image 1, soft and out of focus behind him: the sunny suburban street with the white two-tone pickup truck parked under big leafy trees, palm trees, a wooden power pole and power lines against the bright hazy sky, the white stucco wall with square pillars and the tall chain-link fence at the right.\n\nLIGHT: the same bright afternoon sun from behind him and to the right, a warm rim light on his shoulders and hair, bloom around the sky, warm bounce light on his face.\n\nA clean cutscene frame: no on-screen interface, no minimap, no health bars, no crosshair, no weapon icon, no ammo count, no text, no subtitles, no logos.",
+       "platePromptFile": "prompts/S11_adrenaline_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A cinematic slow-motion cutscene from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: soft bloom, warm hazy afternoon sun, glowing highlights, washed-out tropical colour. No on-screen interface, no text.\n\nAs in the start frame: the game's hero, with short dark hair and stubble, the black harness, the red-orange shorts, standing on the sunny suburban street with the white pickup truck under the trees, the palm trees and power lines, the white wall and the chain-link fence. In his right hand he holds a medical adrenaline auto-injector pen (like an EpiPen) with an orange tip: the game's health boost item.\n\nEverything moves in slow motion, about a third of real speed, like high-speed camera footage.\n\nTiming:\n- 0 to 0.8 s: he lifts the pen, focused, breathing hard, eyes on his left arm.\n- At about 1 s: he presses the orange tip firmly against the outside of his upper left arm and the pen clicks. Dust and droplets of water drift off his skin, sparkling in the sunlight.\n- 1 to 2.5 s: he holds it there. His whole body tenses with a jolt of energy, his head tips back, his eyes go wide and he lets out a deep breath.\n- 2.5 to 5 s: he lowers the pen and tosses it aside, rolls his shoulders, then looks straight into the camera, fired up and ready, fists clenched.\n\nCamera: a slow cinematic push-in toward his face and arm, with a small shake at the moment the pen clicks. Shallow depth of field, the street soft behind him.\n\nSound: a slowed-down whoosh, a sharp click from the pen, a deep heartbeat thump, a long heavy exhale. No speech, no music.",
+     "promptFile": "prompts/S11_adrenaline_v2.txt"
+    },
+    {
+     "key": "S11_slowmotioncutscenetheadrenalineshot_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Slow-motion cutscene: the adrenaline shot",
+     "status": "alt",
+     "file": "clips/S11_slowmotioncutscenetheadrenalineshot_magi2_1_1080p.mp4",
+     "poster": "posters/S11_slowmotioncutscenetheadrenalineshot_magi2_1_1080p.jpg",
+     "seconds": 2.2,
+     "res": "1920x1080",
+     "bytes": 2987429,
+     "route": "MAGI-2 from the start frame alone, 5.2 s at 25 fps; source 0.6 to 3.3 s conformed frame for frame to 29.97 (no repeated frames; 67 frames, 2 s 7 frames)",
+     "review": "Sharp and steady, with a slow push-in: he holds the pen in both hands at his chest, then from 0.5 s lifts his head and stares up, breathing out. Weak points: the pen never touches his arm, so there is no hit; little happens in the 67 frames. Its own sound: effects only, no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p; a first try with the v1 prompt was refused as NSFW and refunded)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S11_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the gameplay screenshot (which stays off this page): the same man, outfit, street and game look, turned to face a low, close cutscene camera, with the adrenaline pen in his right hand. No HUD.",
+       "platePrompt": "Make a new 16:9 frame: a cinematic cutscene shot from the same photorealistic next-generation open-world crime action video game as image 1, rendered in its real-time game engine with the same graphics: the same soft bloom, warm hazy sunlight, glowing highlights and slightly washed-out tropical colour. Not live action, not a drawing.\n\nThe same man as in image 1, now seen from the front. CAMERA: a low, close three-quarter angle from his front left, framing him from the waist up, his face and his upper left arm big in the frame, shallow depth of field like a film cutscene.\n\nSUBJECT, matching image 1 exactly: a fit, tanned man in his thirties, shirtless, short dark messy hair, dark stubble beard, wearing the same baggy red-orange shorts and the same black tactical sling harness across his bare chest and shoulders, with the same black assault rifle slung on his back, its stock showing behind his shoulder. He is tense and sweating, jaw clenched, breathing hard, looking down at his left arm. In his right fist he grips a chunky adrenaline auto-injector pen with a bright orange tip, raised and about to be slammed into the side of his upper left arm. It has not touched his arm yet.\n\nSETTING, the same place as image 1, soft and out of focus behind him: the sunny suburban street with the white two-tone pickup truck parked under big leafy trees, palm trees, a wooden power pole and power lines against the bright hazy sky, the white stucco wall with square pillars and the tall chain-link fence at the right.\n\nLIGHT: the same bright afternoon sun from behind him and to the right, a warm rim light on his shoulders and hair, bloom around the sky, warm bounce light on his face.\n\nA clean cutscene frame: no on-screen interface, no minimap, no health bars, no crosshair, no weapon icon, no ammo count, no text, no subtitles, no logos.",
+       "platePromptFile": "prompts/S11_adrenaline_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A cinematic slow-motion cutscene from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: soft bloom, warm hazy afternoon sun, glowing highlights, washed-out tropical colour. No on-screen interface, no text.\n\nAs in the start frame: the game's hero, with short dark hair and stubble, the black harness, the red-orange shorts, standing on the sunny suburban street with the white pickup truck under the trees, the palm trees and power lines, the white wall and the chain-link fence. In his right hand he holds a medical adrenaline auto-injector pen (like an EpiPen) with an orange tip: the game's health boost item.\n\nEverything moves in slow motion, about a third of real speed, like high-speed camera footage.\n\nTiming:\n- 0 to 0.8 s: he lifts the pen, focused, breathing hard, eyes on his left arm.\n- At about 1 s: he presses the orange tip firmly against the outside of his upper left arm and the pen clicks. Dust and droplets of water drift off his skin, sparkling in the sunlight.\n- 1 to 2.5 s: he holds it there. His whole body tenses with a jolt of energy, his head tips back, his eyes go wide and he lets out a deep breath.\n- 2.5 to 5 s: he lowers the pen and tosses it aside, rolls his shoulders, then looks straight into the camera, fired up and ready, fists clenched.\n\nCamera: a slow cinematic push-in toward his face and arm, with a small shake at the moment the pen clicks. Shallow depth of field, the street soft behind him.\n\nSound: a slowed-down whoosh, a sharp click from the pen, a deep heartbeat thump, a long heavy exhale. No speech, no music.",
+     "promptFile": "prompts/S11_adrenaline_v2.txt"
+    },
+    {
+     "key": "S11_slowmotioncutscenetheadrenalineshot_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "Slow-motion cutscene: the adrenaline shot",
+     "status": "alt",
+     "file": "clips/S11_slowmotioncutscenetheadrenalineshot_seedance25_1_1080p.mp4",
+     "poster": "posters/S11_slowmotioncutscenetheadrenalineshot_seedance25_1_1080p.jpg",
+     "seconds": 2.2,
+     "res": "1920x1080",
+     "bytes": 3522924,
+     "route": "Seedance 2.5 from the start frame alone, made at 720p, 24 fps, scaled to 1080; source 0.4 to 3.2 s conformed frame for frame to 29.97 (no repeated frames; 67 frames, 2 s 7 frames)",
+     "review": "The best beat: he raises the pen tip-up in front of his face, then brings it down onto his left arm at about 0.5 s, and from 1.3 s his head tips back as it takes hold. Weak points: made at 720p, so softer; where the pen meets the arm is hidden behind his forearm, so the hit reads less clearly than Kling's. Its own sound, quiet (-25 LUFS); no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "35 credits (5 s at 720p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S11_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the gameplay screenshot (which stays off this page): the same man, outfit, street and game look, turned to face a low, close cutscene camera, with the adrenaline pen in his right hand. No HUD.",
+       "platePrompt": "Make a new 16:9 frame: a cinematic cutscene shot from the same photorealistic next-generation open-world crime action video game as image 1, rendered in its real-time game engine with the same graphics: the same soft bloom, warm hazy sunlight, glowing highlights and slightly washed-out tropical colour. Not live action, not a drawing.\n\nThe same man as in image 1, now seen from the front. CAMERA: a low, close three-quarter angle from his front left, framing him from the waist up, his face and his upper left arm big in the frame, shallow depth of field like a film cutscene.\n\nSUBJECT, matching image 1 exactly: a fit, tanned man in his thirties, shirtless, short dark messy hair, dark stubble beard, wearing the same baggy red-orange shorts and the same black tactical sling harness across his bare chest and shoulders, with the same black assault rifle slung on his back, its stock showing behind his shoulder. He is tense and sweating, jaw clenched, breathing hard, looking down at his left arm. In his right fist he grips a chunky adrenaline auto-injector pen with a bright orange tip, raised and about to be slammed into the side of his upper left arm. It has not touched his arm yet.\n\nSETTING, the same place as image 1, soft and out of focus behind him: the sunny suburban street with the white two-tone pickup truck parked under big leafy trees, palm trees, a wooden power pole and power lines against the bright hazy sky, the white stucco wall with square pillars and the tall chain-link fence at the right.\n\nLIGHT: the same bright afternoon sun from behind him and to the right, a warm rim light on his shoulders and hair, bloom around the sky, warm bounce light on his face.\n\nA clean cutscene frame: no on-screen interface, no minimap, no health bars, no crosshair, no weapon icon, no ammo count, no text, no subtitles, no logos.",
+       "platePromptFile": "prompts/S11_adrenaline_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "A cinematic slow-motion cutscene from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: soft bloom, warm hazy afternoon sun, glowing highlights, washed-out tropical colour. No on-screen interface, no text.\n\nAs in the start frame: the game's hero, with short dark hair and stubble, the black harness, the red-orange shorts, standing on the sunny suburban street with the white pickup truck under the trees, the palm trees and power lines, the white wall and the chain-link fence. In his right hand he holds a medical adrenaline auto-injector pen (like an EpiPen) with an orange tip: the game's health boost item.\n\nEverything moves in slow motion, about a third of real speed, like high-speed camera footage.\n\nTiming:\n- 0 to 0.8 s: he lifts the pen, focused, breathing hard, eyes on his left arm.\n- At about 1 s: he presses the orange tip firmly against the outside of his upper left arm and the pen clicks. Dust and droplets of water drift off his skin, sparkling in the sunlight.\n- 1 to 2.5 s: he holds it there. His whole body tenses with a jolt of energy, his head tips back, his eyes go wide and he lets out a deep breath.\n- 2.5 to 5 s: he lowers the pen and tosses it aside, rolls his shoulders, then looks straight into the camera, fired up and ready, fists clenched.\n\nCamera: a slow cinematic push-in toward his face and arm, with a small shake at the moment the pen clicks. Shallow depth of field, the street soft behind him.\n\nSound: a slowed-down whoosh, a sharp click from the pen, a deep heartbeat thump, a long heavy exhale. No speech, no music.",
+     "promptFile": "prompts/S11_adrenaline_v2.txt"
     }
    ]
   }
