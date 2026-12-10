@@ -1,5 +1,5 @@
 window.ALT_SHOTS = {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "shots": [
   {
    "id": "S1",
@@ -838,6 +838,202 @@ window.ALT_SHOTS = {
      ],
      "prompt": "A close-up of a battle tank's main gun firing, in dramatic slow motion. Gameplay from a photorealistic next-generation open-world action video game, the same real-time game engine look as the start frame: sharp rendering, bright midday sun, clear blue sky with thin wispy clouds, hard highlights. No people visible, no on-screen interface, no text.\n\nAs in the start frame: the camera is close beside the front of the desert-tan tank's turret. The long gun barrel runs from the lower left up to the upper right, aimed at the sky, its muzzle right of centre. The dark military helicopter is small and soft in the sky behind, the beige hangar soft at the bottom right. Thin grey smoke drifts from the turret.\n\nEverything moves in slow motion, about a quarter of real speed, like high-speed camera footage.\n\nTiming:\n- 0 to 1 s: stillness. The barrel holds steady, aimed up; the turret smoke drifts slowly.\n- At about 1 s: the gun fires. A blinding orange-white flash bursts from the muzzle, and a cone of fire and glowing gas blasts out of it toward the sky.\n- 1 to 2.5 s: the barrel recoils back toward the turret and the whole tank jolts. A thick ring of grey smoke and a ripple of hot air spread slowly outward from the muzzle; dust, grit and flakes of paint shake off the barrel and the turret into the air.\n- 2.5 to 5 s: a dense cloud of grey-white smoke rolls slowly out of the muzzle and curls up into the sky, lit orange from inside at first, then fading; the barrel settles back into place; sparks and embers drift down past the camera. The helicopter stays small in the background.\n\nCamera: steady and close, with a short shake when the gun fires, then still. No zoom.\n\nSound: a deep, slowed-down cannon boom with a long low rumble and a metallic ring, grit pattering on the hull. No speech, no music.",
      "promptFile": "prompts/S8_cannon_fire_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "comment": null,
+   "origin": "Request, 2026-12-09",
+   "cite": "Request in chat, 2026-12-09, with a reference photo and an audio reference",
+   "title": "Outro: Tanner wins, then the bag of cash knocks him down",
+   "note": "\"The man should be celebrating and say \"Alright let's GO! I won!.\" Then he says \"Alright now where's my mon-\" but he is cut off when a big duffel bag filled with stacks of cash that had been thrown at him from offscreen, hits him in the chest and knocks him to the ground. the clip should be about 10 seconds long total.\"",
+   "timeline": "The outro, cut with the team's camera footage of the bunk-bed set (Canon3B_0042). Only Tanner, in the gold shirt, is in the shot.",
+   "plan": "A start frame made from his reference photo with the two other people removed, the set filled in behind them. From it, one 10 s take on each of MAGI-2, Kling 4.0 and Seedance 2.5: he celebrates and shouts the first line, asks for his money, a duffel bag of cash flies in from the left and knocks him flat, and the camera follows him to the floor. His supplied audio is the voice: Seedance was given it as a reference; on the other two it replaces the model's voice, line by line, over the take's own sound with the model's voice removed.",
+   "flags": [
+    "His reference photo and his audio are not on this page. The clips here carry the models' own voices (Seedance: only its sound effects); the versions with his audio go to him by file.",
+    "AI-generated people, not real footage: the face can drift from the real Tanner, and each review says where."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S9_outrothewinthenthebagofcash_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "Outro: the win, then the bag of cash",
+     "status": "pick",
+     "file": "clips/S9_outrothewinthenthebagofcash_seedance25_1_1080p.mp4",
+     "poster": "posters/S9_outrothewinthenthebagofcash_seedance25_1_1080p.jpg",
+     "seconds": 10.0,
+     "res": "1920x1080",
+     "bytes": 16126312,
+     "route": "Seedance 2.5 from the start frame with his audio attached as a reference, 10 s at 720p, 24 fps, scaled to 1080 and conformed to 29.97 at real speed (299 frames, 9.98 s)",
+     "review": "Made with his audio as a reference, so his mouth follows his own recording. He uncrosses his arms and pumps his fists through \"Alright, let's GO! I won!\" (0.3 to 2.6 s), rubs his hands and looks left for \"Alright, now where's my mon-\" (2.9 to 4.1 s), and at 4.0 s the black bag, stuffed with cash, flies in from the left and knocks him off his feet. He lands on his back by about 5 s and the camera tilts down to him lying spread out under the open bag, cash all around, his face in view, to the end. Weak points: made at 720p, so softer than the other two; it added its own \"OH NO!\", more cries and a sigh after his lines (the edit version has his audio alone over the take's thuds); his face is a little longer than in the photo. Sound on this page: only the thuds and the room. AI-generated insert, not real footage.",
+     "cost": "70 credits (10 s at 720p, start frame plus his audio)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S9_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1 edit of his reference photo of the bunk-bed set (the photo stays off this page): the two other people removed and the set filled in behind them; Tanner, his pose and the rest of the set unchanged.",
+       "platePrompt": "Edit image 1. Keep it a real photograph: the same frame from the same 4K cinema camera, photorealistic, with the same lens, framing, focus, exposure, colour, warm pink light and fine grain. Not a drawing, not a render.\n\nREMOVE the two other people: the young man in the dark blue palm-leaf shirt cut off at the left edge, and the person with curly hair in the white, green and black jacket and white hoodie in the middle-left. Fill the space they covered with the same set behind them, continued naturally: the white bunk wall with its glowing strip light, the open bunk bays with the purple and red bedding, the hanging plants, the artificial green grass floor, and the painted city skyline backdrop above. No new people, nobody cut off at the edges, no ghost outlines.\n\nKEEP the man in the gold shirt exactly as he is, in the same place in the frame, same size, same pose and same expression: arms crossed, big laughing smile, looking toward the camera. Same face, same curly dark brown hair, same small earring, the shiny gold satin short-sleeved shirt with the gold paisley collar and placket and rolled sleeves, the silver chain, the black watch on his left wrist, the black bracelet, and the tattoos on his forearm. Do not change his face, his age or his build.\n\nKEEP the rest of the set unchanged: the blue sign with the white palm trees at the top, the skyline backdrop, the bunk bays on the right with the gold bedding, the pink wall at the right edge.\n\nNo text added, no logos added, no watermark.",
+       "platePromptFile": "prompts/S9_outro_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 10 second shot, no cuts.\n\nVOICE: the attached audio is his voice. He speaks exactly the words in the attached audio, in his own voice, lip-synced, at the same moments as the audio: \"Alright, let's GO! I won!\" from 0.1 to 2.5 s, \"Alright, now where's my mon-\" from 2.7 to 4.0 s, then \"OH!\" at 4.0 s and \"OH!\" again at 5.1 s.\n\nSUBJECT: one young man with curly dark brown hair, a small earring and a big laughing smile, in a shiny gold satin short-sleeved shirt with a gold paisley collar, a silver chain, a black watch and a tattooed forearm. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nSETTING: the same bright set as the start frame: a white wall of bunk bays with red, purple and gold bedding, a glowing strip light along the top, hanging plants, a painted city skyline backdrop and a blue sign with white palm trees above, and an artificial green grass floor. Nothing in the set appears or disappears.\n\nCAMERA: handheld by a camera operator standing in front of him, with a light natural sway the whole time. It stays on him: when he falls it tilts down and follows him to the floor. No zoom, no cuts.\n\nACTION:\n0 to 2.5 s: he uncrosses his arms and celebrates, pumping both fists and bouncing on his feet, shouting \"Alright, let's GO! I won!\"\n2.7 to 4.0 s: he settles, rubs his hands together, looks off to the left of the frame expecting his prize and says \"Alright, now where's my mon-\"\nAt exactly 4.0 s: a big black duffel bag, unzipped and stuffed with banded stacks of hundred-dollar bills, is thrown in hard from off-screen left and hits him square in the middle of his body, cutting off his word. A few stacks of cash fly out of the bag.\n4.0 to 5.4 s: the heavy bag knocks him straight off his feet. He falls backward and lands flat on his back on the green grass floor, the bag landing on top of him, yelling \"OH!\" and \"OH!\".\n5.4 to 10 s: he lies on his back on the grass, pinned under the heavy bag of cash, stacks of money around him, groaning and dazed, arms spread. He does not get up.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: his voice from the attached audio and the sounds of the room: the thump of the bag and the thud of his fall. Nobody else speaks. No subtitles, no text, no background music.",
+     "promptFile": "prompts/S9_outro_seedance_v1.txt"
+    },
+    {
+     "key": "S9_outrothewinthenthebagofcash_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Outro: the win, then the bag of cash",
+     "status": "alt",
+     "file": "clips/S9_outrothewinthenthebagofcash_kling40_1_1080p.mp4",
+     "poster": "posters/S9_outrothewinthenthebagofcash_kling40_1_1080p.jpg",
+     "seconds": 10.0,
+     "res": "1920x1080",
+     "bytes": 16503536,
+     "route": "Kling 4.0 from the start frame alone, 10 s at 24 fps, conformed to 29.97 at real speed (299 frames, 9.98 s)",
+     "review": "The closest likeness and the sharpest picture: he jumps toward the camera with his fists up (0.5 to 2.5 s), rubs his hands and turns to the left, and the bag hits him at about 5.0 s and carries him to the floor. Weak points: heavy motion blur on his face while he jumps (0.5 to 1.5 s); the bag hits 0.6 s later than asked and his second line runs slow, so a real voice cannot follow his mouth exactly there; on the floor the bag lies over his face and chest and his trousers turn gold. Its own sound: both lines and \"Oh!\" in the model's voice, with crowd-like noise under the celebration (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "37.5 credits (10 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S9_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1 edit of his reference photo of the bunk-bed set (the photo stays off this page): the two other people removed and the set filled in behind them; Tanner, his pose and the rest of the set unchanged.",
+       "platePrompt": "Edit image 1. Keep it a real photograph: the same frame from the same 4K cinema camera, photorealistic, with the same lens, framing, focus, exposure, colour, warm pink light and fine grain. Not a drawing, not a render.\n\nREMOVE the two other people: the young man in the dark blue palm-leaf shirt cut off at the left edge, and the person with curly hair in the white, green and black jacket and white hoodie in the middle-left. Fill the space they covered with the same set behind them, continued naturally: the white bunk wall with its glowing strip light, the open bunk bays with the purple and red bedding, the hanging plants, the artificial green grass floor, and the painted city skyline backdrop above. No new people, nobody cut off at the edges, no ghost outlines.\n\nKEEP the man in the gold shirt exactly as he is, in the same place in the frame, same size, same pose and same expression: arms crossed, big laughing smile, looking toward the camera. Same face, same curly dark brown hair, same small earring, the shiny gold satin short-sleeved shirt with the gold paisley collar and placket and rolled sleeves, the silver chain, the black watch on his left wrist, the black bracelet, and the tattoos on his forearm. Do not change his face, his age or his build.\n\nKEEP the rest of the set unchanged: the blue sign with the white palm trees at the top, the skyline backdrop, the bunk bays on the right with the gold bedding, the pink wall at the right edge.\n\nNo text added, no logos added, no watermark.",
+       "platePromptFile": "prompts/S9_outro_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 10 second shot, no cuts.\n\nSUBJECT: one young man with curly dark brown hair, a small earring and a big laughing smile, in a shiny gold satin short-sleeved shirt with a gold paisley collar, a silver chain, a black watch and a tattooed forearm. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nSETTING: the same bright set as the start frame: a white wall of bunk bays with red, purple and gold bedding, a glowing strip light along the top, hanging plants, a painted city skyline backdrop and a blue sign with white palm trees above, and an artificial green grass floor. Nothing in the set appears or disappears.\n\nCAMERA: handheld by a camera operator standing in front of him, with a light natural sway the whole time. It stays on him: when he falls it tilts down and follows him to the floor. No zoom, no cuts.\n\nACTION:\n0 to 0.5 s: he uncrosses his arms, grinning.\n0.5 to 2.9 s: he celebrates, pumping both fists and bouncing on his feet, and shouts to the camera: \"Alright, let's GO! I won!\"\n3.1 to 4.4 s: he settles, rubs his hands together, looks off to the left of the frame expecting his prize and says: \"Alright, now where's my mon-\"\nAt exactly 4.4 s: a big black duffel bag, unzipped and stuffed with banded stacks of hundred-dollar bills, is thrown in hard from off-screen left and hits him square in the middle of his body, cutting off his word. A few stacks of cash fly out of the bag.\n4.4 to 5.8 s: the heavy bag knocks him straight off his feet. He falls backward and lands flat on his back on the green grass floor, the bag landing on top of him. He yells \"OH!\" as it hits and \"OH!\" again as he lands.\n5.8 to 10 s: he lies on his back on the grass, pinned under the heavy bag of cash, stacks of money around him, groaning and dazed, arms spread. He does not get up.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: only his voice and the sounds of the room: the thump of the bag and the thud of his fall. He says exactly those words and nothing else. Nobody else speaks. No subtitles, no text, no background music.",
+     "promptFile": "prompts/S9_outro_v1.txt"
+    },
+    {
+     "key": "S9_outrothewinthenthebagofcash_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Outro: the win, then the bag of cash",
+     "status": "alt",
+     "file": "clips/S9_outrothewinthenthebagofcash_magi2_1_1080p.mp4",
+     "poster": "posters/S9_outrothewinthenthebagofcash_magi2_1_1080p.jpg",
+     "seconds": 10.0,
+     "res": "1920x1080",
+     "bytes": 17643979,
+     "route": "MAGI-2 from the start frame alone, 10 s at 25 fps, conformed to 29.97 at real speed (299 frames, 9.98 s)",
+     "review": "The clearest story: he unfolds his arms and pumps his fists through the first line (0.7 to 3.0 s), rubs his hands for the second (from 3.4 s), the bag flies in from the left at 4.4 s and hits him at 4.55 s with cash bursting out, and he goes down; the camera tilts down and ends looking straight down at him spread out under the open bag with stacks of cash around. Weak points: his face drifts furthest from Tanner's while he celebrates (1 to 2.5 s); on the floor his head is tipped back and his face is hardly seen; he wears black shorts there. Its own sound: both lines and \"Oh!\" in the model's voice (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "25 credits (10 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S9_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1 edit of his reference photo of the bunk-bed set (the photo stays off this page): the two other people removed and the set filled in behind them; Tanner, his pose and the rest of the set unchanged.",
+       "platePrompt": "Edit image 1. Keep it a real photograph: the same frame from the same 4K cinema camera, photorealistic, with the same lens, framing, focus, exposure, colour, warm pink light and fine grain. Not a drawing, not a render.\n\nREMOVE the two other people: the young man in the dark blue palm-leaf shirt cut off at the left edge, and the person with curly hair in the white, green and black jacket and white hoodie in the middle-left. Fill the space they covered with the same set behind them, continued naturally: the white bunk wall with its glowing strip light, the open bunk bays with the purple and red bedding, the hanging plants, the artificial green grass floor, and the painted city skyline backdrop above. No new people, nobody cut off at the edges, no ghost outlines.\n\nKEEP the man in the gold shirt exactly as he is, in the same place in the frame, same size, same pose and same expression: arms crossed, big laughing smile, looking toward the camera. Same face, same curly dark brown hair, same small earring, the shiny gold satin short-sleeved shirt with the gold paisley collar and placket and rolled sleeves, the silver chain, the black watch on his left wrist, the black bracelet, and the tattoos on his forearm. Do not change his face, his age or his build.\n\nKEEP the rest of the set unchanged: the blue sign with the white palm trees at the top, the skyline backdrop, the bunk bays on the right with the gold bedding, the pink wall at the right edge.\n\nNo text added, no logos added, no watermark.",
+       "platePromptFile": "prompts/S9_outro_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 10 second shot, no cuts.\n\nSUBJECT: one young man with curly dark brown hair, a small earring and a big laughing smile, in a shiny gold satin short-sleeved shirt with a gold paisley collar, a silver chain, a black watch and a tattooed forearm. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nSETTING: the same bright set as the start frame: a white wall of bunk bays with red, purple and gold bedding, a glowing strip light along the top, hanging plants, a painted city skyline backdrop and a blue sign with white palm trees above, and an artificial green grass floor. Nothing in the set appears or disappears.\n\nCAMERA: handheld by a camera operator standing in front of him, with a light natural sway the whole time. It stays on him: when he falls it tilts down and follows him to the floor. No zoom, no cuts.\n\nACTION:\n0 to 0.5 s: he uncrosses his arms, grinning.\n0.5 to 2.9 s: he celebrates, pumping both fists and bouncing on his feet, and shouts to the camera: \"Alright, let's GO! I won!\"\n3.1 to 4.4 s: he settles, rubs his hands together, looks off to the left of the frame expecting his prize and says: \"Alright, now where's my mon-\"\nAt exactly 4.4 s: a big black duffel bag, unzipped and stuffed with banded stacks of hundred-dollar bills, is thrown in hard from off-screen left and hits him square in the middle of his body, cutting off his word. A few stacks of cash fly out of the bag.\n4.4 to 5.8 s: the heavy bag knocks him straight off his feet. He falls backward and lands flat on his back on the green grass floor, the bag landing on top of him. He yells \"OH!\" as it hits and \"OH!\" again as he lands.\n5.8 to 10 s: he lies on his back on the grass, pinned under the heavy bag of cash, stacks of money around him, groaning and dazed, arms spread. He does not get up.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: only his voice and the sounds of the room: the thump of the bag and the thud of his fall. He says exactly those words and nothing else. Nobody else speaks. No subtitles, no text, no background music.",
+     "promptFile": "prompts/S9_outro_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "comment": null,
+   "origin": "Request, 2026-12-09",
+   "cite": "Request in chat, 2026-12-09, with an audio reference, the shot after S9",
+   "title": "Outro, next shot: Tanner pinned under the bag says \"subscribe\"",
+   "note": "\"the man in the gold shirt is lying on the ground pinned underneath the duffle bag of cash and says the dialogue in the audio reference. Use that audio in the video. I want the image quality, character, and setting to be the same as the last video. The shot is a close up and moves as if shot on a handheld camera.\"",
+   "timeline": "Straight after S9, the last shot of the outro. The line in his audio: \"Uh, subscribe for more videos!\"",
+   "plan": "A close-up start frame made from the last frame of the S9 MAGI-2 take (the bag, the cash, the floor, how he lies) and the S9 start frame (his face): Tanner on his back on the grass, the open bag of cash across him, looking up at the camera. From it, one 5 s take on each of MAGI-2, Kling 4.0 and Seedance 2.5 (Seedance with his audio as a reference). All three models held the camera still despite the prompt, so a handheld sway (slow drift, a bob and a slight roll) was added to every take in post. His audio replaces the voice on all three for the edit.",
+   "flags": [
+    "His audio is not on this page. Kling and MAGI-2 clips carry the models' own voices, the Seedance clip only its room sound; the versions with his audio go to him by file.",
+    "The handheld movement is added in post (the picture is scaled up 10% to make room for it), not made by the models."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S10_closeuppinnedunderthebagsubscribe_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Close-up: pinned under the bag, \"subscribe\"",
+     "status": "pick",
+     "file": "clips/S10_closeuppinnedunderthebagsubscribe_kling40_1_1080p.mp4",
+     "poster": "posters/S10_closeuppinnedunderthebagsubscribe_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 4735961,
+     "route": "Kling 4.0 from the start frame alone, 5 s at 24 fps, conformed to 29.97 at real speed (149 frames, 4.97 s), handheld sway added in post",
+     "review": "He lies dazed under the bag, eyes closed with a faint smile, lets out \"Uh...\", and from 1.8 s looks up into the camera and says \"subscribe for more videos\", then breaks into a wide grin and tips his head back to the end. Face, curls, shirt, chain and the bag hold to the start frame. Weak points: the model held the camera still, so the handheld sway is added in post; the grin at the end is broad. Its own sound: the line in the model's voice (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S10_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the last frame of the S9 MAGI-2 take (the bag, the cash, the floor and how he lies) and the S9 start frame (his face): a close-up from above of Tanner pinned under the open bag of cash, looking up at the camera.",
+       "platePrompt": "Make a new 16:9 frame: a close-up of the same moment as image 1, as a real photograph from the same 4K cinema camera, photorealistic, with the same warm pink light, colour and fine grain as both images. Not a drawing, not a render.\n\nImage 1 shows the scene from above: the man lying flat on his back on the artificial green grass floor, pinned under the big black duffel bag stuffed with banded stacks of hundred-dollar bills, loose stacks of cash on the grass around him. Image 2 shows the same man standing, with his face clearly: use it for his face, hair and clothes.\n\nCAMERA: a handheld camera held close above him and a little to one side, looking down at his face. The frame holds his head and shoulders and the top of the bag lying across his body, filling the lower part of the frame. Not from above his feet.\n\nHIM: exactly the man in image 2: the same face, the same curly dark brown hair spread on the grass, the small earring, the gold satin shirt with the gold paisley collar, the silver chain. He lies on his back, head on the grass, eyes open and looking up toward the camera, dazed, with a weak, pained grin. His arms are out to the sides on the grass.\n\nTHE BAG: the same big black nylon duffel bag as image 1, unzipped, packed with stacks of hundred-dollar bills, lying heavily across his body. A few loose stacks of cash lie on the grass beside his head and shoulders.\n\nSETTING: only the green grass floor around him is in view, a little soft at the edges. No other people, no hands, no text, no logos, no watermark.",
+       "platePromptFile": "prompts/S10_pinned_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 5 second close-up, no cuts.\n\nSUBJECT: the same young man with curly dark brown hair, a small earring and a gold satin shirt with a gold paisley collar, lying flat on his back on an artificial green grass floor, pinned under a big heavy black duffel bag stuffed with stacks of hundred-dollar bills that lies across his body. Loose stacks of cash lie on the grass around him. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nCAMERA: a handheld close-up from a camera operator standing over him, looking down at his face and the bag. Natural handheld movement the whole time: small drifts, sways and a slight bob, as if the operator is breathing and adjusting. It stays close on him. No zoom, no cuts.\n\nACTION:\n0 to 0.7 s: he lies still under the bag, dazed, eyes half closed.\nAt 0.7 s: he lets out a weak groan, \"Uh,\".\n1.6 to 3.5 s: he turns his eyes up to the camera with a weak, pained grin and says, a little out of breath: \"subscribe for more videos!\"\n3.5 to 5 s: his head drops back onto the grass and he stays pinned under the bag, still grinning weakly. He does not get up and the bag does not move off him.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: only his voice and the quiet sounds of the room. He says exactly those words and nothing else. Nobody else speaks. No subtitles, no text, no background music.",
+     "promptFile": "prompts/S10_pinned_v1.txt"
+    },
+    {
+     "key": "S10_closeuppinnedunderthebagsubscribe_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Close-up: pinned under the bag, \"subscribe\"",
+     "status": "alt",
+     "file": "clips/S10_closeuppinnedunderthebagsubscribe_magi2_1_1080p.mp4",
+     "poster": "posters/S10_closeuppinnedunderthebagsubscribe_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 4582325,
+     "route": "MAGI-2 from the start frame alone, 5.2 s at 25 fps, conformed to 29.97 at real speed (149 frames, 4.97 s), handheld sway added in post",
+     "review": "Much the same: eyes closed at first, then from about 2 s he looks up and says the line, ending in a grin. Weak points: the model held the camera still, so the handheld sway is added in post; little mouth movement on \"Uh\". Its own sound: the line in the model's voice and a soft whoosh (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S10_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the last frame of the S9 MAGI-2 take (the bag, the cash, the floor and how he lies) and the S9 start frame (his face): a close-up from above of Tanner pinned under the open bag of cash, looking up at the camera.",
+       "platePrompt": "Make a new 16:9 frame: a close-up of the same moment as image 1, as a real photograph from the same 4K cinema camera, photorealistic, with the same warm pink light, colour and fine grain as both images. Not a drawing, not a render.\n\nImage 1 shows the scene from above: the man lying flat on his back on the artificial green grass floor, pinned under the big black duffel bag stuffed with banded stacks of hundred-dollar bills, loose stacks of cash on the grass around him. Image 2 shows the same man standing, with his face clearly: use it for his face, hair and clothes.\n\nCAMERA: a handheld camera held close above him and a little to one side, looking down at his face. The frame holds his head and shoulders and the top of the bag lying across his body, filling the lower part of the frame. Not from above his feet.\n\nHIM: exactly the man in image 2: the same face, the same curly dark brown hair spread on the grass, the small earring, the gold satin shirt with the gold paisley collar, the silver chain. He lies on his back, head on the grass, eyes open and looking up toward the camera, dazed, with a weak, pained grin. His arms are out to the sides on the grass.\n\nTHE BAG: the same big black nylon duffel bag as image 1, unzipped, packed with stacks of hundred-dollar bills, lying heavily across his body. A few loose stacks of cash lie on the grass beside his head and shoulders.\n\nSETTING: only the green grass floor around him is in view, a little soft at the edges. No other people, no hands, no text, no logos, no watermark.",
+       "platePromptFile": "prompts/S10_pinned_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 5 second close-up, no cuts.\n\nSUBJECT: the same young man with curly dark brown hair, a small earring and a gold satin shirt with a gold paisley collar, lying flat on his back on an artificial green grass floor, pinned under a big heavy black duffel bag stuffed with stacks of hundred-dollar bills that lies across his body. Loose stacks of cash lie on the grass around him. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nCAMERA: a handheld close-up from a camera operator standing over him, looking down at his face and the bag. Natural handheld movement the whole time: small drifts, sways and a slight bob, as if the operator is breathing and adjusting. It stays close on him. No zoom, no cuts.\n\nACTION:\n0 to 0.7 s: he lies still under the bag, dazed, eyes half closed.\nAt 0.7 s: he lets out a weak groan, \"Uh,\".\n1.6 to 3.5 s: he turns his eyes up to the camera with a weak, pained grin and says, a little out of breath: \"subscribe for more videos!\"\n3.5 to 5 s: his head drops back onto the grass and he stays pinned under the bag, still grinning weakly. He does not get up and the bag does not move off him.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: only his voice and the quiet sounds of the room. He says exactly those words and nothing else. Nobody else speaks. No subtitles, no text, no background music.",
+     "promptFile": "prompts/S10_pinned_v1.txt"
+    },
+    {
+     "key": "S10_closeuppinnedunderthebagsubscribe_seedance25_1_1080p",
+     "model": "Seedance 2.5",
+     "take": "1",
+     "variant": "Close-up: pinned under the bag, \"subscribe\"",
+     "status": "alt",
+     "file": "clips/S10_closeuppinnedunderthebagsubscribe_seedance25_1_1080p.mp4",
+     "poster": "posters/S10_closeuppinnedunderthebagsubscribe_seedance25_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 4168946,
+     "route": "Seedance 2.5 from the start frame with his audio attached as a reference, 5 s at 720p, 24 fps, scaled to 1080 and conformed to 29.97 at real speed (149 frames, 4.97 s), handheld sway added in post",
+     "review": "Given his audio as a reference, but it did not keep the audio's timing: he grins first, says the line from about 2.3 s, and ends with a closed-eye smile. Weak points: 720p, softer; the model held the camera still, so the handheld sway is added in post; the line comes about 1.2 s later than in his audio. Sound on this page: only the room. AI-generated insert, not real footage.",
+     "cost": "35 credits (5 s at 720p, start frame plus his audio)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S10_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from the last frame of the S9 MAGI-2 take (the bag, the cash, the floor and how he lies) and the S9 start frame (his face): a close-up from above of Tanner pinned under the open bag of cash, looking up at the camera.",
+       "platePrompt": "Make a new 16:9 frame: a close-up of the same moment as image 1, as a real photograph from the same 4K cinema camera, photorealistic, with the same warm pink light, colour and fine grain as both images. Not a drawing, not a render.\n\nImage 1 shows the scene from above: the man lying flat on his back on the artificial green grass floor, pinned under the big black duffel bag stuffed with banded stacks of hundred-dollar bills, loose stacks of cash on the grass around him. Image 2 shows the same man standing, with his face clearly: use it for his face, hair and clothes.\n\nCAMERA: a handheld camera held close above him and a little to one side, looking down at his face. The frame holds his head and shoulders and the top of the bag lying across his body, filling the lower part of the frame. Not from above his feet.\n\nHIM: exactly the man in image 2: the same face, the same curly dark brown hair spread on the grass, the small earring, the gold satin shirt with the gold paisley collar, the silver chain. He lies on his back, head on the grass, eyes open and looking up toward the camera, dazed, with a weak, pained grin. His arms are out to the sides on the grass.\n\nTHE BAG: the same big black nylon duffel bag as image 1, unzipped, packed with stacks of hundred-dollar bills, lying heavily across his body. A few loose stacks of cash lie on the grass beside his head and shoulders.\n\nSETTING: only the green grass floor around him is in view, a little soft at the edges. No other people, no hands, no text, no logos, no watermark.",
+       "platePromptFile": "prompts/S10_pinned_start_plate_v1.txt"
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 5 second close-up, no cuts.\n\nVOICE: the attached audio is his voice. He speaks exactly the words in the attached audio, in his own voice, lip-synced, at the same moments as the audio: a weak \"Uh,\" at 0.2 s, then \"subscribe for more videos!\" from 1.1 to 3.0 s.\n\nSUBJECT: the same young man with curly dark brown hair, a small earring and a gold satin shirt with a gold paisley collar, lying flat on his back on an artificial green grass floor, pinned under a big heavy black duffel bag stuffed with stacks of hundred-dollar bills that lies across his body. Loose stacks of cash lie on the grass around him. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nCAMERA: a handheld close-up from a camera operator standing over him, looking down at his face and the bag. Natural handheld movement the whole time: small drifts, sways and a slight bob, as if the operator is breathing and adjusting. It stays close on him. No zoom, no cuts.\n\nACTION:\n0 to 0.6 s: he lies under the bag, dazed, and lets out a weak \"Uh,\".\n1.1 to 3.0 s: he turns his eyes up to the camera with a weak, pained grin and says, a little out of breath: \"subscribe for more videos!\"\n3.0 to 5 s: his head drops back onto the grass and he stays pinned under the bag, still grinning weakly. He does not get up and the bag does not move off him.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: his voice from the attached audio and the quiet sounds of the room. Nobody else speaks. No subtitles, no text, no background music.",
+     "promptFile": "prompts/S10_pinned_seedance_v1.txt"
     }
    ]
   }
