@@ -124,9 +124,15 @@
     if (on) on.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
 
+  // the generator's name, plus the take number when this shot has more than one take from that generator
+  function tname(t) {
+    const same = state.takes.filter((x) => x.model === t.model).length;
+    return same > 1 ? t.model + ' take ' + t.take : t.model;
+  }
+
   function renderTakes() {
     const btns = state.takes.map((t, i) =>
-      `<button type="button" data-i="${i}" aria-pressed="${!state.all && i === state.sel}">${esc(t.model)}${t.status === 'pick' ? '<span class="badge">pick</span>' : ''}</button>`);
+      `<button type="button" data-i="${i}" aria-pressed="${!state.all && i === state.sel}">${esc(tname(t))}${t.status === 'pick' ? '<span class="badge">pick</span>' : ''}</button>`);
     if (state.takes.length > 1) btns.push(`<button type="button" data-i="all" aria-pressed="${state.all}">All ${state.takes.length} side by side</button>`);
     $('takes').innerHTML = btns.join('');
     $('takes').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
@@ -153,7 +159,7 @@
     $('stage').innerHTML = list.filter(Boolean).map((t) => `
       <div class="v-cell">
         <video src="../${esc(t.file)}" poster="../${esc(t.poster)}" playsinline preload="auto" ${state.loop ? 'loop' : ''} ${state.sound ? '' : 'muted'}></video>
-        <span class="v-label ${t.status === 'pick' ? 'pick' : ''}">${esc(t.model)}${t.status === 'pick' ? ' · pick' : ''}</span>
+        <span class="v-label ${t.status === 'pick' ? 'pick' : ''}">${esc(tname(t))}${t.status === 'pick' ? ' · pick' : ''}</span>
         <span class="v-ai">AI-generated insert</span>
       </div>`).join('');
     state.playing = false; $('play').textContent = 'Play';
@@ -201,12 +207,12 @@
   function renderTakeCard() {
     const list = state.all ? state.takes : [state.takes[state.sel]];
     $('take-card').innerHTML = list.filter(Boolean).map((t) => `
-      <h2>${esc(t.model)} ${t.status === 'pick' ? '<span class="id">Pick</span>' : '<span class="tc">alternative</span>'}</h2>
+      <h2>${esc(tname(t))} ${t.status === 'pick' ? '<span class="id">Pick</span>' : '<span class="tc">alternative</span>'}</h2>
       <p class="meta">${esc(t.res || '')} · ${esc(t.fps || '')} fps · ${esc(t.cost || '')}</p>
       <p>${esc(t.review || '')}</p>
       <p class="meta">${esc(t.route || '')}</p>
       <div class="v-links">
-        <a class="dl" href="../${esc(t.file)}" download>Download ${esc(t.model)}</a>
+        <a class="dl" href="../${esc(t.file)}" download>Download ${esc(tname(t))}</a>
         ${t.promptFile ? `<a href="../${esc(t.promptFile)}" target="_blank" rel="noopener">Video prompt</a>` : ''}
       </div>`).join('<hr style="border:0;border-top:1px solid var(--line);margin:16px 0">');
   }

@@ -1,5 +1,5 @@
 window.ALT_SHOTS = {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "shots": [
   {
    "id": "S1",
@@ -947,19 +947,47 @@ window.ALT_SHOTS = {
    "title": "Outro, next shot: Tanner pinned under the bag says \"subscribe\"",
    "note": "\"the man in the gold shirt is lying on the ground pinned underneath the duffle bag of cash and says the dialogue in the audio reference. Use that audio in the video. I want the image quality, character, and setting to be the same as the last video. The shot is a close up and moves as if shot on a handheld camera.\"",
    "timeline": "Straight after S9, the last shot of the outro. The line in his audio: \"Uh, subscribe for more videos!\"",
-   "plan": "A close-up start frame made from the last frame of the S9 MAGI-2 take (the bag, the cash, the floor, how he lies) and the S9 start frame (his face): Tanner on his back on the grass, the open bag of cash across him, looking up at the camera. From it, one 5 s take on each of MAGI-2, Kling 4.0 and Seedance 2.5 (Seedance with his audio as a reference). All three models held the camera still despite the prompt, so a handheld sway (slow drift, a bob and a slight roll) was added to every take in post. His audio replaces the voice on all three for the edit.",
+   "plan": "A close-up start frame made from the last frame of the S9 MAGI-2 take (the bag, the cash, the floor, how he lies) and the S9 start frame (his face): Tanner on his back on the grass, the open bag of cash across him, looking up at the camera. From it, one 5 s take on each of MAGI-2, Kling 4.0 and Seedance 2.5 (Seedance with his audio as a reference). All three models held the camera still despite the prompt, so a handheld sway (slow drift, a bob and a slight roll) was added to every take in post. His audio replaces the voice on all three for the edit. Round 13 (2026-12-11), asked to keep the composition and the sound and fix the face: the face in the start frame was repainted from facecam photos of the real man in the gold shirt; Kling 4.0 and Seedance 2.5 then edited Kling take 1 with that face as the reference (one change only), and MAGI-2 made a fresh take from the new start frame. The same post (29.97, 149 frames, the same handheld sway) went on all three.",
    "flags": [
-    "His audio is not on this page. Kling and MAGI-2 clips carry the models' own voices, the Seedance clip only its room sound; the versions with his audio go to him by file.",
-    "The handheld movement is added in post (the picture is scaled up 10% to make room for it), not made by the models."
+    "His audio is not on this page. Kling and MAGI-2 clips carry the models' own voices, the Seedance take 1 clip only its room sound and Seedance take 2 Kling take 1's voice; the versions with his audio go to him by file.",
+    "The handheld movement is added in post (the picture is scaled up 10% to make room for it), not made by the models.",
+    "Takes 2 are the Round 13 face fix; takes 1 are kept below for comparison."
    ],
    "refs": [],
    "takes": [
+    {
+     "key": "S10_closeuppinnedunderthebagsubscribe_kling40_2_1080p",
+     "model": "Kling 4.0",
+     "take": "2",
+     "variant": "Close-up: pinned under the bag, \"subscribe\"",
+     "status": "pick",
+     "file": "clips/S10_closeuppinnedunderthebagsubscribe_kling40_2_1080p.mp4",
+     "poster": "posters/S10_closeuppinnedunderthebagsubscribe_kling40_2_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 4334790,
+     "route": "Kling 4.0 Edit video on the Round 11 Kling take (take 1), one change: his face, from the new start frame and two facecam photos of the real man as references; then the Round 11 post unchanged: conformed to 29.97 at real speed (149 frames, 4.97 s) and the same handheld sway (same settings, so the same movement)",
+     "review": "Take 1 with a new face and nothing else changed: the framing, the sway, every head movement, the \"Uh...\" and the line from 1.8 s and the grin all land on the same frames (mouth movement matches take 1 at r=0.97 with no lag; the sound matches at r=0.99). His face is now much closer to the real man: a narrower face, pale grey-green eyes, a thin straight nose, thinner lips and fairer skin. Weak points: the jaw is still a little wide; the picture is a touch cooler and paler than take 1. Its own sound (the model's voice), level matched to take 1. AI-generated insert, not real footage.",
+     "cost": "22.5 credits (Kling 4.0 Edit video, 5 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S10_start_v3.jpg",
+       "role": "Start frame (MAGI-2) and face reference (edits)",
+       "note": "Nano Banana 2.1, made from the Round 11 start frame with the face blurred out and painted back in from four facecam photos of the real man in the gold shirt (the photos stay off this page): a longer, narrower face, pale grey-green eyes, a thin straight nose and thinner lips. Everything else in the frame is unchanged.",
+       "platePrompt": "Image 1 is a photo of a young man lying on his back on green artificial grass under a black duffel bag full of cash. His face in image 1 is blurred out. Paint his face in, sharp and real: it is the face of the man in images 2 to 5 (four photos of the same real man in the same gold shirt). He must be instantly recognisable as that man.\n\nHIS FACE, from images 2 to 5: a long, narrow face with high cheekbones and a slim, narrow jaw and chin; pale light grey-green eyes under slightly heavy lids; straight dark eyebrows; a long, thin, straight nose; thin lips; fair skin with a faint flush; dark brown hair in loose curls on top, some curls falling onto his forehead. A small stud earring.\n\nPOSE AND EXPRESSION: as the blurred head in image 1: lying flat, the back of his head on the grass, chin slightly raised, face turned up toward the camera above him, looking into the camera with his eyes half open, a dazed, weak, happy grin with his teeth showing a little. The head stays exactly where it is in image 1, the same size.\n\nKEEP EVERYTHING ELSE in image 1 exactly: the gold satin shirt with the gold paisley collar, the silver chain, his arms, the duffel bag and cash, the grass, the framing, the warm light, the colour, the focus and the fine film grain. Use images 2 to 5 for his face and hair only, not their room, chair, microphone or earphone cable.\n\nPhotorealistic, a real photo from a 4K cinema camera, the face lit by the same warm light as the rest of image 1. No text, no watermark.",
+       "platePromptFile": "prompts/S10_pinned_start_plate_v3_face.txt"
+      }
+     ],
+     "prompt": "Edit this video with one change only: the man's face becomes the face of the man in the reference images.\n\nThe video is 5 seconds of a handheld close-up from above: a young man in a gold satin shirt lies on his back on green artificial grass, pinned under a black duffel bag full of cash. He groans \"Uh,\" then looks up into the camera with a weak grin and says \"subscribe for more videos!\", then lets his head drop back, still grinning.\n\nTHE NEW FACE, from the reference images (the same real man): a long, narrow face with high cheekbones and a slim, narrow jaw and chin; pale light grey-green eyes under slightly heavy lids; straight dark eyebrows; a long, thin, straight nose; thin lips; fair skin with a faint flush; dark brown curly hair. The first reference image shows that face in this exact shot, lying on the grass. He must look like that man in every frame.\n\nEverything else stays exactly as it is in the video, frame for frame: the position and size of his head, every movement of his head and eyes, his mouth movements and the timing of every word, his expressions, the gold shirt with the paisley collar, the silver chain, the stud earring, his arms, the bag and the cash, the grass, the camera framing and movement, the warm light, the colour and the fine grain. He is the only person in the shot.\n\nDo not smooth, slow down, stabilise, reframe, sharpen or regrade the video. No subtitles, no text, no music. Keep the original sound.",
+     "promptFile": "prompts/S10_pinned_face_edit_v2.txt"
+    },
     {
      "key": "S10_closeuppinnedunderthebagsubscribe_kling40_1_1080p",
      "model": "Kling 4.0",
      "take": "1",
      "variant": "Close-up: pinned under the bag, \"subscribe\"",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/S10_closeuppinnedunderthebagsubscribe_kling40_1_1080p.mp4",
      "poster": "posters/S10_closeuppinnedunderthebagsubscribe_kling40_1_1080p.jpg",
      "seconds": 5.0,
@@ -1009,6 +1037,33 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/S10_pinned_v1.txt"
     },
     {
+     "key": "S10_closeuppinnedunderthebagsubscribe_magi2_2_1080p",
+     "model": "MAGI-2",
+     "take": "2",
+     "variant": "Close-up: pinned under the bag, \"subscribe\"",
+     "status": "alt",
+     "file": "clips/S10_closeuppinnedunderthebagsubscribe_magi2_2_1080p.mp4",
+     "poster": "posters/S10_closeuppinnedunderthebagsubscribe_magi2_2_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 4460649,
+     "route": "MAGI-2 regenerated from the new start frame with the Round 11 prompt, 5.2 s at 25 fps, conformed to 29.97 at real speed (149 frames, 4.97 s), the same handheld sway added in post",
+     "review": "A fresh take, so new timing: \"Ugh\" at the start, eyes closed until about 2 s, then he looks up and says the line from 2.5 s and ends in a grin. The face is close to the real man (narrow face, pale eyes), about as close as Kling take 2. Weak points: the framing and timing are not take 1's, which is what he asked to keep. Its own sound (the model's voice). AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S10_start_v3.jpg",
+       "role": "Start frame (MAGI-2) and face reference (edits)",
+       "note": "Nano Banana 2.1, made from the Round 11 start frame with the face blurred out and painted back in from four facecam photos of the real man in the gold shirt (the photos stay off this page): a longer, narrower face, pale grey-green eyes, a thin straight nose and thinner lips. Everything else in the frame is unchanged.",
+       "platePrompt": "Image 1 is a photo of a young man lying on his back on green artificial grass under a black duffel bag full of cash. His face in image 1 is blurred out. Paint his face in, sharp and real: it is the face of the man in images 2 to 5 (four photos of the same real man in the same gold shirt). He must be instantly recognisable as that man.\n\nHIS FACE, from images 2 to 5: a long, narrow face with high cheekbones and a slim, narrow jaw and chin; pale light grey-green eyes under slightly heavy lids; straight dark eyebrows; a long, thin, straight nose; thin lips; fair skin with a faint flush; dark brown hair in loose curls on top, some curls falling onto his forehead. A small stud earring.\n\nPOSE AND EXPRESSION: as the blurred head in image 1: lying flat, the back of his head on the grass, chin slightly raised, face turned up toward the camera above him, looking into the camera with his eyes half open, a dazed, weak, happy grin with his teeth showing a little. The head stays exactly where it is in image 1, the same size.\n\nKEEP EVERYTHING ELSE in image 1 exactly: the gold satin shirt with the gold paisley collar, the silver chain, his arms, the duffel bag and cash, the grass, the framing, the warm light, the colour, the focus and the fine film grain. Use images 2 to 5 for his face and hair only, not their room, chair, microphone or earphone cable.\n\nPhotorealistic, a real photo from a 4K cinema camera, the face lit by the same warm light as the rest of image 1. No text, no watermark.",
+       "platePromptFile": "prompts/S10_pinned_start_plate_v3_face.txt"
+      }
+     ],
+     "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 5 second close-up, no cuts.\n\nSUBJECT: the same young man with curly dark brown hair, a small earring and a gold satin shirt with a gold paisley collar, lying flat on his back on an artificial green grass floor, pinned under a big heavy black duffel bag stuffed with stacks of hundred-dollar bills that lies across his body. Loose stacks of cash lie on the grass around him. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nCAMERA: a handheld close-up from a camera operator standing over him, looking down at his face and the bag. Natural handheld movement the whole time: small drifts, sways and a slight bob, as if the operator is breathing and adjusting. It stays close on him. No zoom, no cuts.\n\nACTION:\n0 to 0.7 s: he lies still under the bag, dazed, eyes half closed.\nAt 0.7 s: he lets out a weak groan, \"Uh,\".\n1.6 to 3.5 s: he turns his eyes up to the camera with a weak, pained grin and says, a little out of breath: \"subscribe for more videos!\"\n3.5 to 5 s: his head drops back onto the grass and he stays pinned under the bag, still grinning weakly. He does not get up and the bag does not move off him.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: only his voice and the quiet sounds of the room. He says exactly those words and nothing else. Nobody else speaks. No subtitles, no text, no background music.",
+     "promptFile": "prompts/S10_pinned_v1.txt"
+    },
+    {
      "key": "S10_closeuppinnedunderthebagsubscribe_seedance25_1_1080p",
      "model": "Seedance 2.5",
      "take": "1",
@@ -1034,6 +1089,33 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Real camera footage, continuing exactly from the start frame. One continuous 5 second close-up, no cuts.\n\nVOICE: the attached audio is his voice. He speaks exactly the words in the attached audio, in his own voice, lip-synced, at the same moments as the audio: a weak \"Uh,\" at 0.2 s, then \"subscribe for more videos!\" from 1.1 to 3.0 s.\n\nSUBJECT: the same young man with curly dark brown hair, a small earring and a gold satin shirt with a gold paisley collar, lying flat on his back on an artificial green grass floor, pinned under a big heavy black duffel bag stuffed with stacks of hundred-dollar bills that lies across his body. Loose stacks of cash lie on the grass around him. He keeps exactly the face, hair, build and clothes he has in the start frame. He is the only person in the shot.\n\nCAMERA: a handheld close-up from a camera operator standing over him, looking down at his face and the bag. Natural handheld movement the whole time: small drifts, sways and a slight bob, as if the operator is breathing and adjusting. It stays close on him. No zoom, no cuts.\n\nACTION:\n0 to 0.6 s: he lies under the bag, dazed, and lets out a weak \"Uh,\".\n1.1 to 3.0 s: he turns his eyes up to the camera with a weak, pained grin and says, a little out of breath: \"subscribe for more videos!\"\n3.0 to 5 s: his head drops back onto the grass and he stays pinned under the bag, still grinning weakly. He does not get up and the bag does not move off him.\n\nLOOK: photorealistic, the same as the start frame: 4K cinema camera, the same warm pink light, colour, focus and fine grain. Real people, not a render, not animation.\n\nAUDIO: his voice from the attached audio and the quiet sounds of the room. Nobody else speaks. No subtitles, no text, no background music.",
      "promptFile": "prompts/S10_pinned_seedance_v1.txt"
+    },
+    {
+     "key": "S10_closeuppinnedunderthebagsubscribe_seedance25_2_1080p",
+     "model": "Seedance 2.5",
+     "take": "2",
+     "variant": "Close-up: pinned under the bag, \"subscribe\"",
+     "status": "alt",
+     "file": "clips/S10_closeuppinnedunderthebagsubscribe_seedance25_2_1080p.mp4",
+     "poster": "posters/S10_closeuppinnedunderthebagsubscribe_seedance25_2_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 4312109,
+     "route": "Seedance 2.5 Edit on the Round 11 Kling take (Kling take 1), same prompt and references as Kling take 2, made at 720p and scaled to 1080; then the Round 11 post: 149 frames at 29.97, the same handheld sway",
+     "review": "Keeps take 1's timing and framing exactly (mouth movement r=0.97 with no lag), but the face barely changed: still the broad face and darker eyes of take 1. Softer at 720p. Not an improvement on the face, which was the point. Its own sound (take 1's model voice). AI-generated insert, not real footage.",
+     "cost": "38 credits (Seedance 2.5 Edit, the whole 5 s clip at 720p)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S10_start_v3.jpg",
+       "role": "Start frame (MAGI-2) and face reference (edits)",
+       "note": "Nano Banana 2.1, made from the Round 11 start frame with the face blurred out and painted back in from four facecam photos of the real man in the gold shirt (the photos stay off this page): a longer, narrower face, pale grey-green eyes, a thin straight nose and thinner lips. Everything else in the frame is unchanged.",
+       "platePrompt": "Image 1 is a photo of a young man lying on his back on green artificial grass under a black duffel bag full of cash. His face in image 1 is blurred out. Paint his face in, sharp and real: it is the face of the man in images 2 to 5 (four photos of the same real man in the same gold shirt). He must be instantly recognisable as that man.\n\nHIS FACE, from images 2 to 5: a long, narrow face with high cheekbones and a slim, narrow jaw and chin; pale light grey-green eyes under slightly heavy lids; straight dark eyebrows; a long, thin, straight nose; thin lips; fair skin with a faint flush; dark brown hair in loose curls on top, some curls falling onto his forehead. A small stud earring.\n\nPOSE AND EXPRESSION: as the blurred head in image 1: lying flat, the back of his head on the grass, chin slightly raised, face turned up toward the camera above him, looking into the camera with his eyes half open, a dazed, weak, happy grin with his teeth showing a little. The head stays exactly where it is in image 1, the same size.\n\nKEEP EVERYTHING ELSE in image 1 exactly: the gold satin shirt with the gold paisley collar, the silver chain, his arms, the duffel bag and cash, the grass, the framing, the warm light, the colour, the focus and the fine film grain. Use images 2 to 5 for his face and hair only, not their room, chair, microphone or earphone cable.\n\nPhotorealistic, a real photo from a 4K cinema camera, the face lit by the same warm light as the rest of image 1. No text, no watermark.",
+       "platePromptFile": "prompts/S10_pinned_start_plate_v3_face.txt"
+      }
+     ],
+     "prompt": "Edit this video with one change only: the man's face becomes the face of the man in the reference images.\n\nThe video is 5 seconds of a handheld close-up from above: a young man in a gold satin shirt lies on his back on green artificial grass, pinned under a black duffel bag full of cash. He groans \"Uh,\" then looks up into the camera with a weak grin and says \"subscribe for more videos!\", then lets his head drop back, still grinning.\n\nTHE NEW FACE, from the reference images (the same real man): a long, narrow face with high cheekbones and a slim, narrow jaw and chin; pale light grey-green eyes under slightly heavy lids; straight dark eyebrows; a long, thin, straight nose; thin lips; fair skin with a faint flush; dark brown curly hair. The first reference image shows that face in this exact shot, lying on the grass. He must look like that man in every frame.\n\nEverything else stays exactly as it is in the video, frame for frame: the position and size of his head, every movement of his head and eyes, his mouth movements and the timing of every word, his expressions, the gold shirt with the paisley collar, the silver chain, the stud earring, his arms, the bag and the cash, the grass, the camera framing and movement, the warm light, the colour and the fine grain. He is the only person in the shot.\n\nDo not smooth, slow down, stabilise, reframe, sharpen or regrade the video. No subtitles, no text, no music. Keep the original sound.",
+     "promptFile": "prompts/S10_pinned_face_edit_v2.txt"
     }
    ]
   },
