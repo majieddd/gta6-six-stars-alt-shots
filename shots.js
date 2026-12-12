@@ -1217,6 +1217,51 @@ window.ALT_SHOTS = {
      "promptFile": "prompts/S11_adrenaline_v2.txt"
     }
    ]
+  },
+  {
+   "id": "S12",
+   "comment": null,
+   "origin": "Request, 2026-12-11",
+   "cite": "Request in chat, 2026-12-11, with a webcam screenshot and a comic cover for the costume",
+   "title": "Kat as Batwoman, 2 seconds",
+   "note": "\"use this screenshot as reference and make Kat looks like a batwomen, video only needs to be 2 seconds\"",
+   "timeline": "A new insert: Kat on the webcam in the bunk-bed room, in her gaming chair with the controller and the boom mic, now in a Batwoman costume. Where it goes in the edit is the editor's call. Length asked for: 2 s, 60 frames at 29.97.",
+   "plan": "A start frame made from the screenshot: the same room, chair, mic, controller and webcam framing, Kat in a Batwoman costume (cowl with bat ears, black suit with a red bat symbol, red gloves, red cape) with her own pink hair and face, so she still reads as Kat. From it, one 5 s take on each of Kling 4.0, MAGI-2 and Seedance 2.5: she smirks into the camera, tilts her head and nods. Each take is cut to the best 2 s at real speed.",
+   "flags": [
+    "The screenshot and the comic cover are not on this page. The start frame was made from them by an image model, and its prompt is shown with it.",
+    "A red-hair version (the comic's own look) was tried first; her own pink hair keeps her recognisable, so it was kept.",
+    "Seedance 2.5 refused the shot as NSFW three times (two prompts, and a matte, armoured costume), credits refunded each time. MAGI-2 made its take, but Higgsfield holds it behind a rights confirmation for a real person's likeness."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S12_katasbatwomanonthewebcam_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Kat as Batwoman on the webcam",
+     "status": "pick",
+     "file": "clips/S12_katasbatwomanonthewebcam_kling40_1_1080p.mp4",
+     "poster": "posters/S12_katasbatwomanonthewebcam_kling40_1_1080p.jpg",
+     "seconds": 2.0,
+     "res": "1920x1080",
+     "bytes": 1376474,
+     "route": "Kling 4.0 from the start frame alone, 5 s at 24 fps; source 0.5 to 2.5 s conformed to 29.97 at real speed (60 frames, 2 s 00f)",
+     "review": "She closes her mouth into a confident smirk at the camera, tilts her head to one side and winks, smiling. The costume, her pink hair, the chair, the mic with its blue ring, the controller and the room hold steady, and the webcam framing does not move. Weak points: during the tilt the left ear of the cowl swings out sideways and bends like soft rubber; after 3.2 s (not in this cut) the cowl changes shape. Its own sound: quiet room tone, no speech (checked by transcript). AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S12_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from his webcam screenshot of Kat and a comic cover of Batwoman for the costume (both stay off this page): the same room, chair, microphone, controller and framing, Kat in a Batwoman costume with her own pink hair, freckles and natural lips.",
+       "platePrompt": "Image 1 is a webcam frame of a young woman sitting in a white gaming chair in a room with green artificial grass, holding a white game controller, with a black microphone on a boom arm in front of her. Image 2 is comic book art of Batwoman, for her costume only.\n\nEdit image 1 with one change: she is now dressed as Batwoman, a real, well-made full costume in the style of image 2, worn for real in this room.\n\nTHE COSTUME, from image 2: a black cowl covering the top of her head, her forehead and around her eyes, with two tall pointed bat ears; her own eyes show through the eye holes. Her own long, straight pastel pink hair, exactly as in image 1, flows out from under the cowl over her shoulders and down her back. A black suit with a satin sheen that covers her from neck to ankles, with a red bat symbol across the chest. Red gloves with small fins on the forearms, a red belt, a long red cape with a scalloped edge falling over the back and arms of the chair.\n\nSHE STAYS THE SAME PERSON, recognisable at a glance: her face below the cowl is copied from image 1, not restyled: her slim face and narrow chin, the tip of her small nose, her thin natural lips in their own pale pink colour (no lipstick, no makeup change), her teeth as in image 1, her fair skin with its light freckles. Through the eye holes, her own dark eyes and lashes. Around her neck, the same thin plain gold chain as in image 1, with no letters or nameplate. The same pose: seated, leaning a little forward, both hands holding the white controller in her lap, looking into the camera, mouth slightly open as if mid-sentence.\n\nKEEP EVERYTHING ELSE in image 1 exactly: the camera position, the wide webcam lens and its slight edge stretch, the framing, the white gaming chair, the black boom arm and microphone with its blue light ring, the white controller, the row of bunk-bed cubbies behind her, the neon-lit city mural and the MOTEL sign, the plants, the green artificial grass, the person's arm and knee at the left edge, the white chairs at the right edge, the lighting and the colour.\n\nPhotorealistic, a real frame from a webcam stream, not a drawing. No text, no watermark.",
+       "platePromptFile": "prompts/S12_batwoman_start_plate_v2.txt"
+      }
+     ],
+     "prompt": "Real footage from a live gaming stream, filmed by a fixed webcam with a wide lens. A young woman with long pastel pink hair, dressed as Batwoman (a black cowl with tall pointed bat ears, a black suit with a red bat symbol on the chest, red gloves, a red cape), sits in a white gaming chair holding a white game controller in her lap, a black microphone on a boom arm in front of her.\n\nShe is looking straight into the camera. She closes her mouth and breaks into a slow, confident smirk, tilts her head a little to one side, then gives one small nod, still looking into the camera. Her thumbs stay on the controller. Her pink hair and the cape move a little with her. Natural movement at real speed.\n\nThe camera does not move at all: the same fixed webcam framing from the first frame to the last. Behind her the room stays still: the row of bunk-bed cubbies, the neon city mural with the MOTEL sign, the plants, the green artificial grass, the white chairs.\n\nSound: quiet room tone only. She does not speak. No music, no text, no subtitles.",
+     "promptFile": "prompts/S12_batwoman_v1.txt"
+    }
+   ]
   }
  ]
 };
