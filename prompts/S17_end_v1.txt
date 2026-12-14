@@ -1,0 +1,5 @@
+Image 1 is a frame of a next-generation open-world crime game at night: a low chase camera right behind a dump truck loaded with rock on a city road, under a freeway overpass with green freeway signs, orange street lights, palm trees, the road washed in red and blue police light. Image 2 is a real gameplay frame of the same city at night.
+
+Make the last frame of the same shot, after the camera has pulled far back and up: a high aerial wide shot down this road at night. The same dump truck is small near the top of the frame, heading away toward the overpass. Behind it twenty police cruisers with red and blue light bars flashing fill all the lanes in hot pursuit, headlights on, a river of flashing lights. Orange street lights, the overpass with its green signs, palm trees, dark city blocks and lit towers in the distance.
+
+Photoreal real-time game graphics exactly like images 1 and 2: the same night colour grade, glow and reflections. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.

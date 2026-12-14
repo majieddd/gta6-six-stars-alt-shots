@@ -1,0 +1,5 @@
+A shot from a next-generation open-world crime game, real-time game graphics. It opens on the exact start frame: the first-person view from the cockpit of a fighter jet, two allied jets in formation on either side, a grey jet far ahead over a tropical coast, a green target box on the glass head-up display.
+0 to 2 seconds: the jet chases the far jet; the allied jets hold formation; the green target box on the head-up display slides onto the far jet and tightens around it.
+2 to 2.5 seconds: the box turns red and flashes: locked on.
+2.5 to 5 seconds: a missile drops from under the right wing, ignites and streaks ahead on a bright white smoke trail toward the far jet, getting smaller. The cockpit shakes slightly.
+Sound: jet engine roar, a rising lock-on tone that becomes a steady beep, the whoosh of the missile launch. No music, no speech, no on-screen text.

@@ -1,0 +1,4 @@
+A car chase from a next-generation open-world crime game, real-time game graphics, a cloudy afternoon at a military airbase fence. It opens on the exact start frame: a blue pickup truck launching off a dirt mound toward a chain-link fence, ten police cruisers right behind it.
+0 to 2 seconds: the pickup flies off the top of the mound, over the barbed-wire fence, and lands hard on the airfield tarmac beyond, bouncing.
+1.5 to 5 seconds: the police cruisers swerve hard left and right to avoid the mound and crash into each other: two collide in a burst of glass and dust, one spins out, one hits the mound and rolls onto its roof, the rest pile into them. Dust and debris fill the air, their lights still flashing.
+Camera: wide, slightly above, steady with a small shake on the impacts. Sound: engine roar, the thump of the landing, sirens, crunching metal and breaking glass. No music, no speech, no on-screen text.

@@ -1,0 +1,8 @@
+Image 1 is a real gameplay frame from a next-generation open-world crime game: a third-person camera behind a shirtless man with dark messy hair in red swim trunks, holding a pistol, taking cover beside a pale stone gate pillar on a sunlit street of bright white concrete. A white police cruiser is stopped beside a fallen bicycle. Palm trees, power lines, a marina sign, a bright sky with big clouds.
+
+Keep this exact place, camera angle, man, pillar and sunlight. Changes:
+1. Police cruisers like the one in image 1 (white, dark livery, red and blue light bars flashing) are racing into the street from the left and the right and skidding to a stop in a wide arc in front of him: ten cruisers in all. The nearest three have already stopped at angles with their front doors flung open; the others are still sliding in, with tyre smoke.
+2. Police officers in navy uniforms are climbing out and crouching behind the open doors, drawing pistols toward him; one already aims over a hood.
+3. The man stays exactly where he is in image 1, back to the camera, pistol raised beside the pillar.
+
+Photoreal real-time game graphics exactly like image 1: the same bright colour grade and sunlight. No HUD, no minimap, no wanted stars, no button prompts, no on-screen text, no watermark. Widescreen 16:9.

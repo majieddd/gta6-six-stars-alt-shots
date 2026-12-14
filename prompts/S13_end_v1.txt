@@ -1,0 +1,5 @@
+Image 1 is a frame of a next-generation open-world crime game: a police speedboat racing across a turquoise bay, an officer at the wheel, a red and blue light bar. Image 2 is a real gameplay frame of the same bay: a man in a camo top and green trousers swimming, docks and moored boats, a low skyline.
+
+Make the last frame of the same shot, after the camera has pulled far back and up: a high aerial wide shot over the turquoise bay of images 1 and 2, looking down at about 45 degrees. In the middle, one man swims alone, small (camo top, green trousers, as in image 2). Around him twenty police speedboats like the one in image 1 (dark navy hulls with white POLICE lettering, red and blue light bars flashing) circle at speed in a tight ring about thirty metres across, their white wakes joining into a ring of foam. The docks, moored boats and the low skyline of images 1 and 2 along the far edge, the same pink and blue afternoon sky and light.
+
+Photoreal real-time game graphics exactly like images 1 and 2: the same colour grade and water. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.

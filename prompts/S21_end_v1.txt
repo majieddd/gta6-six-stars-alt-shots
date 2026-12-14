@@ -1,0 +1,5 @@
+Image 1 is a frame of a next-generation open-world crime game: three dark grey military attack helicopters rising over the open ocean, huge white clouds, sandy islands, warm afternoon light. Image 2 is a real gameplay frame of the same ocean and clouds.
+
+Make the last frame of the same shot, after the camera has zoomed in on the closest helicopter, which now hovers level with the camera: a close-up of its nose. A six-barrel rotary minigun mounted under the nose fills the right half of the frame, its barrels spinning into a blur, a bright yellow-white muzzle flash at the barrels and a stream of glowing tracer rounds flying out to the left, brass casings falling. Above it the cockpit glass and the pilot's helmet; behind it the other two helicopters hovering; the ocean and the clouds of images 1 and 2.
+
+Photoreal real-time game graphics exactly like images 1 and 2: the same colour grade, haze and light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.

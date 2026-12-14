@@ -1,5 +1,5 @@
 window.ALT_SHOTS = {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "shots": [
   {
    "id": "S1",
@@ -1260,6 +1260,666 @@ window.ALT_SHOTS = {
      ],
      "prompt": "Real footage from a live gaming stream, filmed by a fixed webcam with a wide lens. A young woman with long pastel pink hair, dressed as Batwoman (a black cowl with tall pointed bat ears, a black suit with a red bat symbol on the chest, red gloves, a red cape), sits in a white gaming chair holding a white game controller in her lap, a black microphone on a boom arm in front of her.\n\nShe is looking straight into the camera. She closes her mouth and breaks into a slow, confident smirk, tilts her head a little to one side, then gives one small nod, still looking into the camera. Her thumbs stay on the controller. Her pink hair and the cape move a little with her. Natural movement at real speed.\n\nThe camera does not move at all: the same fixed webcam framing from the first frame to the last. Behind her the room stays still: the row of bunk-bed cubbies, the neon city mural with the MOTEL sign, the plants, the green artificial grass, the white chairs.\n\nSound: quiet room tone only. She does not speak. No music, no text, no subtitles.",
      "promptFile": "prompts/S12_batwoman_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Alan's run capture at 14:08",
+   "title": "Police speedboat, then 20 boats swarm the swimmer",
+   "note": "\"a shot of a cop driving a speed boat with sirens, then zooming out to show 20 police boats with flashing lights swarming around the man swimming in the water\"",
+   "timeline": "A new insert for Alan's run, around 14:08 in the capture, where he swims across the turquoise bay by the docks while the police shoot into the water. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame (an officer at the wheel of a police speedboat, light bar flashing, the bay from the capture) and an end frame (high aerial: twenty police boats circling the lone swimmer), both made by an image model from the capture frame. One 5 s take on each of Kling 4.0 and MAGI-2 from start to end frame: hold on the boat, then pull back and rise to the ring of boats.",
+   "flags": [
+    "Built from a frame of Alan's run capture at 14:08. The capture frame is not on this page; the start frame and the end frame were made from it by an image model, and the prompts are shown with them.",
+    "The prompts ask for twenty; the video models do not hold an exact count, so the number on screen is close, not exact.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S13_policespeedboatthentheringofboats_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Police speedboat, then the ring of boats",
+     "status": "pick",
+     "file": "clips/S13_policespeedboatthentheringofboats_magi2_1_1080p.mp4",
+     "poster": "posters/S13_policespeedboatthentheringofboats_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 9094843,
+     "route": "MAGI-2 from start and end frames, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "Holds on the officer at the wheel of the police speedboat for 2.3 s, light bar flashing red and blue, spray off the hull, the bay and the skyline behind. Then the camera whips back and up in about 0.2 s and rises over a ring of police boats circling the lone swimmer; by 4 s the ring is closed, about twenty boats. Weak points: the move from the boat to the ring is a fast whip, not a slow zoom; the boats in the ring are small and all the same model; the light bars read as dots in the wide. Its own sound: engine and water, no speech; the transcript tags part of it as music, so listen before using its sound. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from start and end frames)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S13_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Alan's run capture at 14:08 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: a sunny bay of clear turquoise water, wooden docks, moored white boats and a low hazy skyline on the horizon, a man in a camo top and green trousers swimming, soft pink and blue afternoon sky.\n\nMake a new frame of this game, in this exact place and light, from a different camera: a close, low tracking shot right beside a police speedboat racing across this turquoise bay. The boat's cockpit fills the right two thirds of the frame: a police officer in a navy-blue uniform shirt, a dark cap and sunglasses stands at the wheel, both hands on it, leaning forward with speed. On the windshield frame a red and blue police light bar is lit and flashing, red on one side and blue on the other. The hull is dark navy with white POLICE lettering on its side. White spray flies off the bow and a white wake trails behind. Left third: the bay from image 1, the docks and moored boats and the low skyline far away, slightly motion blurred.\n\nPhotoreal real-time game graphics exactly like image 1: the same colour grade, water shader, sun and haze. No HUD, no minimap, no wanted stars, no on-screen text or subtitles, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S13_start_v1.txt"
+      },
+      {
+       "file": "assets/S13_end.jpg",
+       "role": "End frame",
+       "note": "Nano Banana 2.1, made from the start frame and the capture frame.",
+       "platePrompt": "Image 1 is a frame of a next-generation open-world crime game: a police speedboat racing across a turquoise bay, an officer at the wheel, a red and blue light bar. Image 2 is a real gameplay frame of the same bay: a man in a camo top and green trousers swimming, docks and moored boats, a low skyline.\n\nMake the last frame of the same shot, after the camera has pulled far back and up: a high aerial wide shot over the turquoise bay of images 1 and 2, looking down at about 45 degrees. In the middle, one man swims alone, small (camo top, green trousers, as in image 2). Around him twenty police speedboats like the one in image 1 (dark navy hulls with white POLICE lettering, red and blue light bars flashing) circle at speed in a tight ring about thirty metres across, their white wakes joining into a ring of foam. The docks, moored boats and the low skyline of images 1 and 2 along the far edge, the same pink and blue afternoon sky and light.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same colour grade and water. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S13_end_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game, real-time game graphics, daytime on a turquoise bay. It opens on the exact start frame: a close tracking shot beside a police speedboat, an officer at the wheel, its red and blue light bar flashing.\n0 to 1.5 seconds: the camera holds beside the racing boat, spray flying, lights flashing, the officer steering.\n1.5 to 5 seconds: the camera pulls back and rises smoothly and fast into a high aerial view, revealing twenty police speedboats with flashing red and blue lights circling in a tight ring around one man swimming alone in the middle of the bay, their white wakes forming a ring of foam. The boats keep circling, the man keeps swimming.\nSound: police sirens from many boats, roaring outboard engines, rushing water. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S13_video_v1.txt"
+    },
+    {
+     "key": "S13_policespeedboatthentheringofboats_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Police speedboat, then the ring of boats",
+     "status": "alt",
+     "file": "clips/S13_policespeedboatthentheringofboats_kling40_1_1080p.mp4",
+     "poster": "posters/S13_policespeedboatthentheringofboats_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 10076331,
+     "route": "Kling 4.0 from start and end frames, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "The officer at the wheel for about 0.4 s, then the boat banks away and the camera lifts and pulls back past other police boats racing in; from 2.5 s they close into a ring around the swimmer, seen from high above by 3.5 s. One continuous pull back with no whip, but the officer is on screen only briefly. Weak points: the boats swing into the ring too neatly, like a formation; small identical boats. Its own sound: engine and water, no speech. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from start and end frames)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S13_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Alan's run capture at 14:08 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: a sunny bay of clear turquoise water, wooden docks, moored white boats and a low hazy skyline on the horizon, a man in a camo top and green trousers swimming, soft pink and blue afternoon sky.\n\nMake a new frame of this game, in this exact place and light, from a different camera: a close, low tracking shot right beside a police speedboat racing across this turquoise bay. The boat's cockpit fills the right two thirds of the frame: a police officer in a navy-blue uniform shirt, a dark cap and sunglasses stands at the wheel, both hands on it, leaning forward with speed. On the windshield frame a red and blue police light bar is lit and flashing, red on one side and blue on the other. The hull is dark navy with white POLICE lettering on its side. White spray flies off the bow and a white wake trails behind. Left third: the bay from image 1, the docks and moored boats and the low skyline far away, slightly motion blurred.\n\nPhotoreal real-time game graphics exactly like image 1: the same colour grade, water shader, sun and haze. No HUD, no minimap, no wanted stars, no on-screen text or subtitles, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S13_start_v1.txt"
+      },
+      {
+       "file": "assets/S13_end.jpg",
+       "role": "End frame",
+       "note": "Nano Banana 2.1, made from the start frame and the capture frame.",
+       "platePrompt": "Image 1 is a frame of a next-generation open-world crime game: a police speedboat racing across a turquoise bay, an officer at the wheel, a red and blue light bar. Image 2 is a real gameplay frame of the same bay: a man in a camo top and green trousers swimming, docks and moored boats, a low skyline.\n\nMake the last frame of the same shot, after the camera has pulled far back and up: a high aerial wide shot over the turquoise bay of images 1 and 2, looking down at about 45 degrees. In the middle, one man swims alone, small (camo top, green trousers, as in image 2). Around him twenty police speedboats like the one in image 1 (dark navy hulls with white POLICE lettering, red and blue light bars flashing) circle at speed in a tight ring about thirty metres across, their white wakes joining into a ring of foam. The docks, moored boats and the low skyline of images 1 and 2 along the far edge, the same pink and blue afternoon sky and light.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same colour grade and water. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S13_end_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game, real-time game graphics, daytime on a turquoise bay. It opens on the exact start frame: a close tracking shot beside a police speedboat, an officer at the wheel, its red and blue light bar flashing.\n0 to 1.5 seconds: the camera holds beside the racing boat, spray flying, lights flashing, the officer steering.\n1.5 to 5 seconds: the camera pulls back and rises smoothly and fast into a high aerial view, revealing twenty police speedboats with flashing red and blue lights circling in a tight ring around one man swimming alone in the middle of the bay, their white wakes forming a ring of foam. The boats keep circling, the man keeps swimming.\nSound: police sirens from many boats, roaring outboard engines, rushing water. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S13_video_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Kat's run capture at 8:20",
+   "title": "20 cops, guns and flashlights on the bush",
+   "note": "\"20 cops with their guns drawn and flashlights pointed at the bush that the character is hiding in\"",
+   "timeline": "A new insert for Kat's run, around 8:20 in the capture, where she hides inside a palm bush at night with police lights behind. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame from outside the bush at night: twenty officers in a half circle aiming pistols and rifles with mounted flashlights, the beams converging on the bush, cruisers flashing behind. One 5 s take on each of Kling 4.0 and MAGI-2: a slow push-in over their shoulders, the beams settle on the bush, nobody comes out.",
+   "flags": [
+    "Built from a frame of Kat's run capture at 8:20. The capture frame is not on this page; the start frame was made from it by an image model, and the prompts are shown with them.",
+    "The prompts ask for twenty; the video models do not hold an exact count, so the number on screen is close, not exact.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S14_gunsandflashlightsonthebush_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Guns and flashlights on the bush",
+     "status": "pick",
+     "file": "clips/S14_gunsandflashlightsonthebush_magi2_1_1080p.mp4",
+     "poster": "posters/S14_gunsandflashlightsonthebush_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 8572012,
+     "route": "MAGI-2 from a start frame, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "From behind the line at night: about twenty officers in a half circle aim pistols and rifles with mounted lights, the beams cross on the palm bush, cruisers flash behind. The camera drifts in slowly; the officers shift their aim a little and nobody comes out. Weak points: the beams are solid cones, brighter than real flashlights; the far officers are small and blur together. Its own sound is very quiet (about -31 LUFS), no speech. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S14_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Kat's run capture at 8:20 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game at night: the view from inside a dense clump of saw palmetto and low palm fronds where the player is hiding, dark green fan-shaped leaves, a blue and purple glow behind them.\n\nMake a new frame of this game from outside that bush, in the same night light: a wide three-quarter shot at night. In the middle of the frame stands that dense clump of saw palmetto and palm fronds from image 1, about two metres across, on a grassy verge; nobody can be seen inside it. Around it, in a wide half circle, stand twenty police officers in dark navy uniforms and black tactical vests, every one aiming a pistol or a rifle at the bush, each weapon with a bright mounted flashlight. Twenty white flashlight beams cut through a light night haze and all converge on the bush, lighting its fronds bright. The camera is low behind and to one side of the line of officers, so the backs and shoulders of the nearest three officers frame the bottom of the shot. Behind the bush and the officers: police cruisers parked at angles with red and blue light bars flashing, palm trees, a dark blue night sky.\n\nPhotoreal real-time game graphics like image 1: the same dark colour grade, foliage detail and light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S14_start_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game at night, real-time game graphics. It opens on the exact start frame: twenty police officers in a half circle aim pistols and rifles with mounted flashlights at a dense palm bush, police cars with flashing lights behind them.\n0 to 5 seconds: the camera pushes in slowly over the officers' shoulders toward the bush. The officers hold their aim and edge one step closer; the flashlight beams sweep a little across the fronds and settle on the bush, lighting it bright. The red and blue lights keep flashing over everyone. The fronds tremble slightly. Nobody comes out.\nSound: tense police radio chatter, distant sirens, idling engines, rustling leaves, weapons clicking. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S14_video_v1.txt"
+    },
+    {
+     "key": "S14_gunsandflashlightsonthebush_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Guns and flashlights on the bush",
+     "status": "alt",
+     "file": "clips/S14_gunsandflashlightsonthebush_kling40_1_1080p.mp4",
+     "poster": "posters/S14_gunsandflashlightsonthebush_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 11091143,
+     "route": "Kling 4.0 from a start frame, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "Starts the same way and pushes in through the line of officers until the bush fills the frame with every beam on it. The stronger push-in, but from 3.5 s the officers are out of frame and only the beams and the bush remain. Its own sound: sirens, no speech. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S14_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Kat's run capture at 8:20 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game at night: the view from inside a dense clump of saw palmetto and low palm fronds where the player is hiding, dark green fan-shaped leaves, a blue and purple glow behind them.\n\nMake a new frame of this game from outside that bush, in the same night light: a wide three-quarter shot at night. In the middle of the frame stands that dense clump of saw palmetto and palm fronds from image 1, about two metres across, on a grassy verge; nobody can be seen inside it. Around it, in a wide half circle, stand twenty police officers in dark navy uniforms and black tactical vests, every one aiming a pistol or a rifle at the bush, each weapon with a bright mounted flashlight. Twenty white flashlight beams cut through a light night haze and all converge on the bush, lighting its fronds bright. The camera is low behind and to one side of the line of officers, so the backs and shoulders of the nearest three officers frame the bottom of the shot. Behind the bush and the officers: police cruisers parked at angles with red and blue light bars flashing, palm trees, a dark blue night sky.\n\nPhotoreal real-time game graphics like image 1: the same dark colour grade, foliage detail and light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S14_start_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game at night, real-time game graphics. It opens on the exact start frame: twenty police officers in a half circle aim pistols and rifles with mounted flashlights at a dense palm bush, police cars with flashing lights behind them.\n0 to 5 seconds: the camera pushes in slowly over the officers' shoulders toward the bush. The officers hold their aim and edge one step closer; the flashlight beams sweep a little across the fronds and settle on the bush, lighting it bright. The red and blue lights keep flashing over everyone. The fronds tremble slightly. Nobody comes out.\nSound: tense police radio chatter, distant sirens, idling engines, rustling leaves, weapons clicking. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S14_video_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Shawn's run capture at 9:53",
+   "title": "10 cop cars swarm him, a staggered gunfight",
+   "note": "\"10 cop cars swarm the main character of this scene, draw their guns, and fire a the main character. Not all at the same time but dynamically as if it were an actual gun fight in a video game\"",
+   "timeline": "A new insert for Shawn's run, around 9:53 in the capture, where he takes cover at a stone gate pillar on a sunlit street and trades fire with a police car. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame in the capture's own third-person camera: the same man, pillar and street, ten cruisers skidding in around him, officers getting out behind the doors. One 5 s take on each of Kling 4.0 and MAGI-2: the cars stop, the officers draw and fire one after another, he fires back and ducks.",
+   "flags": [
+    "Built from a frame of Shawn's run capture at 9:53. The capture frame is not on this page; the start frame was made from it by an image model, and the prompts are shown with them.",
+    "The prompts ask for ten; the video models do not hold an exact count, so the number on screen is close, not exact.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S15_thestaggeredgunfightatthepillar_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "The staggered gunfight at the pillar",
+     "status": "pick",
+     "file": "clips/S15_thestaggeredgunfightatthepillar_kling40_1_1080p.mp4",
+     "poster": "posters/S15_thestaggeredgunfightatthepillar_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 5910953,
+     "route": "Kling 4.0 from a start frame, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "The capture's third-person view: he steps off the stone pillar and fires at the cruisers stopped around him while officers behind the doors fire back one after another; bullets kick dust off the pillar from 2 s, a cruiser's muzzle flash at 4 s, and at 4.3 s he ducks back behind the pillar. A staggered fight, not one volley. Weak points: the cars have already stopped at the start, so the swarm arriving is not in this take; the muzzle flashes are small; his hands and pistol smear when he moves. Its own sound: gunshots and sirens, no speech. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S15_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 9:53 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: a third-person camera behind a shirtless man with dark messy hair in red swim trunks, holding a pistol, taking cover beside a pale stone gate pillar on a sunlit street of bright white concrete. A white police cruiser is stopped beside a fallen bicycle. Palm trees, power lines, a marina sign, a bright sky with big clouds.\n\nKeep this exact place, camera angle, man, pillar and sunlight. Changes:\n1. Police cruisers like the one in image 1 (white, dark livery, red and blue light bars flashing) are racing into the street from the left and the right and skidding to a stop in a wide arc in front of him: ten cruisers in all. The nearest three have already stopped at angles with their front doors flung open; the others are still sliding in, with tyre smoke.\n2. Police officers in navy uniforms are climbing out and crouching behind the open doors, drawing pistols toward him; one already aims over a hood.\n3. The man stays exactly where he is in image 1, back to the camera, pistol raised beside the pillar.\n\nPhotoreal real-time game graphics exactly like image 1: the same bright colour grade and sunlight. No HUD, no minimap, no wanted stars, no button prompts, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S15_start_v1.txt"
+      }
+     ],
+     "prompt": "A gunfight from a next-generation open-world crime game, real-time game graphics, bright daylight. It opens on the exact start frame: a third-person camera behind a shirtless man in red swim trunks with a pistol, in cover beside a stone gate pillar, as police cruisers skid in around the street.\n0 to 1.5 seconds: the last cruisers slide to a stop in an arc with tyre smoke; doors fly open; officers jump out and crouch behind the doors and hoods, drawing pistols.\n1.5 to 5 seconds: a real gunfight, not all at once: one officer fires over a hood, then another from behind a door, then two more from the left, muzzle flashes popping one after another along the line, bullets chipping the pillar and kicking up dust beside the man. He leans out and fires back twice, then ducks behind the pillar. The camera stays behind him like the game's third-person follow camera, with a slight shake.\nSound: screeching tyres, sirens, car doors, staggered gunshots, ricochets off concrete. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S15_video_v1.txt"
+    },
+    {
+     "key": "S15_theswarmarrivesofficerstakeaim_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "The swarm arrives, officers take aim",
+     "status": "alt",
+     "file": "clips/S15_theswarmarrivesofficerstakeaim_magi2_1_1080p.mp4",
+     "poster": "posters/S15_theswarmarrivesofficerstakeaim_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 8118197,
+     "route": "MAGI-2 from a start frame, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "Cruisers slide in around him in tyre smoke, officers jump out by 1.5 s and crouch behind the doors with pistols drawn while he leans out from the pillar and aims. Shows the swarm arriving, which the Kling take does not, but few shots are visible, and at about 4.3 s he drops and pops back up in one frame. Its own sound: sirens, no speech. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S15_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 9:53 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: a third-person camera behind a shirtless man with dark messy hair in red swim trunks, holding a pistol, taking cover beside a pale stone gate pillar on a sunlit street of bright white concrete. A white police cruiser is stopped beside a fallen bicycle. Palm trees, power lines, a marina sign, a bright sky with big clouds.\n\nKeep this exact place, camera angle, man, pillar and sunlight. Changes:\n1. Police cruisers like the one in image 1 (white, dark livery, red and blue light bars flashing) are racing into the street from the left and the right and skidding to a stop in a wide arc in front of him: ten cruisers in all. The nearest three have already stopped at angles with their front doors flung open; the others are still sliding in, with tyre smoke.\n2. Police officers in navy uniforms are climbing out and crouching behind the open doors, drawing pistols toward him; one already aims over a hood.\n3. The man stays exactly where he is in image 1, back to the camera, pistol raised beside the pillar.\n\nPhotoreal real-time game graphics exactly like image 1: the same bright colour grade and sunlight. No HUD, no minimap, no wanted stars, no button prompts, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S15_start_v1.txt"
+      }
+     ],
+     "prompt": "A gunfight from a next-generation open-world crime game, real-time game graphics, bright daylight. It opens on the exact start frame: a third-person camera behind a man in red swim trunks with a pistol, in cover beside a stone gate pillar, as police cruisers skid in around the street.\n0 to 1.5 seconds: the last cruisers slide to a stop in an arc with tyre smoke; doors fly open; officers jump out and crouch behind the doors and hoods, drawing pistols.\n1.5 to 5 seconds: a real gunfight, not all at once: one officer fires over a hood, then another from behind a door, then two more from the left, muzzle flashes popping one after another along the line, bullets chipping the pillar and kicking up dust beside the man. He leans out and fires back twice, then ducks behind the pillar. The camera stays behind him like the game's third-person follow camera, with a slight shake.\nSound: screeching tyres, sirens, car doors, staggered gunshots, ricochets off concrete. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S15_video_v1_magi.txt"
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Alex's run capture at 24:33",
+   "title": "Cockpit lock-on, missile at the main character's jet",
+   "note": "\"an in-cockpit view of a fighter jet, with several allied jets flying in tandem. The cockpit hud locks on to the fighter jet way out in front of them (this is the main character's jet), and fires a missile\"",
+   "timeline": "A new insert for Alex's run, around 24:33 in the capture, where he flies the grey jet low over the airbase and the coast. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame from the cockpit of a pursuing jet: two allied jets alongside, the grey jet far ahead, a green target box on the head-up display. One 5 s take on each of Kling 4.0 and MAGI-2: the box locks and turns red, a missile drops from the wing and streaks ahead.",
+   "flags": [
+    "Built from a frame of Alex's run capture at 24:33. The capture frame is not on this page; the start frame was made from it by an image model, and the prompts are shown with them.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S16_cockpitlockonandmissile_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Cockpit lock-on and missile",
+     "status": "pick",
+     "file": "clips/S16_cockpitlockonandmissile_magi2_1_1080p.mp4",
+     "poster": "posters/S16_cockpitlockonandmissile_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 6316045,
+     "route": "MAGI-2 from a start frame, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "From the cockpit of a pursuing jet: two allied jets alongside, the grey jet far ahead inside a green box on the head-up display. The box turns red and locks at 2 s; at 3 s a missile drops away on the right and streaks toward the target, leaving a smoke trail. Weak points: the missile comes off on the right-hand allied jet's side, so it is not clear it is ours; the target jet is a dot. Its own sound: engine roar, no speech; the transcript tags part of it as music. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S16_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Alex's run capture at 24:33 (not on this page).",
+       "platePrompt": "Images 1 and 2 are real gameplay frames from a next-generation open-world crime game: a grey single-tail fighter jet with a pink-orange afterburner flying low over a military airbase on a tropical coast, green islands, a turquoise sea, big white clouds, warm afternoon light.\n\nMake a new frame of this game: the first-person view from inside the cockpit of a different fighter jet chasing that grey jet. Bottom quarter of the frame: the cockpit's dark grey instrument panel with glowing screens, the pilot's gloved right hand on the control stick, the canopy frame at the edges. Through the canopy: the coast, the sea, the islands and the clouds of images 1 and 2, seen from about 1,500 feet. Off the left and the right, two allied grey fighter jets of the same type fly in close formation alongside, close enough to see their pilots' helmets. Far ahead in the centre, small against the sea, the grey fighter jet of images 1 and 2 with its afterburner glow. On the glass head-up display in front of the pilot: thin green symbols (a pitch ladder, a horizon line, a heading tape) and a green square target box around the far jet. HUD symbols only, no words and no numbers.\n\nPhotoreal real-time game graphics like images 1 and 2: the same colour grade, haze and sun. No game HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S16_start_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game, real-time game graphics. It opens on the exact start frame: the first-person view from the cockpit of a fighter jet, two allied jets in formation on either side, a grey jet far ahead over a tropical coast, a green target box on the glass head-up display.\n0 to 2 seconds: the jet chases the far jet; the allied jets hold formation; the green target box on the head-up display slides onto the far jet and tightens around it.\n2 to 2.5 seconds: the box turns red and flashes: locked on.\n2.5 to 5 seconds: a missile drops from under the right wing, ignites and streaks ahead on a bright white smoke trail toward the far jet, getting smaller. The cockpit shakes slightly.\nSound: jet engine roar, a rising lock-on tone that becomes a steady beep, the whoosh of the missile launch. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S16_video_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Tanner's run capture at 11:27",
+   "title": "Dump truck at night, then 20 police cars in pursuit",
+   "note": "\"a rearview shot of a dump truck during a nighttime car chase, that zooms out to show 20 police cars with lights flashing in hot pursuit\"",
+   "timeline": "A new insert for Tanner's run, around 11:27 in the capture, where he drives the loaded dump truck under the freeway at night. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame (low chase camera on the back of the dump truck, the road washed in red and blue) and an end frame (high aerial: the truck ahead, twenty cruisers filling the lanes behind), made from the capture frames. One 5 s take on each of Kling 4.0 and MAGI-2 from start to end frame.",
+   "flags": [
+    "Built from a frame of Tanner's run capture at 11:27. The capture frame is not on this page; the start frame and the end frame were made from it by an image model, and the prompts are shown with them.",
+    "The prompts ask for twenty; the video models do not hold an exact count, so the number on screen is close, not exact.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S17_dumptruckrearviewthenthepursuit_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Dump truck rear view, then the pursuit",
+     "status": "pick",
+     "file": "clips/S17_dumptruckrearviewthenthepursuit_magi2_1_1080p.mp4",
+     "poster": "posters/S17_dumptruckrearviewthenthepursuit_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 11247180,
+     "route": "MAGI-2 from start and end frames, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "Low chase camera on the back of the dump truck under the freeway, the tailgate washed red and blue, sparks under the axle. At 2.3 s the camera pulls back fast and rises over the cruisers behind it; by 3.5 s the high view shows the truck ahead and police cars filling every lane, about twenty or more. Weak points: the cruisers in the wide sit in neat rows; the truck is a small block in the wide. Its own sound: engine and sirens, no speech. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from start and end frames)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S17_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Tanner's run capture at 11:27 (not on this page).",
+       "platePrompt": "Images 1 and 2 are real gameplay frames from a next-generation open-world crime game at night: a dump truck with a grey steel dump body loaded with rock, speeding through a city at night: a road under a concrete freeway overpass, orange sodium street lights, construction cones and barriers, palm trees, a green freeway sign, red tail lights.\n\nMake a new frame of this game: a low chase camera right behind that dump truck at night. The back of the dump body fills the upper middle of the frame: its tailgate, red tail lights, mud flaps, the rock load heaped on top, the rear wheels throwing grit. The city road of images 1 and 2 rushes past on both sides: orange street lights, the overpass ahead, palm trees. The road and the back of the truck are washed in flashing red and blue light from police cars just behind the camera, out of frame. Motion blur on the road.\n\nPhotoreal real-time game graphics like images 1 and 2: the same night colour grade, street light glow and reflections. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S17_start_v1.txt"
+      },
+      {
+       "file": "assets/S17_end.jpg",
+       "role": "End frame",
+       "note": "Nano Banana 2.1, made from the start frame and the capture frame.",
+       "platePrompt": "Image 1 is a frame of a next-generation open-world crime game at night: a low chase camera right behind a dump truck loaded with rock on a city road, under a freeway overpass with green freeway signs, orange street lights, palm trees, the road washed in red and blue police light. Image 2 is a real gameplay frame of the same city at night.\n\nMake the last frame of the same shot, after the camera has pulled far back and up: a high aerial wide shot down this road at night. The same dump truck is small near the top of the frame, heading away toward the overpass. Behind it twenty police cruisers with red and blue light bars flashing fill all the lanes in hot pursuit, headlights on, a river of flashing lights. Orange street lights, the overpass with its green signs, palm trees, dark city blocks and lit towers in the distance.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same night colour grade, glow and reflections. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S17_end_v1.txt"
+      }
+     ],
+     "prompt": "A night car chase from a next-generation open-world crime game, real-time game graphics. It opens on the exact start frame: a low chase camera right behind a dump truck loaded with rock, the road washed in red and blue police light.\n0 to 1.5 seconds: the camera holds close behind the truck as it speeds down the road, grit flying from its wheels.\n1.5 to 5 seconds: the camera pulls back and rises fast into a high aerial view, revealing twenty police cruisers with flashing red and blue lights filling the lanes behind the truck in hot pursuit, under the orange street lights and the freeway overpass. Everything keeps moving forward at speed.\nSound: roaring diesel engine, many police sirens, tyres on asphalt. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S17_video_v1.txt"
+    },
+    {
+     "key": "S17_dumptruckrearviewthenthepursuit_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Dump truck rear view, then the pursuit",
+     "status": "alt",
+     "file": "clips/S17_dumptruckrearviewthenthepursuit_kling40_1_1080p.mp4",
+     "poster": "posters/S17_dumptruckrearviewthenthepursuit_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 12003291,
+     "route": "Kling 4.0 from start and end frames, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "The same idea with an earlier move: the camera pulls back at 1.5 s, cruisers pass the lens at 2 s, then the high view of the pack. Holds the truck for less time. Its own sound: engine and sirens, no speech. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from start and end frames)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S17_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Tanner's run capture at 11:27 (not on this page).",
+       "platePrompt": "Images 1 and 2 are real gameplay frames from a next-generation open-world crime game at night: a dump truck with a grey steel dump body loaded with rock, speeding through a city at night: a road under a concrete freeway overpass, orange sodium street lights, construction cones and barriers, palm trees, a green freeway sign, red tail lights.\n\nMake a new frame of this game: a low chase camera right behind that dump truck at night. The back of the dump body fills the upper middle of the frame: its tailgate, red tail lights, mud flaps, the rock load heaped on top, the rear wheels throwing grit. The city road of images 1 and 2 rushes past on both sides: orange street lights, the overpass ahead, palm trees. The road and the back of the truck are washed in flashing red and blue light from police cars just behind the camera, out of frame. Motion blur on the road.\n\nPhotoreal real-time game graphics like images 1 and 2: the same night colour grade, street light glow and reflections. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S17_start_v1.txt"
+      },
+      {
+       "file": "assets/S17_end.jpg",
+       "role": "End frame",
+       "note": "Nano Banana 2.1, made from the start frame and the capture frame.",
+       "platePrompt": "Image 1 is a frame of a next-generation open-world crime game at night: a low chase camera right behind a dump truck loaded with rock on a city road, under a freeway overpass with green freeway signs, orange street lights, palm trees, the road washed in red and blue police light. Image 2 is a real gameplay frame of the same city at night.\n\nMake the last frame of the same shot, after the camera has pulled far back and up: a high aerial wide shot down this road at night. The same dump truck is small near the top of the frame, heading away toward the overpass. Behind it twenty police cruisers with red and blue light bars flashing fill all the lanes in hot pursuit, headlights on, a river of flashing lights. Orange street lights, the overpass with its green signs, palm trees, dark city blocks and lit towers in the distance.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same night colour grade, glow and reflections. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S17_end_v1.txt"
+      }
+     ],
+     "prompt": "A night car chase from a next-generation open-world crime game, real-time game graphics. It opens on the exact start frame: a low chase camera right behind a dump truck loaded with rock, the road washed in red and blue police light.\n0 to 1.5 seconds: the camera holds close behind the truck as it speeds down the road, grit flying from its wheels.\n1.5 to 5 seconds: the camera pulls back and rises fast into a high aerial view, revealing twenty police cruisers with flashing red and blue lights filling the lanes behind the truck in hot pursuit, under the orange street lights and the freeway overpass. Everything keeps moving forward at speed.\nSound: roaring diesel engine, many police sirens, tyres on asphalt. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S17_video_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Alex's run capture at 23:54",
+   "title": "On the carrier: the jets fly past, \"All units, fire!\"",
+   "note": "\"a man on an aircraft carrier watch a fighter jet fly by fast, followed by several other jets in pursuit. He then pulls out a military style radio or walky talky and yells \"all units fire!\"\"",
+   "timeline": "A new insert for Alex's run, around 23:54 in the capture, where he flies the grey jet over open ocean. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame of a navy officer (khaki, cap, aviator sunglasses, a radio on his chest) on the flight deck, with the ocean and light of the capture. One 5 s take on each of Kling 4.0 and MAGI-2: the jets streak past, he raises the radio and shouts the line. Each take's own voice; transcribed to check the line.",
+   "flags": [
+    "Built from a frame of Alex's run capture at 23:54. The capture frame is not on this page; the start frame was made from it by an image model, and the prompts are shown with them.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S18_carrierdeckallunitsfire_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Carrier deck, \"All units, fire!\"",
+     "status": "pick",
+     "file": "clips/S18_carrierdeckallunitsfire_kling40_1_1080p.mp4",
+     "poster": "posters/S18_carrierdeckallunitsfire_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 7148826,
+     "route": "Kling 4.0 from a start frame, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "A navy officer in khaki, cap and aviators on the carrier deck; a jet streaks past behind him at 0.5 s with several more in pursuit; he turns to watch them, unclips the radio from his chest at 2.5 s and shouts \"All units, fire!\" at 3.8 s (checked by transcript). Weak points: the jets are motion-blurred; the lip sync is loose. Its own sound: jet roar and the shout. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S18_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Alex's run capture at 23:54 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: a grey single-tail fighter jet with a pink afterburner flying over open blue ocean, white clouds, warm afternoon light.\n\nMake a new frame of this game, in the same light and ocean: a man standing on the flight deck of an aircraft carrier at sea. Medium shot from the waist up, the camera on the deck at chest height. He is a navy officer in a khaki uniform shirt, a dark cap and aviator sunglasses, a black military radio clipped to his chest, a firm jaw. He is looking up past the camera at the sky over his right shoulder. Behind him: the grey non-skid deck with white and yellow markings, the carrier's grey island tower with antennas and radar, two parked grey fighter jets, deck crew in coloured jerseys far back, and the blue ocean and clouds of image 1 to the horizon.\n\nPhotoreal real-time game graphics like image 1: the same colour grade and sun. A game character, not a real person. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S18_start_v1.txt"
+      }
+     ],
+     "prompt": "A cutscene from a next-generation open-world crime game, real-time game graphics, on the flight deck of an aircraft carrier at sea. It opens on the exact start frame: a navy officer in khaki, a cap and aviator sunglasses stands on the deck looking up at the sky.\n0 to 1.5 seconds: a grey fighter jet streaks low over the deck behind him from left to right, very fast; his head turns to follow it.\n1.5 to 2.5 seconds: three more fighter jets roar past right after it, in pursuit.\n2.5 to 3.5 seconds: he grabs the black radio from his chest and raises it to his mouth.\n3.5 to 5 seconds: he shouts into the radio: \"All units, fire!\"\nCamera: medium shot, a slight handheld follow. Sound: deafening jet roar and wind, then his shouted line. No music, no on-screen text, no subtitles.",
+     "promptFile": "prompts/S18_video_v1.txt"
+    },
+    {
+     "key": "S18_carrierdeckallunitsfire_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Carrier deck, \"All units, fire.\"",
+     "status": "alt",
+     "file": "clips/S18_carrierdeckallunitsfire_magi2_1_1080p.mp4",
+     "poster": "posters/S18_carrierdeckallunitsfire_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 7695758,
+     "route": "MAGI-2 from a start frame, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "Jets pass behind him and he turns, raises the radio at 3 s and says \"All units, fire.\" at 3.3 s (checked by transcript): a calmer delivery than a shout. Its own sound: jet noise and the line. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S18_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Alex's run capture at 23:54 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: a grey single-tail fighter jet with a pink afterburner flying over open blue ocean, white clouds, warm afternoon light.\n\nMake a new frame of this game, in the same light and ocean: a man standing on the flight deck of an aircraft carrier at sea. Medium shot from the waist up, the camera on the deck at chest height. He is a navy officer in a khaki uniform shirt, a dark cap and aviator sunglasses, a black military radio clipped to his chest, a firm jaw. He is looking up past the camera at the sky over his right shoulder. Behind him: the grey non-skid deck with white and yellow markings, the carrier's grey island tower with antennas and radar, two parked grey fighter jets, deck crew in coloured jerseys far back, and the blue ocean and clouds of image 1 to the horizon.\n\nPhotoreal real-time game graphics like image 1: the same colour grade and sun. A game character, not a real person. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S18_start_v1.txt"
+      }
+     ],
+     "prompt": "A cutscene from a next-generation open-world crime game, real-time game graphics, on the flight deck of an aircraft carrier at sea. It opens on the exact start frame: a navy officer in khaki, a cap and aviator sunglasses stands on the deck looking up at the sky.\n0 to 1.5 seconds: a grey fighter jet streaks low over the deck behind him from left to right, very fast; his head turns to follow it.\n1.5 to 2.5 seconds: three more fighter jets roar past right after it, in pursuit.\n2.5 to 3.5 seconds: he grabs the black radio from his chest and raises it to his mouth.\n3.5 to 5 seconds: he shouts into the radio: \"All units, fire!\"\nCamera: medium shot, a slight handheld follow. Sound: deafening jet roar and wind, then his shouted line. No music, no on-screen text, no subtitles.",
+     "promptFile": "prompts/S18_video_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Shawn's run capture at 17:42",
+   "title": "10 cop cars chase the pickup",
+   "note": "\"10 cop cars chasing a pickup truck as seen in the reference footage through an environment that matches the reference footage\"",
+   "timeline": "A new insert for Shawn's run, around 17:42 in the capture, where he drives the blue GREYMATTER pickup along the coastal road to the military base. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame from a high chase camera: the same pickup ahead on the same road, ten cruisers behind it in two lines. One 5 s take on each of Kling 4.0 and MAGI-2: the chase runs on toward the base.",
+   "flags": [
+    "Built from a frame of Shawn's run capture at 17:42. The capture frame is not on this page; the start frame was made from it by an image model, and the prompts are shown with them.",
+    "The prompts ask for ten; the video models do not hold an exact count, so the number on screen is close, not exact.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S19_thecruiserschasethepickup_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "The cruisers chase the pickup",
+     "status": "pick",
+     "file": "clips/S19_thecruiserschasethepickup_magi2_1_1080p.mp4",
+     "poster": "posters/S19_thecruiserschasethepickup_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 10714526,
+     "route": "MAGI-2 from a start frame, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "High chase view along the coastal road toward the base: the pickup ahead and a pack of cruisers behind it, sliding and kicking dust off the verge. Weak points: the pack does not gain on the pickup; some cars are copies of each other. Its own sound: engines and sirens, no speech. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S19_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 17:42 (not on this page).",
+       "platePrompt": "Images 1 and 2 are real gameplay frames from a next-generation open-world crime game: a third-person camera behind a blue pickup truck with a white roof, red GREYMATTER lettering on its tailgate and blue barrels in the bed, driving fast along a cracked coastal road toward a military base gate: concrete barriers, sand-coloured humvees, a light tank, a watchtower, a chain-link fence, grassy verges, green trees, a dramatic cloudy sky.\n\nMake a new frame of this game on this road: a high chase camera above and behind a pack of police cruisers chasing that pickup. The pickup is ahead in the upper middle of the frame, its tailgate and GREYMATTER lettering as in images 1 and 2. Behind it ten police cruisers race in two staggered lines: white cars with dark livery and red and blue light bars flashing, the nearest ones large at the bottom of the frame, dust kicking up from the verges. The same road, verges, trees, base and clouds as images 1 and 2.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same colour grade and cloud light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S19_start_v1.txt"
+      }
+     ],
+     "prompt": "A car chase from a next-generation open-world crime game, real-time game graphics, a cloudy afternoon on a coastal road beside a military base. It opens on the exact start frame: a high chase camera behind ten police cruisers with flashing lights chasing a blue pickup truck.\n0 to 5 seconds: the pickup races ahead down the cracked road toward the base; the ten police cruisers chase it in two staggered lines, weaving, kicking up dust from the verges; one swerves onto the grass and back. The camera follows above and behind the pack at the same speed, with a slight drift.\nSound: engines, sirens, tyres on gravel. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S19_video_v1.txt"
+    },
+    {
+     "key": "S19_thecruiserschasethepickup_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "The cruisers chase the pickup",
+     "status": "alt",
+     "file": "clips/S19_thecruiserschasethepickup_kling40_1_1080p.mp4",
+     "poster": "posters/S19_thecruiserschasethepickup_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 10194995,
+     "route": "Kling 4.0 from a start frame, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "The same view with the cruisers in tidy rows; one slides out of line at 3 s. Reads more like a convoy than a chase. Its own sound: engines, no speech; the transcript tags part of it as music. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S19_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 17:42 (not on this page).",
+       "platePrompt": "Images 1 and 2 are real gameplay frames from a next-generation open-world crime game: a third-person camera behind a blue pickup truck with a white roof, red GREYMATTER lettering on its tailgate and blue barrels in the bed, driving fast along a cracked coastal road toward a military base gate: concrete barriers, sand-coloured humvees, a light tank, a watchtower, a chain-link fence, grassy verges, green trees, a dramatic cloudy sky.\n\nMake a new frame of this game on this road: a high chase camera above and behind a pack of police cruisers chasing that pickup. The pickup is ahead in the upper middle of the frame, its tailgate and GREYMATTER lettering as in images 1 and 2. Behind it ten police cruisers race in two staggered lines: white cars with dark livery and red and blue light bars flashing, the nearest ones large at the bottom of the frame, dust kicking up from the verges. The same road, verges, trees, base and clouds as images 1 and 2.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same colour grade and cloud light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S19_start_v1.txt"
+      }
+     ],
+     "prompt": "A car chase from a next-generation open-world crime game, real-time game graphics, a cloudy afternoon on a coastal road beside a military base. It opens on the exact start frame: a high chase camera behind ten police cruisers with flashing lights chasing a blue pickup truck.\n0 to 5 seconds: the pickup races ahead down the cracked road toward the base; the ten police cruisers chase it in two staggered lines, weaving, kicking up dust from the verges; one swerves onto the grass and back. The camera follows above and behind the pack at the same speed, with a slight drift.\nSound: engines, sirens, tyres on gravel. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S19_video_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S20",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Shawn's run capture at 17:45",
+   "title": "Off the ramp; the 10 cop cars swerve and crash",
+   "note": "\"a follow up shot to the previous request. It should show the car going off the ramp and the 10 cop cars swerving to avoid the ramp and crashing into each other\"",
+   "timeline": "A new insert for Shawn's run, around 17:45 in the capture, where the pickup goes up the dirt mound by the base fence and jumps it onto the airfield. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame at the moment the pickup leaves the top of the dirt mound, the ten cruisers right behind. One 5 s take on each of Kling 4.0 and MAGI-2: it clears the fence and lands, the cruisers swerve and pile into each other.",
+   "flags": [
+    "Built from a frame of Shawn's run capture at 17:45. The capture frame is not on this page; the start frame was made from it by an image model, and the prompts are shown with them.",
+    "The prompts ask for ten; the video models do not hold an exact count, so the number on screen is close, not exact.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S20_offtherampandthepileup_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Off the ramp and the pile-up",
+     "status": "pick",
+     "file": "clips/S20_offtherampandthepileup_kling40_1_1080p.mp4",
+     "poster": "posters/S20_offtherampandthepileup_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 6170116,
+     "route": "Kling 4.0 from a start frame, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "The pickup leaves the top of the dirt mound, clears the base fence and lands on the far side by 2 s; the cruisers behind brake and swerve at the mound and pile into each other, one rolling onto its roof from 2.5 s. Weak points: the pickup is small once it is over the fence; some cars pass through each other in the pile-up. Its own sound: tyres and crashes, no speech. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S20_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 17:45 (not on this page).",
+       "platePrompt": "Images 1, 2 and 3 are real gameplay frames from a next-generation open-world crime game: a blue pickup truck with a white roof and red GREYMATTER lettering on its tailgate drives up a mound of sand and dirt beside a military base's chain-link fence with barbed wire on top, and jumps over the fence onto the airfield tarmac beyond; hangars, a control tower, a dramatic cloudy sky.\n\nMake a new frame of this game: a wide shot from slightly above and to the side, the moment the pickup's front wheels leave the top of that dirt mound, launching over the fence. Right behind it, ten police cruisers (white with dark livery, red and blue light bars flashing) chase it in a tight pack, the leading two about to reach the foot of the mound. The same fence, mound, airfield and clouds as images 1 to 3.\n\nPhotoreal real-time game graphics exactly like images 1 to 3: the same colour grade and cloud light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S20_start_v1.txt"
+      }
+     ],
+     "prompt": "A car chase from a next-generation open-world crime game, real-time game graphics, a cloudy afternoon at a military airbase fence. It opens on the exact start frame: a blue pickup truck launching off a dirt mound toward a chain-link fence, ten police cruisers right behind it.\n0 to 2 seconds: the pickup flies off the top of the mound, over the barbed-wire fence, and lands hard on the airfield tarmac beyond, bouncing.\n1.5 to 5 seconds: the police cruisers swerve hard left and right to avoid the mound and crash into each other: two collide in a burst of glass and dust, one spins out, one hits the mound and rolls onto its roof, the rest pile into them. Dust and debris fill the air, their lights still flashing.\nCamera: wide, slightly above, steady with a small shake on the impacts. Sound: engine roar, the thump of the landing, sirens, crunching metal and breaking glass. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S20_video_v1.txt"
+    },
+    {
+     "key": "S20_offtherampandthepileup_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Off the ramp and the pile-up",
+     "status": "alt",
+     "file": "clips/S20_offtherampandthepileup_magi2_1_1080p.mp4",
+     "poster": "posters/S20_offtherampandthepileup_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 7357832,
+     "route": "MAGI-2 from a start frame, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "The same jump and pile-up; one car climbs onto another at 3.5 s and flips. A smaller pile-up. Its own sound: crashes; the transcript hears a scream, no words. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S20_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 17:45 (not on this page).",
+       "platePrompt": "Images 1, 2 and 3 are real gameplay frames from a next-generation open-world crime game: a blue pickup truck with a white roof and red GREYMATTER lettering on its tailgate drives up a mound of sand and dirt beside a military base's chain-link fence with barbed wire on top, and jumps over the fence onto the airfield tarmac beyond; hangars, a control tower, a dramatic cloudy sky.\n\nMake a new frame of this game: a wide shot from slightly above and to the side, the moment the pickup's front wheels leave the top of that dirt mound, launching over the fence. Right behind it, ten police cruisers (white with dark livery, red and blue light bars flashing) chase it in a tight pack, the leading two about to reach the foot of the mound. The same fence, mound, airfield and clouds as images 1 to 3.\n\nPhotoreal real-time game graphics exactly like images 1 to 3: the same colour grade and cloud light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S20_start_v1.txt"
+      }
+     ],
+     "prompt": "A car chase from a next-generation open-world crime game, real-time game graphics, a cloudy afternoon at a military airbase fence. It opens on the exact start frame: a blue pickup truck launching off a dirt mound toward a chain-link fence, ten police cruisers right behind it.\n0 to 2 seconds: the pickup flies off the top of the mound, over the barbed-wire fence, and lands hard on the airfield tarmac beyond, bouncing.\n1.5 to 5 seconds: the police cruisers swerve hard left and right to avoid the mound and crash into each other: two collide in a burst of glass and dust, one spins out, one hits the mound and rolls onto its roof, the rest pile into them. Dust and debris fill the air, their lights still flashing.\nCamera: wide, slightly above, steady with a small shake on the impacts. Sound: engine roar, the thump of the landing, sirens, crunching metal and breaking glass. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S20_video_v1.txt"
+    }
+   ]
+  },
+  {
+   "id": "S21",
+   "comment": null,
+   "origin": "Request, 2026-12-14",
+   "cite": "Request in chat, 2026-12-14, naming Shawn's run capture at 18:43",
+   "title": "Three helicopters rise, the minigun spins and fires",
+   "note": "\"three helicopters rise into frame over an open ocean. The camera zooms in on a mini gun mounted on the front of the closest helicopter. the gun begins to spin and fire\"",
+   "timeline": "A new insert for Shawn's run, around 18:43 in the capture, where he flies a jet over the ocean and the sandbars. Where it goes in the edit is the editor's call. Length asked for: about 5 s (150 frames at 29.97). Real-time next-gen game look matched to the run capture's frame (light, colour grade, place); no game HUD.",
+   "plan": "A start frame (three attack helicopters rising over the ocean of the capture) and an end frame (close-up of the closest one's nose minigun firing). One 5 s take on each of Kling 4.0 and MAGI-2 from start to end frame: they rise, the camera pushes in, the gun spins up and fires.",
+   "flags": [
+    "Built from a frame of Shawn's run capture at 18:43. The capture frame is not on this page; the start frame and the end frame were made from it by an image model, and the prompts are shown with them.",
+    "Two models this round, Kling 4.0 and MAGI-2, one take each. Seedance 2.5 was not run yet (credits); a take can be added from the same frames."
+   ],
+   "refs": [],
+   "takes": [
+    {
+     "key": "S21_threehelicopterstheminigunfires_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Three helicopters, the minigun fires",
+     "status": "pick",
+     "file": "clips/S21_threehelicopterstheminigunfires_kling40_1_1080p.mp4",
+     "poster": "posters/S21_threehelicopterstheminigunfires_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 9135791,
+     "route": "Kling 4.0 from start and end frames, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "Three attack helicopters rise out of the spray over the ocean, the closest one in front; the camera pushes in to its nose minigun by 2.5 s and the gun fires in bursts from 3.9 s, casings tumbling out. Weak points: the barrels spinning up is hard to see before the first shot; the far two helicopters turn side-on as the camera moves. Its own sound: rotors and gunfire, no speech. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from start and end frames)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S21_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 18:43 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: open ocean seen from the air, low sandy islands with turquoise shallows, huge towering clouds lit white and gold, warm afternoon light.\n\nMake a new frame of this game in the same light: the camera hovers low over the open ocean, the horizon at one third, the huge clouds of image 1 above it. Three dark grey military attack helicopters are rising into the frame from below: the closest one in the bottom centre shows only its spinning main rotor and the top of its cockpit and fuselage above the bottom edge; the other two, further back to the left and the right, show their rotors and upper bodies rising above the sea. Each helicopter has a six-barrel rotary minigun mounted under its nose. Spray kicked up from the sea by their downwash.\n\nPhotoreal real-time game graphics like image 1: the same colour grade, haze and cloud light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S21_start_v1.txt"
+      },
+      {
+       "file": "assets/S21_end.jpg",
+       "role": "End frame",
+       "note": "Nano Banana 2.1, made from the start frame and the capture frame.",
+       "platePrompt": "Image 1 is a frame of a next-generation open-world crime game: three dark grey military attack helicopters rising over the open ocean, huge white clouds, sandy islands, warm afternoon light. Image 2 is a real gameplay frame of the same ocean and clouds.\n\nMake the last frame of the same shot, after the camera has zoomed in on the closest helicopter, which now hovers level with the camera: a close-up of its nose. A six-barrel rotary minigun mounted under the nose fills the right half of the frame, its barrels spinning into a blur, a bright yellow-white muzzle flash at the barrels and a stream of glowing tracer rounds flying out to the left, brass casings falling. Above it the cockpit glass and the pilot's helmet; behind it the other two helicopters hovering; the ocean and the clouds of images 1 and 2.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same colour grade, haze and light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S21_end_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game, real-time game graphics, open ocean in warm afternoon light. It opens on the exact start frame: three dark grey military attack helicopters rising from below the frame over the sea.\n0 to 2 seconds: the three helicopters rise up into the frame, rotors thundering, their downwash whipping spray off the sea.\n2 to 4 seconds: the camera zooms in fast on the nose of the closest helicopter, onto the six-barrel rotary minigun mounted under it.\n4 to 5 seconds: the minigun's barrels start to spin, faster and faster, then it fires: a bright muzzle flash, a stream of glowing tracers, brass casings spilling.\nSound: rotor thunder, the rising whine of the minigun spinning up, then the roaring buzz of its fire. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S21_video_v1.txt"
+    },
+    {
+     "key": "S21_threehelicopterstheminigunfires_magi2_1_1080p",
+     "model": "MAGI-2",
+     "take": "1",
+     "variant": "Three helicopters, the minigun fires",
+     "status": "alt",
+     "file": "clips/S21_threehelicopterstheminigunfires_magi2_1_1080p.mp4",
+     "poster": "posters/S21_threehelicopterstheminigunfires_magi2_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 7748434,
+     "route": "MAGI-2 from start and end frames, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "The same rise and push-in; fires from 4.1 s with a larger muzzle flash. Its own sound: rotors and gunfire, no speech. AI-generated insert, not real footage.",
+     "cost": "12.5 credits (5 s at 1080p from start and end frames)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S21_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Shawn's run capture at 18:43 (not on this page).",
+       "platePrompt": "Image 1 is a real gameplay frame from a next-generation open-world crime game: open ocean seen from the air, low sandy islands with turquoise shallows, huge towering clouds lit white and gold, warm afternoon light.\n\nMake a new frame of this game in the same light: the camera hovers low over the open ocean, the horizon at one third, the huge clouds of image 1 above it. Three dark grey military attack helicopters are rising into the frame from below: the closest one in the bottom centre shows only its spinning main rotor and the top of its cockpit and fuselage above the bottom edge; the other two, further back to the left and the right, show their rotors and upper bodies rising above the sea. Each helicopter has a six-barrel rotary minigun mounted under its nose. Spray kicked up from the sea by their downwash.\n\nPhotoreal real-time game graphics like image 1: the same colour grade, haze and cloud light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S21_start_v1.txt"
+      },
+      {
+       "file": "assets/S21_end.jpg",
+       "role": "End frame",
+       "note": "Nano Banana 2.1, made from the start frame and the capture frame.",
+       "platePrompt": "Image 1 is a frame of a next-generation open-world crime game: three dark grey military attack helicopters rising over the open ocean, huge white clouds, sandy islands, warm afternoon light. Image 2 is a real gameplay frame of the same ocean and clouds.\n\nMake the last frame of the same shot, after the camera has zoomed in on the closest helicopter, which now hovers level with the camera: a close-up of its nose. A six-barrel rotary minigun mounted under the nose fills the right half of the frame, its barrels spinning into a blur, a bright yellow-white muzzle flash at the barrels and a stream of glowing tracer rounds flying out to the left, brass casings falling. Above it the cockpit glass and the pilot's helmet; behind it the other two helicopters hovering; the ocean and the clouds of images 1 and 2.\n\nPhotoreal real-time game graphics exactly like images 1 and 2: the same colour grade, haze and light. No HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S21_end_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game, real-time game graphics, open ocean in warm afternoon light. It opens on the exact start frame: three dark grey military attack helicopters rising from below the frame over the sea.\n0 to 2 seconds: the three helicopters rise up into the frame, rotors thundering, their downwash whipping spray off the sea.\n2 to 4 seconds: the camera zooms in fast on the nose of the closest helicopter, onto the six-barrel rotary minigun mounted under it.\n4 to 5 seconds: the minigun's barrels start to spin, faster and faster, then it fires: a bright muzzle flash, a stream of glowing tracers, brass casings spilling.\nSound: rotor thunder, the rising whine of the minigun spinning up, then the roaring buzz of its fire. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S21_video_v1.txt"
     }
    ]
   }
