@@ -1967,18 +1967,45 @@ window.ALT_SHOTS = {
    "refs": [],
    "takes": [
     {
+     "key": "S22_theconvoyswarmsherpalmclump_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "The convoy swarms her palm clump",
+     "status": "pick",
+     "file": "clips/S22_theconvoyswarmsherpalmclump_kling40_1_1080p.mp4",
+     "poster": "posters/S22_theconvoyswarmsherpalmclump_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 15522385,
+     "route": "Kling 4.0 from a start frame, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f); brightened in post",
+     "review": "The drone cranes up and tilts down while the convoy pours in: the first cruisers jump the curb at 1 s, slide through the dirt in dust, and by 4 s a ring of them surrounds her palm clump with the whole street behind full of cruisers. The only take where the cars actually close in around where she hides, and the best drone move. Brightened in post (gamma 1.35, a touch of saturation), about 30 percent brighter than the model made it, because the moon leaves the frame as the camera tilts down. Weak points: the ring is very even, like a formation; more than the eighteen cruisers asked for. Its own sound: sirens and engines, no speech. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S22_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from two frames of Kat's run capture at about 6:38 and 6:51 (not on this page), then one edit.",
+       "platePrompt": "Step 1 (from two frames of the run capture):\nImage 1 is a real gameplay frame from a next-generation open-world crime game at night: an aerial view over a wide divided road through a low-rise Florida town, with lit parking lots, street lights, palm trees, shops and a city skyline on the horizon. Ignore the parachute, the player and all on-screen text in it. Image 2 is another gameplay frame of the same place: a dirt bike park with jump mounds, graffiti-covered concrete walls and a dense clump of palm trees behind a wooden fence, under a violet dusk sky.\n\nMake a new frame of this game: a cinematic drone shot at night, about twenty five metres up, hovering above the dirt bike park from image 2 and looking back along the wide road from image 1 toward the city. In the lower foreground, clearly lit by tall white floodlights, is the big dense clump of palm trees in the middle of the park, with the graffiti walls and dirt jumps around it. On the road beyond, a long convoy of fourteen police cruisers is racing straight toward the park and the camera, filling both lanes, red and blue light bars blazing and headlights shining forward, the red and blue light splashing across the road, the shop fronts and the palm trees. No people visible anywhere.\n\nThis is a bright night: a huge full moon and a glowing deep violet and magenta twilight sky over the skyline, every street light, parking lot lamp and shop sign shining warm and white, and the ground, road markings, palm trees, rooftops and cars all clearly lit and easy to see, with the exposure lifted and no black shadows.\n\nPhotoreal real-time game graphics with next-generation neural rendering: razor-sharp detail, accurate ray-traced light and reflections, rich colour. No parachute, no HUD, no minimap, no on-screen text, no watermark. Widescreen 16:9.\n\nStep 2 (edit of step 1):\nEdit this frame and keep everything else exactly the same: the same drone camera angle, the same bright moonlit violet night, the same palm clump, graffiti walls, dirt jumps, floodlights, buildings and skyline.\n\nChange two things only.\n1. The shop signs: remove the yellow arches sign and every real-world brand logo or name. Replace them with simple glowing signs for made-up shops, such as a donut shop, a pawn shop and a laundromat.\n2. The police convoy: make it look like a fast chase, not cars waiting at a light. The cruisers surge forward in a staggered, uneven pack at different distances, several already crossing the intersection toward the palm clump, one or two angled as they swerve around each other, with motion blur on the wheels and headlights sweeping forward. Keep about fourteen to eighteen cruisers, all facing the camera and driving toward the palm clump, with their red and blue light bars on.\n\nNo people visible. No on-screen text, no HUD, no watermark.",
+       "platePromptFile": "prompts/S22_start_v2.txt"
+      }
+     ],
+     "prompt": "A cinematic drone shot at night from a next-generation open-world crime game, real-time game graphics. It opens on the exact start frame: the drone hangs high above a dirt bike park, a dense clump of palm trees in the foreground, and a huge police convoy racing toward it down a wide road under a full moon.\n0 to 2 seconds: the whole convoy surges forward at speed straight toward the palm trees, engines roaring, red and blue lights flashing, headlights sweeping the road. The drone glides smoothly backward and rises a little.\n2 to 5 seconds: the lead cruisers cross the intersection, bump over the curb, crash through the low fence and slide into the dirt park on both sides of the palm trees, throwing up dust, red and blue light washing over the palm fronds, while more cruisers keep pouring in behind them. The drone keeps rising and tilts down so the palm trees stay in the middle of the frame with the cruisers swarming around them. Nobody gets out of the cars and nobody is visible in the palms.\nThe night stays bright and clearly lit the whole time: bright moon, violet sky, glowing floodlights.\nSound: many police sirens, roaring engines, tyres on asphalt and gravel. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S22_video_v1.txt"
+    },
+    {
      "key": "S22_theconvoyswarmsherpalmclump_magi2_1_1080p",
      "model": "MAGI-2",
      "take": "1",
      "variant": "The convoy swarms her palm clump",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/S22_theconvoyswarmsherpalmclump_magi2_1_1080p.mp4",
      "poster": "posters/S22_theconvoyswarmsherpalmclump_magi2_1_1080p.jpg",
      "seconds": 5.0,
      "res": "1920x1080",
      "bytes": 13371183,
      "route": "MAGI-2 from a start frame, 5.2 s at 25 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
-     "review": "Opens on the drone over the park with her palm clump in front; the convoy surges down the road, splits around the clump at 2 s and slides into the dirt on both sides by 3 s, dust blowing up and the red light washing over the palms while more cars keep coming down the road. The drone keeps rising. The strongest of the three for speed and for how clearly the cars are after her. Weak points: the first cars drive past the clump and out of frame at the bottom instead of stopping around it; the fence goes down fast. Its own sound: sirens and engines; the transcript tags part of it as a scream, so listen before using its sound. AI-generated insert, not real footage.",
+     "review": "Opens on the drone over the park with her palm clump in front; the convoy surges down the road, splits around the clump at 2 s and slides into the dirt on both sides by 3 s, dust blowing up and the red light washing over the palms while more cars keep coming down the road. The drone keeps rising. The fastest of the three, and the closest to the cars. Weak points: the first cars drive past the clump and out of frame at the bottom instead of stopping around it; the fence goes down fast. Its own sound: sirens and engines; the transcript tags part of it as a scream, so listen before using its sound. AI-generated insert, not real footage.",
      "cost": "12.5 credits (5 s at 1080p from a start frame)",
      "fps": "29.97",
      "assets": [
