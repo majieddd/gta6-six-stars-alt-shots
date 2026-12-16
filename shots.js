@@ -1,5 +1,5 @@
 window.ALT_SHOTS = {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "shots": [
   {
    "id": "S1",
@@ -1509,11 +1509,38 @@ window.ALT_SHOTS = {
    "refs": [],
    "takes": [
     {
+     "key": "S16_cockpitlockonandmissile_kling40_1_1080p",
+     "model": "Kling 4.0",
+     "take": "1",
+     "variant": "Cockpit lock-on and missile",
+     "status": "pick",
+     "file": "clips/S16_cockpitlockonandmissile_kling40_1_1080p.mp4",
+     "poster": "posters/S16_cockpitlockonandmissile_kling40_1_1080p.jpg",
+     "seconds": 5.0,
+     "res": "1920x1080",
+     "bytes": 6865096,
+     "route": "Kling 4.0 from a start frame, 5 s at 24 fps; source 0 to 5 s conformed to 29.97 at real speed (150 frames, 5 s 00f)",
+     "review": "From the cockpit of a pursuing jet, gloved hand on the stick: two allied jets hold formation either side, the jet ahead sits in a green box on the head-up display. The box turns red and locks at 1.5 s; at 2.5 s a missile leaves our own jet below the canopy and streaks forward to the target with a long smoke trail, so it reads as ours. Weak points: the target jet is small; the allied jets barely move, so it feels calm for a dogfight. Its own sound: engine and the launch; the transcript tags part of it as music, so listen before using its sound. Rendered after the Round 15 publish; made the pick over MAGI-2 on 2026-12-15 because the missile is clearly ours. AI-generated insert, not real footage.",
+     "cost": "18.75 credits (5 s at 1080p from a start frame)",
+     "fps": "29.97",
+     "assets": [
+      {
+       "file": "assets/S16_start.jpg",
+       "role": "Start frame",
+       "note": "Nano Banana 2.1, made from a frame of Alex's run capture at 24:33 (not on this page).",
+       "platePrompt": "Images 1 and 2 are real gameplay frames from a next-generation open-world crime game: a grey single-tail fighter jet with a pink-orange afterburner flying low over a military airbase on a tropical coast, green islands, a turquoise sea, big white clouds, warm afternoon light.\n\nMake a new frame of this game: the first-person view from inside the cockpit of a different fighter jet chasing that grey jet. Bottom quarter of the frame: the cockpit's dark grey instrument panel with glowing screens, the pilot's gloved right hand on the control stick, the canopy frame at the edges. Through the canopy: the coast, the sea, the islands and the clouds of images 1 and 2, seen from about 1,500 feet. Off the left and the right, two allied grey fighter jets of the same type fly in close formation alongside, close enough to see their pilots' helmets. Far ahead in the centre, small against the sea, the grey fighter jet of images 1 and 2 with its afterburner glow. On the glass head-up display in front of the pilot: thin green symbols (a pitch ladder, a horizon line, a heading tape) and a green square target box around the far jet. HUD symbols only, no words and no numbers.\n\nPhotoreal real-time game graphics like images 1 and 2: the same colour grade, haze and sun. No game HUD, no minimap, no wanted stars, no on-screen text, no watermark. Widescreen 16:9.",
+       "platePromptFile": "prompts/S16_start_v1.txt"
+      }
+     ],
+     "prompt": "A shot from a next-generation open-world crime game, real-time game graphics. It opens on the exact start frame: the first-person view from the cockpit of a fighter jet, two allied jets in formation on either side, a grey jet far ahead over a tropical coast, a green target box on the glass head-up display.\n0 to 2 seconds: the jet chases the far jet; the allied jets hold formation; the green target box on the head-up display slides onto the far jet and tightens around it.\n2 to 2.5 seconds: the box turns red and flashes: locked on.\n2.5 to 5 seconds: a missile drops from under the right wing, ignites and streaks ahead on a bright white smoke trail toward the far jet, getting smaller. The cockpit shakes slightly.\nSound: jet engine roar, a rising lock-on tone that becomes a steady beep, the whoosh of the missile launch. No music, no speech, no on-screen text.",
+     "promptFile": "prompts/S16_video_v1.txt"
+    },
+    {
      "key": "S16_cockpitlockonandmissile_magi2_1_1080p",
      "model": "MAGI-2",
      "take": "1",
      "variant": "Cockpit lock-on and missile",
-     "status": "pick",
+     "status": "alt",
      "file": "clips/S16_cockpitlockonandmissile_magi2_1_1080p.mp4",
      "poster": "posters/S16_cockpitlockonandmissile_magi2_1_1080p.jpg",
      "seconds": 5.0,
