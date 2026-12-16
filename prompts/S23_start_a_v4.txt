@@ -1,0 +1,41 @@
+Step 1 (from three frames of the run capture and the S15 start frame):
+Images 1, 2 and 3 are real gameplay frames from a next-generation open-world crime game, all at the same military air station in the Florida keys. Image 1 is the eye-level view of the place: a row of parked desert-tan battle tanks on the grass beside a chain-link fence, across a pale two-lane road, with a big beige hangar, a white truck trailer, low hangars and a runway behind them under a bright blue sky with white clouds. Image 2 is the moment: the player gliding down by parachute over this same spot. Image 3 is a close view of his parachute and outfit. Image 4 is a frame from the same game showing how its police officers (dark navy uniforms, duty belts) and its white police cruisers with red and blue light bars look; ignore the shirtless man and the street in image 4. Ignore all on-screen text, icons and minimaps in every image.
+
+Make a new frame of this game: the first-person point of view of a police officer standing on the grass at this base, seen through the officer's own eyes. At the bottom right, the officer's own two hands and navy sleeves hold a black carbine rifle aimed up at the sky, its sights just below the middle of the frame. On both sides of us, close and in profile from behind, six more officers in dark navy uniforms aim pistols and rifles up at the same target, two of them kneeling behind the open doors of two white police cruisers with red and blue light bars on.
+
+Their target: high in the upper middle of the frame, about twenty metres away and clearly readable against the blue sky, the player glides down toward us under a wide rectangular ram-air parachute. The canopy is bright orange with two yellow cells and two white cells near one end and a black trailing edge, exactly as in image 3. He is a fit man with short brown hair, bare chested, with black parachute harness straps over his shoulders, bright red knee-length board shorts and black sandals, both arms up holding the control lines, legs hanging. He faces us. He holds no weapon.
+
+Below him, across the road, the row of five tan battle tanks from image 1 waits by the fence, with the beige hangar and the runway behind: it is clear he is coming down to land on the tanks.
+
+Midday sun, hard shadows, bright and clear. Photoreal real-time game graphics with next-generation neural rendering: razor-sharp detail, accurate ray-traced light and reflections, rich natural colour. No HUD, no crosshair, no minimap, no on-screen text, no real-world brand names, no watermark. Nobody is hurt and there is no blood. Widescreen 16:9.
+
+Step 2 (edit of step 1):
+Edit image 1, a frame from a next-generation open-world crime game. Image 2 is a real gameplay frame of the player's parachute and outfit, seen from behind him. Keep the place, light, colours, hangar, truck trailer, five tan tanks, fence, road, grass, police cruisers and officers of image 1 the same.
+
+Change these things:
+1. Camera: the same officer's first-person view, now tilted up a little so the sky fills the upper half of the frame. The tanks, hangar and cruisers sit lower in the frame.
+2. The player is higher in the air: his whole body and the whole canopy are against the open blue sky in the upper middle of the frame, well above the tanks, nothing cut off by the top edge.
+3. The parachute matches image 2, seen here from the front: a wide, thin, gently curved rectangular canopy, all bright orange, with the two white cells and two yellow cells on ONE end only, the end on the right side of the frame. The left end is plain orange all the way to the tip. A thin black leading edge runs along the front. It banks slightly to one side, as if he is steering.
+4. The player's body looks natural and in motion, not stiff: swinging forward under the canopy at a slight angle, knees bent and one leg ahead of the other, head turned down toward the tanks, both hands on the steering lines. Short tousled brown hair, no hat and no helmet. Bare chest, black harness straps, bright red knee-length board shorts, black sandals.
+5. The rifle in our hands is one clean, correct black carbine, pointed up at the player so its front sight lines up just under him, with both navy-sleeved hands gripping it properly. Remove the extra tube at the bottom right.
+6. Every officer aims their weapon up into the sky at the player, arms raised, heads tilted up.
+
+Photoreal real-time game graphics with next-generation neural rendering, razor-sharp detail. No HUD, no crosshair, no on-screen text, no real-world brand names, no watermark. Widescreen 16:9.
+
+Step 3 (edit of step 2):
+Edit this frame and keep everything else exactly the same: the same first-person rifle and hands, the same man, the same sky, hangar, tanks, cruisers and grass.
+
+Change two things only.
+1. The parachute canopy: the LEFT end is plain orange. Repaint the white cell and the two yellow cells at the left end in the same bright orange as the middle of the canopy, with the same fabric folds and shading. Keep the yellow and white cells at the RIGHT end as they are.
+2. The four officers beside the cruisers: each one raises their weapon and aims it steeply up into the sky at the parachutist, arms raised, heads tilted back to look at him. None of them aims level.
+
+No on-screen text, no HUD, no watermark.
+
+Step 4 (edit of step 3):
+Edit this frame and keep everything else exactly the same.
+
+Change two things only.
+1. The parked tanks: remove the small dark symbols on the front of every turret. The turret armour is plain, clean desert tan with no emblem, cross, star, flower or marking of any kind.
+2. The parachutist's hair: short, wavy, tousled light brown hair, a little longer on top, blown by the wind. Same face direction, same body, same light tan skin.
+
+No on-screen text, no HUD, no watermark.
