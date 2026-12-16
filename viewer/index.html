@@ -92,7 +92,8 @@
 
 <footer class="wrap foot"><p id="updated"></p></footer>
 
-<script src="../shots.js"></script>
+<!-- a new address every minute, so a browser that kept an older shot list still gets the newest one -->
+<script>document.write('<script src="../shots.js?m=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
 <script>
 (() => {
   const DATA = window.ALT_SHOTS || { shots: [] };
@@ -126,8 +127,11 @@
 
   // the generator's name, plus the take number when this shot has more than one take from that generator
   function tname(t) {
-    const same = state.takes.filter((x) => x.model === t.model).length;
-    return same > 1 ? t.model + ' take ' + t.take : t.model;
+    // (when one generator made two versions of a shot, every label names its version too)
+    const versions = state.takes.some((x) => state.takes.some((y) => y.model === x.model && y.variant !== x.variant)) ? 2 : 1;
+    const name = versions > 1 && t.variant ? t.model + ': ' + t.variant : t.model;
+    const same = state.takes.filter((x) => x.model === t.model && (versions < 2 || x.variant === t.variant)).length;
+    return same > 1 ? name + ' take ' + t.take : name;
   }
 
   function renderTakes() {
