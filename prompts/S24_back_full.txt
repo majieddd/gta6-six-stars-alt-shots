@@ -1,0 +1,25 @@
+Step 1 (from the supplied screenshot and two close views of the same jet):
+Image 1 is a real gameplay frame from a next-generation open-world crime game: the player's dark grey twin-tail fighter jet from behind, banked over the sea at 600 feet. Images 2 and 3 show the same model of jet close up: image 2 its nose, bubble canopy and the two air intakes under the belly, image 3 its side.
+
+Make the next frame of the same game after the player swings the camera around to look back: the camera is now in FRONT of the player's jet, looking back at it, at the same distance as in image 1. We see the player's jet nose-on, its pointed nose toward us, bubble canopy with the pilot's helmet, two intakes under the belly, two canted tail fins behind, missiles under the wings, slightly below the centre of the frame, the same size as in image 1.
+
+Right behind it, chasing it very closely, three more military fighter jets of the same model, all nose-on toward us, in a tight staggered pack: one just above and behind the left wing, one just above and behind the right wing, one higher in the middle a little further back. They are close: each one is at least half as wide in the frame as the player's jet. White vapour trails stream from their wingtips. Exactly four jets in the frame, none of them touching.
+
+The whole view is banked like image 1, but mirrored because we look the other way: the horizon runs diagonally from the top left down to the bottom right, dark teal sea with small waves on the lower left side, hazy sky on the upper right side, a strip of the same coast far away along the horizon. The same light as image 1: brown and blue haze, warm glow on the clouds, dark jets against it.
+
+Real-time game graphics exactly like image 1: the same colour grade, the same softness, the same haze. No game interface, no minimap, no stars, no text, no watermark. Widescreen 16:9.
+
+Step 2 (edit of step 1, with the screenshot without its HUD):
+Image 1 is a game frame: four fighter jets seen nose-on from the front, banked over the sea. Image 2 is the frame just before it in the same game, seen from behind the lead jet.
+
+Edit image 1 so it matches image 2 as the same moment of the same game. Three changes:
+1. Move the camera back. The lead jet becomes smaller: its wingspan takes about one quarter of the frame width (second try: one third), its centre a little below the middle of the frame, as in image 2. The three chasing jets shrink with it and stay close behind it in the same tight pack: one behind the left wing, one behind the right wing, one above in the middle. Show more sea and sky around them.
+2. Match the colours and light of image 2: deep dark blue-teal sea with fine waves, brown and grey-blue haze, a pale warm glow along the horizon, dark grey jets with little light on them, darker corners. Less yellow, less green, less contrast in the clouds.
+3. Vapour trails: from each wingtip one thin straight white trail that runs away from the camera, behind the jet. Remove the loose trail at the bottom left and the one that crosses in front of a wing.
+
+Keep the bank of the view: the horizon runs diagonally from the top left to the bottom right, sea on the lower left, sky on the upper right, the thin strip of coast along the horizon. Exactly four jets, all nose-on, same model, not touching. The same soft real-time game graphics as image 2, not a movie still. No game interface, no text, no watermark. Widescreen 16:9.
+
+Step 3 (edit of step 2):
+Edit this game frame. Remove the white vapour trails near the two outer jets: the two short trails at the left jet and the two trails at the right jet, also the piece that crosses in front of the right jet's nose. Restore the sky, haze and the jets behind them, so the right jet's nose, canopy and wing are complete and clean.
+
+Change nothing else: the same four jets in the same places at the same size, the same sea, coast, clouds, haze, colours and light, the same soft game graphics. No text, no watermark. Widescreen 16:9.
