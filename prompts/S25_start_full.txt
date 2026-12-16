@@ -1,0 +1,68 @@
+Step 1 (from three frames of the run capture, a view of the same Mesa and the game's police cruiser):
+Image 1, image 2 and image 3 are real gameplay frames from a next-generation open-world crime game at night, all of the same moment on the same street. Image 1 and image 2: an orange off-road Canis Mesa has just hit an oncoming police SUV and is rolling over onto its right side with its left wheels in the air; the police SUV is beside it with its front end crushed and its red and blue light bar still on. Image 3 is the same street one second earlier. Image 4 is the same orange Mesa before the crash: orange body, grey and white camouflage graphics with the word MESA along the side, black roof rack, round roof lights, big black off-road tyres, spare wheel on the back. Image 5 is this game's police cruiser: white with blue and gold POLICE markings and a red and blue light bar. Ignore every on-screen icon, map, bar, text and person in the images.
+
+Make a new frame of this game at the same moment, seen from a drone: about twelve metres up and fifteen metres away, looking down at the crash at about thirty five degrees. In the centre of the frame the orange Mesa is in mid-roll, clear of the ground, tipped past ninety degrees with its wheels and dark underside turned toward the camera, glass and bits of plastic flying, sparks on the asphalt. Right beside it on its left, stopped in the road, is the police SUV it crashed into: white, hood and front bumper crushed in, one broken headlight, steam pouring out, light bar flashing.
+
+Around them, eight more police cruisers are rushing in from all sides, every one with its nose pointed at the rolling Mesa, but each on its own line and at its own distance: one close in the lower left corner sliding sideways as it brakes, one entering from the bottom right, one bumping over the grass verge past the wooden fence on the left, two far down the street at different distances, one swinging round the corner from the side street at the green-lit crossroads, one coming out of the parking lot of the white building with the blue roof on the right, past the parked truck with the colourful mural, and one further back on the right. They are not in a line, not in a ring and not evenly spaced. Some wheels are turned, some cars lean in a skid, with tyre smoke and motion blur. A mix of white police sedans and white police SUVs.
+
+The place is the street from image 1 and image 3: a narrow two-lane asphalt road with a worn yellow centre line, wooden fence and red-flowering tree on the left, two-storey house with a lit carport further back, palm trees, power poles and wires, the white building with the blue and red roof edge and the mural truck on the right, a green-lit crossroads behind, orange city glow on the horizon. Night with dark blue clouds, the same colours as image 1, but the crash is clearly readable: headlight beams from the cruisers cross the road and light up the orange Mesa from several sides, red and blue light on the asphalt, the grass and the walls.
+
+Photoreal real-time game graphics with next-generation neural rendering: sharp detail, ray-traced light and wet-looking reflections, natural car proportions. No people visible. No HUD, no map, no on-screen text, no watermark. Widescreen 16:9.
+
+Step 2 (from step 1 and the capture frame, higher camera and more cars):
+Image 1 is a frame of a next-generation open-world crime game at night. Remake the same moment from a higher drone camera: about eighteen metres up and a little further back, tilted down about forty five degrees, so the road, the grass verge and the parking lot around the crash fill most of the frame and only a thin strip of sky is left at the top. Keep the same street, the same house with the lit carport, palm trees, wooden fence, red-flowering tree, mural truck, white building with the blue roof edge, green-lit crossroads, the same night colours and the same lighting as image 1. Image 2 is a real frame of the game at this spot: match its darkness and its colours.
+
+In the centre, exactly as in image 1: the orange Mesa with grey camouflage graphics rolling over in mid-air, wheels and underside toward the camera, sparks and bits of plastic flying, and right next to it the white police SUV it crashed into, with its crushed hood, broken front bumper and steam.
+
+Eight other police cruisers come at the Mesa from all sides. Every one has its front end and headlights pointing at the Mesa, and every one is on its own line, with its own angle, distance and speed:
+1. lower left: a sedan sliding sideways, braking hard, tyre smoke.
+2. lower right: an SUV coming up the road toward the Mesa, seen from behind and above, brake lights on.
+3. left: an SUV bumping down off the grass verge by the fence, front wheels turned.
+4. far down the street: a sedan racing toward us in the left lane.
+5. further down the street behind it: another one swerving around the silver hatchback.
+6. crossroads, left side: one turning the corner, leaning over.
+7. right: one coming out of the parking lot between the mural truck and the palm trees.
+8. right edge: one cutting across the gravel past the bench.
+No two of them are parallel, in a line or evenly spaced.
+
+Police car design: white body, blue POLICE lettering, a small gold star badge next to it, a thin blue and gold stripe, black push bar on the front bumper, red and blue light bar on the roof. There is no bicycle symbol anywhere. All cars have correct proportions, four wheels, one hood and one trunk.
+
+Headlight beams cross the road from different sides and light up the orange Mesa. Red and blue light on the asphalt, the grass and the walls. Photoreal real-time game graphics, sharp detail, ray-traced light. No people visible. No HUD, no map, no on-screen text, no watermark. Widescreen 16:9.
+
+Step 3 (edit of step 2):
+Edit this frame and keep everything else exactly the same: the same high drone camera, the same street, houses, trees, truck and lighting, the same rolling orange Mesa in the same place and pose, and every other police car in the same place, angle and design.
+
+Change two things only.
+1. The white police SUV right next to the orange Mesa has clearly been in a hard head-on crash: its hood is buckled up and folded in the middle, the front corner next to the Mesa is crushed in, the bumper hangs loose on the road, one headlight is smashed and dark, the windshield is cracked, the wheel on that side is bent, and steam pours out of the engine. Its roof light bar stays on.
+2. There are two grey hatchbacks at the crossroads. Remove the one further back, so only the nearer one is left.
+
+Photoreal real-time game graphics. No people. No HUD, no on-screen text, no watermark.
+
+Step 4 (edit of step 3):
+Edit this frame and keep everything else exactly the same: the same high drone camera, the same street, houses, trees, truck and lighting, the same rolling orange Mesa and the same crashed police SUV with the buckled hood in the same place, and the police cars further up the street and on the grass in the same places.
+
+Change only the three closest police cars, which are too near to the Mesa and look parked. Move them further out so there is a wide stretch of empty road between each of them and the Mesa, and show them driving in fast:
+1. The sedan at the lower left is now much further down and left, half cut off by the bottom left corner of the frame, its nose pointing up and right toward the Mesa, front wheels turned, tyre smoke and motion blur on its wheels.
+2. The SUV at the lower right is now at the very bottom edge of the frame, mostly cut off, only its roof light bar, windshield and hood inside the picture, driving up the right lane toward the Mesa, headlight beams on the road in front of it.
+3. The sedan by the bench is now at the far right edge of the frame, half cut off, coming over the gravel at an angle with its nose toward the Mesa, kicking up dust and stones.
+The road, gravel and grass where they were before is empty now, with tyre marks.
+
+Photoreal real-time game graphics. No people. No HUD, no on-screen text, no watermark.
+
+Step 5 (edit of step 4: the near cars wait outside the picture):
+Edit this frame and keep everything else exactly the same: the same high drone camera, the same street, houses, trees, truck, lighting and sharpness, the same rolling orange Mesa in the same place and pose, the same crashed police SUV with the buckled hood and steam next to it, and the police cars further up the street, on the grass and behind the truck in the same places.
+
+Remove three police cars completely: the sedan with 118 on its roof at the lower left, the SUV at the bottom right on the road, and the sedan on the right next to the bench. Where they were, show only the empty road with its yellow centre line, the grass, the gravel and the bench. Long headlight beams and red and blue light from cars just outside the picture fall across the road from the bottom left corner, the bottom edge and the right edge.
+
+Sparks and a few bits of broken plastic fly off the orange Mesa where it scrapes the road.
+
+Photoreal real-time game graphics, sharp detail. No people. No HUD, no on-screen text, no watermark.
+
+Step 6 (edit of step 5: clean road):
+Edit this frame. Keep everything exactly the same: the camera, the street, the orange Mesa rolling in mid-air with sparks, the crashed white police SUV with the buckled hood and steam, every other police car, the houses, trees, fence, truck, lighting and colours.
+
+Change only the road surface in the lower half of the picture:
+1. Remove the long red, white and blue light streaks painted on the road and grass at the lower left and at the right. The asphalt there is plain dark grey cracked asphalt with the yellow double line, and the grass is plain dark grass, lit only by the soft even white glow of the crashed SUV's own headlights.
+2. Remove the small black V-shaped object lying in the middle of the road. Leave only a few small random pieces of broken plastic and glass near the two crashed cars.
+
+No new cars, no new objects. No people. No HUD, no on-screen text, no watermark.

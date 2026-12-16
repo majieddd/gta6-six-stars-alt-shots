@@ -1,0 +1,11 @@
+Edit this frame, the last moment of a drone shot in a next-generation open-world crime game at night. Keep the drone camera, the street, houses, trees, fence, truck, lighting and colours exactly the same. Keep the orange Mesa lying upside down on its roof with smoke rising, and the crashed white police SUV with the buckled hood and steam next to it, in the same places.
+
+Change the other police cars so they have clearly arrived and surrounded the Mesa, each one stopped at its own angle and distance, all with their noses and headlights pointing at the Mesa:
+1. The sedan at the lower left is now closer, stopped diagonally across the road in front of the crashed SUV, with curved tyre marks behind it.
+2. The SUV at the bottom is now closer, stopped in the right lane just behind the Mesa, slightly turned to the left.
+3. The sedan on the right is now closer, stopped on the edge of the road with its front wheels on the asphalt, nose toward the Mesa, dust settling behind it.
+4. The three cars further up the street are closer too, stopped at three different angles and different distances, not in a row.
+5. One more police car is half way out of the parking lot by the truck, nose toward the Mesa.
+There are gaps between them and no two are parallel.
+
+Police car design: white body, blue POLICE lettering, small round gold badge, thin blue and gold stripe, black push bar, red and blue light bar. Sharp detail, correct car proportions, photoreal real-time game graphics. No people visible. No HUD, no on-screen text, no watermark.
