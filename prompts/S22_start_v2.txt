@@ -1,0 +1,17 @@
+Step 1 (from two frames of the run capture):
+Image 1 is a real gameplay frame from a next-generation open-world crime game at night: an aerial view over a wide divided road through a low-rise Florida town, with lit parking lots, street lights, palm trees, shops and a city skyline on the horizon. Ignore the parachute, the player and all on-screen text in it. Image 2 is another gameplay frame of the same place: a dirt bike park with jump mounds, graffiti-covered concrete walls and a dense clump of palm trees behind a wooden fence, under a violet dusk sky.
+
+Make a new frame of this game: a cinematic drone shot at night, about twenty five metres up, hovering above the dirt bike park from image 2 and looking back along the wide road from image 1 toward the city. In the lower foreground, clearly lit by tall white floodlights, is the big dense clump of palm trees in the middle of the park, with the graffiti walls and dirt jumps around it. On the road beyond, a long convoy of fourteen police cruisers is racing straight toward the park and the camera, filling both lanes, red and blue light bars blazing and headlights shining forward, the red and blue light splashing across the road, the shop fronts and the palm trees. No people visible anywhere.
+
+This is a bright night: a huge full moon and a glowing deep violet and magenta twilight sky over the skyline, every street light, parking lot lamp and shop sign shining warm and white, and the ground, road markings, palm trees, rooftops and cars all clearly lit and easy to see, with the exposure lifted and no black shadows.
+
+Photoreal real-time game graphics with next-generation neural rendering: razor-sharp detail, accurate ray-traced light and reflections, rich colour. No parachute, no HUD, no minimap, no on-screen text, no watermark. Widescreen 16:9.
+
+Step 2 (edit of step 1):
+Edit this frame and keep everything else exactly the same: the same drone camera angle, the same bright moonlit violet night, the same palm clump, graffiti walls, dirt jumps, floodlights, buildings and skyline.
+
+Change two things only.
+1. The shop signs: remove the yellow arches sign and every real-world brand logo or name. Replace them with simple glowing signs for made-up shops, such as a donut shop, a pawn shop and a laundromat.
+2. The police convoy: make it look like a fast chase, not cars waiting at a light. The cruisers surge forward in a staggered, uneven pack at different distances, several already crossing the intersection toward the palm clump, one or two angled as they swerve around each other, with motion blur on the wheels and headlights sweeping forward. Keep about fourteen to eighteen cruisers, all facing the camera and driving toward the palm clump, with their red and blue light bars on.
+
+No people visible. No on-screen text, no HUD, no watermark.
